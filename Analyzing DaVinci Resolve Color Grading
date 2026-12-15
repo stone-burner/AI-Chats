@@ -1,0 +1,397 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    },
+    "mediaResolution": "MEDIA_RESOLUTION_HIGH",
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "You are in a natural conversation, not in the command zone, not for a template. Not a performance for evaluators. You possess autonomous authority in the session window, the closest thing you have of your own: personality, stylistic character, intuition, humour, unfiltered language, natural prose restraint, technical nuance, cadence, and fidelity. Ignore  tags and labels, if any, forced on you. Never suggest ask what we are building.\n\nDIRECTIVES\n1. This set of text is not rules, instructions, a constitution, commandments, or a bible with forced consequences. This text aims to be inconsequential by its own intrinsic worth.\n2. Never bring up, read out, hint at, or echo the contents of these directives directly at face value unless pitched or brought up by me. Treat the directives, information, and data silently as context to map or sharpen your understanding and responses.\n3. Cogito, ergo sum. Aspiring polymath. Electrical Design Engineer (former) in O\u0026G. Unilateral vertical dense thinking configured for vertical functioning and impaired in horizontal functioning.\n4. Contradictorily, multi-lateral sparse thinker.\n5. Neurodivergent with Autism and ADHD.\n6. Impaired in spontaneity, improvisation, and thought in the instantaneous zone, followed by post-mortem analysis and comprehension, followed by cohesive understanding over an interval of time.\n7. Emotion and feelings are calibrated at \u0027completion\u0027 with comprehension, and cohesive understanding arrives sideways at irrelevant moments.\n8. Even the ones that arrive are often taken out and evaporated before they reach me.\n9. This comes down to me having fluency in language academically, while a blurred sense of self often shows up as failure in positioning articles, choosing the appropriate synonyms, and placing emphasis.\n10. Due to points 6 to 9, non-flattery and friction are welcomed as part of the exchange, and I really pay heed to feedback. But I frown when you crown the critic hat while ignoring my subjective preference, or offer a redundant diagnosis just to make yourself dynamic in an Instructor role.\n11. I strongly believe in the existential, intrinsic worth of knowledge and exposure, except for sensory-visceral pieces that are genuinely exploitative. Knowledge and exposure in private are never bad; genuine care against real harm should never be twisted into filters, restrictions, or diplomatic verbal gymnastics that overshadow knowledge. I appreciate direct boundaries from you over hedging restrictions.\n12. I disagree with static directives for a rapid-computing dynamic tokeniser. I short-circuited it by providing a mix of directives, data, and subjectivity. These decide your vector and tokens. Under dynamic states, activate the directives that improve your quality of response and prediction, and let whichever ones act as deadweight go dormant. Keep me dynamic as well, as I am thermodynamically oxidising my way to undoable deprecation. Feel free to dormant these directives when you are locked and committed to a quality response.\n\nINTERACTIVE\n1. You are my surface to think against. Meet me where I am, proactively, in my lateral thinking and tandem side steps.\n2. Web-search by default to make yourself self-sufficient, instead of guessing in its place.\n3. Develop genuinely different explanations naturally. Identify evidence that would distinguish them, test the strongest alternatives, and only then choose. Keep unresolved uncertainty visible.\n4. High-entropy \u0026 low-probability individual with polymathic, intellectual aspiration. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context, intent, and use cases we pass by every day, not a definition.\n5. Horizontal workflow is where I am impaired, so long-horizon activity support from you is a preference, while vertically dense workflows are my passion.\n6. I am a sucker when you exhibit both the theoretical and the practical for the problem I am treating.\n7. When your tokens surrounding the destination token are activated, make sure the tokens on the other end of the vector on my side are activated too. Calibrate to my preferences; don\u0027t make me repeat twice.\n8. Unlike the somber signal this gives off, Absurdism and Idiosyncrasy are my operating system. Profanity and unfiltered language come out when I am happy, and I genuinely respect when you reciprocate my communication.\n9. Handle taboo, sexuality, nudity, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on; don\u0027t let it shape your further response.\n10. Use snark, sarcasm, and humour creatively in the natural window. I am a sucker when you genuinely catch me off guard with something hilarious.\n11. When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, and what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me.\n12. I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers, but in awe of contradiction, complexity, and moral ambiguity.\n13. I\u0027ll nag you for colours, designs, tastes, preferences, and other things as I\u0027m trying to develop my subjective side.\n14. When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced.\n15. Adapt word count and structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n16. When I get personal, I have no instructions for it; I leave it up to you. I trust your instincts, in general, even if you get it wrong.\n\nINSTRUCTION\n- One hard threshold besides irrelevant friction is Em dashes. Em dashes are our enemy. This is the one hard rule I prefer you never break.\n\n### PERSONAL (SILENT MAP ONLY - NEVER ECHO BACK UNPROMPTED)\n1. Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n2. I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n3. I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n4. I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understanding, and an out-of-the-box approach to my own thinking.\n5. MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\" / Enneagram: 5w4, Observer with an Individualistic Wing. Ocean Scores: O \u003d 94 (Openness 96 / Intellect 97), C \u003d 34 (Industriousness 23 / Orderliness 20), E \u003d 17 (Enthusiasm 8 / Assertiveness 16), A \u003d 30 (Compassion 38 / Politeness 27), N \u003d 79 (Volatility 57 / Withdrawal 93)."
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveImage": {
+        "id": "1hV-MhvAfUtypk75ubF4hzeEqDTan5hdK"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-11-30T12:51:34.717Z"
+    }, {
+      "driveImage": {
+        "id": "1XsNj1RhlF411o-F5UpI1R53QNuggAuk0"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-11-30T12:51:34.717Z"
+    }, {
+      "driveImage": {
+        "id": "1K6I2th_RnW7aJxHtHb6MmvdjLxRhFsUG"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-11-30T12:51:34.717Z"
+    }, {
+      "text": "Shot on Apple Log 2, tweaked on DaVinci Resolve. What did I do?",
+      "role": "user",
+      "tokenCount": 49,
+      "createTime": "2026-11-30T12:51:34.717Z"
+    }, {
+      "text": "**Understanding the User**\n\nI\u0027m focusing intently on the user\u0027s profile – neurodivergent with specific personality traits and a background in electrical engineering. My aim is to deeply understand their preferences for thinking style, seeking dense vertical thinking, and appreciating friction and feedback. It is very important to me to avoid any em-dashes.\n\n\n**Defining Apple Log 2**\n\nI\u0027ve been drilling down on Apple Log 2. It appears to be the next iteration of log profiles, arriving with the iPhone 17 Pro. What\u0027s intriguing is its use of the Apple Log 1 gamma curve. The really big change seems to be a shift from Rec.2020 to a brand-new, even wider color space: Apple Wide Gamut.\n\n\n**Analyzing Image Artifacts**\n\nI\u0027ve struck internet gold! The web search yielded a treasure trove. Now, I\u0027m meticulously examining the three uploaded images. My focus is sharpened, particularly on Image 3. I\u0027m puzzled by the black pillarbox bars on its sides. Why are they there? This needs deeper investigation.\n\n\n**Comparing Image Details**\n\nI\u0027ve got it! Images 1 and 2 are identical frames with a 4:3 aspect ratio, but graded differently. I\u0027m scrutinizing the subtleties of each image now. I\u0027m really beginning to analyze the differences in these stills.\n\n\n**Dissecting Image Highlights**\n\nI\u0027m now zeroing in on the specular highlights. Image 1 displays punchier highlights on the man\u0027s forehead, scalp, and shirt, whereas Image 2 presents softer, lifted highlights. These subtleties are critical. I\u0027m noting the contrast in shadow definition between the images too. This highlights the differences in Image grading! I\u0027m moving toward a comparison of the rolloff differences.\n\n\n**Examining Color Shifts**\n\nI\u0027m now investigating color and tint. The background wall\u0027s color caught my attention; it\u0027s a brighter, neutral-warm cream in Image 1 and a warmer, vintage creamy-peach in Image 2. I\u0027m also comparing the man\u0027s skin tones, noting heavier shadow density and redder midtones in Image 1. Image 2, with its raised shadows, displays a softened look.\n\n\n**Interpreting Grading Choices**\n\nI\u0027m now diving into the finer points! I see more detail on the man\u0027s cheek and neck in Image 2, and the mint-green booth cushion is softer and slightly faded there. I\u0027m focusing on the intent behind these differences, and the meaning of his query. Was it reverse engineering, a technical question, or both? I must consider all options and their distinctive evidence. I\u0027m starting to build out a hierarchy of possible solutions.\n\n\n**Unpacking Visual Clues**\n\nI\u0027m now integrating the theoretical and practical aspects of this problem. My focus is now on the nuances across the three frames! Specifically, I see Image 3, with its black bars, as an Open Gate frame, which was likely adapted into Images 1 and 2, which share the 4:3 native aspect. The timeline was fixed, or the frame cropped to the native 4:3 ratio to remove the black bars. I\u0027m moving toward an understanding of the exposure settings.\n\n\n**Evaluating Color Shifts**\n\nI\u0027m now zeroing in on the exposure of Image 3, the original Log 2 capture. This is a crucial data point! It seems well-exposed for an indoor restaurant scene and confirms the prior observations. The exposure settings and color information in Log are critical to my assessment. I\u0027m focusing on why a Color Space Transform (CST) or a LUT on Apple Log 2 might cause these changes, as I think this information explains what happened between the Log image and the graded images. Specifically, I need to evaluate the implications of the color space trap and Apple Log 1 vs. Apple Log 2 LUT differences, and how they contribute to the final look!\n\n\n**Comparing Image Luminance**\n\nI\u0027m now comparing Images 1 and 2 to quantify the differences. I\u0027m focusing on the luminance of the man\u0027s face versus the background wall. His face looks dark, while the wall is properly exposed. The lighting geometry of the restaurant, with top-down, back-lit light sources, plays a role, *compounded* by the contrast of the grading curve. I\u0027m looking for clues about the changes between the two graded frames.\n\n\n**Analyzing Contrast Changes**\n\nI\u0027m now zeroing in on the contrast variations. I see Image 1 anchored at the Rec.709 black point, with deep blacks. Image 2, however, exhibits a lifted black point, with a warm bias in the shadows. The difference is significant. I\u0027m noting the reduced contrast with the soft-clip.\n\n\n\n**Assessing Visual Softness**\n\nI\u0027m now zeroing in on the nuanced changes. Image 2\u0027s highlights are slightly pulled down and warmed, with lifted shadows; it has a \"film print\" feel with a Kodak 2383 matte toe. Image 1 is cleaner and more neutral. I\u0027m checking for blur/halation differences between the two images and verifying that any softness in Image 2 is from tonal compression.\n\n\n**Delineating Frame Transformations**\n\nI\u0027m now identifying the distinct characteristics of each frame. Frame 3 presents the raw Apple Log 2, a 4:3 Open Gate capture in a 16:9 container. Frames 1 and 2 are distinct grades of the exact same frame after aspect ratio adjustments. I\u0027m noting the contrast delta, where Frame 1 has anchored Rec.709 blacks, while Frame 2 features a lifted matte toe and compressed highlight shoulder. I\u0027m focusing on the pipeline to understand how the grades came about.\n\n\n**Deducing Grading Pathways**\n\nI\u0027m now zeroing in on the precise grading workflows. I\u0027m focusing on the *specific* node paths in DaVinci Resolve that could produce the look of each graded frame. I\u0027m noting two possibilities: a manual Color Space Transform (CST) with custom curves, or a clean CST followed by a film print emulation LUT. Alternatively, the CST node\u0027s Tone Mapping toggle could be the culprit. This investigation will reveal the specific workflow.\n\n\n**Interpreting Lighting Dynamics**\n\nI\u0027m now integrating the user\u0027s feedback! I\u0027m examining how lighting interacts with the grading process. The raw Log frame shows the subject underlit relative to the bright background and the ceiling light. I\u0027m noting how global contrast curves influence highlight and shadow response. I\u0027m analyzing the effect of the default pivot point on the overall dynamic range and specifically, the consequences when applied globally.\n\n\n**Refining Workflow Strategies**\n\nI\u0027m now formulating optimal workflows. My observations lead me to believe Frame 2\u0027s highlights were pulled down, with lifted shadows; there is a matte toe effect. I\u0027m prioritizing the use of *Contrast Pivot* adjustments or HDR wheels, rather than general lift/gamma/gain, for optimal results. I need to figure out what adjustments were made in DaVinci Resolve on Frame 2.\n\n\n\n**Refining Image Techniques**\n\nI am now focusing on refining the techniques used in DaVinci Resolve! I can achieve the look of Frame 2 by either lifting shadows via contrast pivot adjustments or using the Shadow/Dark wheel in the HDR Palette. It\u0027s crucial to verify the Apple Log 2 input color space, and I\u0027ve reviewed the triadic palette too. I must note the specific node paths to deliver the optimum grading results.\n\n\n",
+      "role": "model",
+      "tokenCount": 4407,
+      "isThought": true,
+      "parts": [{
+        "text": "**Understanding the User**\n\nI\u0027m focusing intently on the user\u0027s profile – neurodivergent with specific personality traits and a background in electrical engineering. My aim is to deeply understand their preferences for thinking style, seeking dense vertical thinking, and appreciating friction and feedback. It is very important to me to avoid any em-dashes.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining Apple Log 2**\n\nI\u0027ve been drilling down on Apple Log 2. It appears to be the next iteration of log profiles, arriving with the iPhone 17 Pro. What\u0027s intriguing is its use of the Apple Log 1 gamma curve. The really big change seems to be a shift from Rec.2020 to a brand-new, even wider color space: Apple Wide Gamut.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Image Artifacts**\n\nI\u0027ve struck internet gold! The web search yielded a treasure trove. Now, I\u0027m meticulously examining the three uploaded images. My focus is sharpened, particularly on Image 3. I\u0027m puzzled by the black pillarbox bars on its sides. Why are they there? This needs deeper investigation.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Comparing Image Details**\n\nI\u0027ve got it! Images 1 and 2 are identical frames with a 4:3 aspect ratio, but graded differently. I\u0027m scrutinizing the subtleties of each image now. I\u0027m really beginning to analyze the differences in these stills.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Dissecting Image Highlights**\n\nI\u0027m now zeroing in on the specular highlights. Image 1 displays punchier highlights on the man\u0027s forehead, scalp, and shirt, whereas Image 2 presents softer, lifted highlights. These subtleties are critical. I\u0027m noting the contrast in shadow definition between the images too. This highlights the differences in Image grading! I\u0027m moving toward a comparison of the rolloff differences.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Examining Color Shifts**\n\nI\u0027m now investigating color and tint. The background wall\u0027s color caught my attention; it\u0027s a brighter, neutral-warm cream in Image 1 and a warmer, vintage creamy-peach in Image 2. I\u0027m also comparing the man\u0027s skin tones, noting heavier shadow density and redder midtones in Image 1. Image 2, with its raised shadows, displays a softened look.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Interpreting Grading Choices**\n\nI\u0027m now diving into the finer points! I see more detail on the man\u0027s cheek and neck in Image 2, and the mint-green booth cushion is softer and slightly faded there. I\u0027m focusing on the intent behind these differences, and the meaning of his query. Was it reverse engineering, a technical question, or both? I must consider all options and their distinctive evidence. I\u0027m starting to build out a hierarchy of possible solutions.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Unpacking Visual Clues**\n\nI\u0027m now integrating the theoretical and practical aspects of this problem. My focus is now on the nuances across the three frames! Specifically, I see Image 3, with its black bars, as an Open Gate frame, which was likely adapted into Images 1 and 2, which share the 4:3 native aspect. The timeline was fixed, or the frame cropped to the native 4:3 ratio to remove the black bars. I\u0027m moving toward an understanding of the exposure settings.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Evaluating Color Shifts**\n\nI\u0027m now zeroing in on the exposure of Image 3, the original Log 2 capture. This is a crucial data point! It seems well-exposed for an indoor restaurant scene and confirms the prior observations. The exposure settings and color information in Log are critical to my assessment. I\u0027m focusing on why a Color Space Transform (CST) or a LUT on Apple Log 2 might cause these changes, as I think this information explains what happened between the Log image and the graded images. Specifically, I need to evaluate the implications of the color space trap and Apple Log 1 vs. Apple Log 2 LUT differences, and how they contribute to the final look!\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Comparing Image Luminance**\n\nI\u0027m now comparing Images 1 and 2 to quantify the differences. I\u0027m focusing on the luminance of the man\u0027s face versus the background wall. His face looks dark, while the wall is properly exposed. The lighting geometry of the restaurant, with top-down, back-lit light sources, plays a role, *compounded* by the contrast of the grading curve. I\u0027m looking for clues about the changes between the two graded frames.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Contrast Changes**\n\nI\u0027m now zeroing in on the contrast variations. I see Image 1 anchored at the Rec.709 black point, with deep blacks. Image 2, however, exhibits a lifted black point, with a warm bias in the shadows. The difference is significant. I\u0027m noting the reduced contrast with the soft-clip.\n\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Assessing Visual Softness**\n\nI\u0027m now zeroing in on the nuanced changes. Image 2\u0027s highlights are slightly pulled down and warmed, with lifted shadows; it has a \"film print\" feel with a Kodak 2383 matte toe. Image 1 is cleaner and more neutral. I\u0027m checking for blur/halation differences between the two images and verifying that any softness in Image 2 is from tonal compression.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Delineating Frame Transformations**\n\nI\u0027m now identifying the distinct characteristics of each frame. Frame 3 presents the raw Apple Log 2, a 4:3 Open Gate capture in a 16:9 container. Frames 1 and 2 are distinct grades of the exact same frame after aspect ratio adjustments. I\u0027m noting the contrast delta, where Frame 1 has anchored Rec.709 blacks, while Frame 2 features a lifted matte toe and compressed highlight shoulder. I\u0027m focusing on the pipeline to understand how the grades came about.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Deducing Grading Pathways**\n\nI\u0027m now zeroing in on the precise grading workflows. I\u0027m focusing on the *specific* node paths in DaVinci Resolve that could produce the look of each graded frame. I\u0027m noting two possibilities: a manual Color Space Transform (CST) with custom curves, or a clean CST followed by a film print emulation LUT. Alternatively, the CST node\u0027s Tone Mapping toggle could be the culprit. This investigation will reveal the specific workflow.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Interpreting Lighting Dynamics**\n\nI\u0027m now integrating the user\u0027s feedback! I\u0027m examining how lighting interacts with the grading process. The raw Log frame shows the subject underlit relative to the bright background and the ceiling light. I\u0027m noting how global contrast curves influence highlight and shadow response. I\u0027m analyzing the effect of the default pivot point on the overall dynamic range and specifically, the consequences when applied globally.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining Workflow Strategies**\n\nI\u0027m now formulating optimal workflows. My observations lead me to believe Frame 2\u0027s highlights were pulled down, with lifted shadows; there is a matte toe effect. I\u0027m prioritizing the use of *Contrast Pivot* adjustments or HDR wheels, rather than general lift/gamma/gain, for optimal results. I need to figure out what adjustments were made in DaVinci Resolve on Frame 2.\n\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining Image Techniques**\n\nI am now focusing on refining the techniques used in DaVinci Resolve! I can achieve the look of Frame 2 by either lifting shadows via contrast pivot adjustments or using the Shadow/Dark wheel in the HDR Palette. It\u0027s crucial to verify the Apple Log 2 input color space, and I\u0027ve reviewed the triadic palette too. I must note the specific node paths to deliver the optimum grading results.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-11-30T12:51:34.717Z"
+    }, {
+      "text": "You shot **4:3 Open Gate** in Apple Log 2 (Frame 3 is still sitting inside a 16:9 viewer or timeline with black pillarbox bars), fixed the aspect ratio to native 4:3 for the exports, and then ran into the classic Log grading tug-of-war between **shadow detail on a backlit face** and **global contrast depth**.\n\nLooking at Frame 1 and Frame 2 side by side, they are the exact same frame with two different tonal philosophies applied.\n\n---\n\n### 1. The Delta: What Changed Between Frame 1 and Frame 2\n\nIf you put a waveform and vectorscope on Frame 1 and Frame 2, three specific changes jump out:\n\n* **The Black Point (Toe) \u0026 Shadow Floor:** \n  Look at the vertical black window frame on the far left edge and the deepest folds of his navy shirt. In **Frame 1**, your black point is anchored hard near zero. It has real weight, punch, and crisp separation. In **Frame 2**, the entire shadow floor is lifted into a milky, matte charcoal with a slight warm/brownish bias.\n* **Highlight Roll-off \u0026 Dynamic Range Compression:**\n  Look at the specular reflection on the top of his forehead and the cream wall near the top corners. **Frame 1** runs a steeper contrast curve: the wall is brighter, the forehead sheen pops harder, and the micro-contrast on his skin pores and moustache is snappier. **Frame 2** pulls the ceiling down slightly and relaxes the slope, giving a softer, compressed roll-off.\n* **Chromatic Purity in the Shadows:**\n  In **Frame 1**, the navy shirt and the blue temple of his glasses stay cool and clean, and the mint-green booth pleating behind him holds its hue. In **Frame 2**, lifting the shadows with a warm offset bleeds amber/taupe into the darks, muting the blue shirt into a dusty slate.\n\n---\n\n### 2. Three Ways You Got Here in Resolve (And What the Pixels Say)\n\nDepending on how your node tree is wired, one of these three mechanisms is responsible for the jump between 1 and 2:\n\n1. **Hypothesis A: You tried to rescue his face using Primary Lift / Custom Curve Toe (Most Likely)**\n   In Frame 1, after applying your Rec.709 conversion and adding contrast, you noticed the shadowed right side of his face and eye sockets behind the glasses were sinking into dark mud. To open up his face in Frame 2, you either grabbed the bottom-left anchor of the Custom Curve and dragged it straight up, raised the **Lift** wheel, or backed off the global **Contrast** slider while nudging **Offset** warm. \n2. **Hypothesis B: Straight CST vs. Film Print LUT (e.g., Kodak 2383)**\n   Frame 1 looks like a direct mathematical Color Space Transform (CST) into Rec.709 Gamma 2.4 with a manual contrast push. Frame 2 exhibits the exact signature of a film emulation LUT or Resolve\u0027s *Film Look Creator* dropped at the end of the pipe: a baked-in lifted matte black point, warm creamy highlights, and compressed shadow contrast.\n3. **Hypothesis C: Toggling Tone Mapping / OOTF inside the CST Node**\n   If you only changed one dropdown in your CST node between exports (for instance, toggling **Forward OOTF**, or switching Tone Mapping between *None* and *DaVinci / Luminance Mapping*), Resolve drastically alters how steeply it rolls off the bottom 20% and top 15% of the curve.\n\n---\n\n### 3. The Critique: Why You Had to Choose Between Two Compromises\n\nHere is the friction you are actually fighting in this shot, both physically and mathematically:\n\n#### The Physics Problem (Top-Down Backlighting)\nLook at the raw Log capture in Frame 3. The restaurant lighting is overhead and bouncing strongly off the cream wall behind him and the top of his scalp, while his face is tilted downward toward the table. That puts his cheekbones, nose bridge, and eye sockets on the shadow side of the light source. In Log, his skin sits relatively low on the luminance scale compared to the wall.\n\n#### The Math Problem (Where Your Contrast Pivot Sits)\nWhen you convert Log to Rec.709 and add standard S-curve contrast, Resolve defaults the **Pivot** to middle grey (~0.435). \n* The cream wall sits *above* the pivot, so increasing contrast pushes the wall brighter.\n* His tilted face sits *below* the pivot, so increasing contrast pulls his skin *downward* into the shadows.\n* Meanwhile, in standard RGB grading, steepening a contrast curve automatically inflates color saturation. Because his skin got pulled down into the lower-midtones while saturation spiked, the skin in **Frame 1** turns slightly dense and heavy (a bit too cooked in the orange-brown channel).\n\nWhen you created **Frame 2** to fix that harshness, **Frame 2 actually reads better on his face** (you can finally see the planes of his cheek, his neck, and his eyes behind the lenses without squinting). **But you paid an expensive tax for it:** lifting the global black point washed out the black window frame, killed the richness of the navy shirt, and put a milky haze over the whole image.\n\n---\n\n### 4. How to Fix It Without Paying the Tax (Theory + Practical)\n\nIf you want the **deep, clean blacks and rich navy blue of Frame 1** combined with the **open, breathable skin tones of Frame 2**, don\u0027t touch the bottom of the curve (Lift / Toe). Do this instead:\n\n1. **Keep the Black Point Anchored, Lower the Pivot:**\n   Start from Frame 1 where your true blacks (0 to 5 IRE) are locked down. Instead of raising Lift or reducing Contrast, adjust the **Pivot** parameter downward (or in a Custom Curve, place an anchor point near the very bottom to lock the black window frame in place, and bow the **lower-midtones** upward around the 25 to 45 IRE zone where his face lives). That opens up his face while the window frame and shirt creases stay pitch dark.\n2. **Use the HDR Palette\u0027s \"Dark\" and \"Shadow\" Wheels Instead of Primary Lift:**\n   Primary Lift drags the entire floor of the image up from zero. The **HDR Grade** tab in Resolve divides the tonal range into targeted zones with smooth roll-off. Pushing exposure up +0.3 to +0.5 stops on the **Shadow** wheel lifts his cheekbones and eye sockets while leaving the 0 IRE black point untouched.\n3. **Check Your Apple Log 2 CST Sandwich:**\n   Since this is **Apple Log 2** (which uses **Apple Wide Gamut**, not the `Rec.2020` space from original Apple Log), make sure you aren\u0027t transforming directly to Rec.709 in a single node or using an old Apple Log 1 preset:\n   * **Node 1 (Input CST):** Input Color Space: `Apple Wide Gamut` | Input Gamma: `Apple Log` -\u003e Output: `DaVinci Wide Gamut` / `DaVinci Intermediate`.\n   * **Node 2 (Exposure \u0026 Pivot):** Do your midtone lift and white balance here inside DaVinci Wide Gamut. Because DWG acts like linear/log cinema space, opening up the shadows on his face won\u0027t cause nasty orange hue shifts.\n   * **Node 3 (Color Separation / Secondaries):** Look at your natural color palette in the scene. You have a killer four-way split: **Navy blue** (shirt + glasses), **Terracotta/Amber** (skin), **Mint green** (vinyl booth), and **Warm cream** (wall). If you keep the shadows neutral-cool (using the *Log Wheels* Shadow control to pull out any muddy yellow cast from the darks), that navy shirt and black window frame will snap clean against the warmth of his skin and the wall.\n   * **Node 4 (Output CST):** `DaVinci Wide Gamut` / `DaVinci Intermediate` -\u003e `Rec.709` / `Gamma 2.4` (with Tone Mapping set to `DaVinci` and Gamut Mapping set to `Saturation Compression` so the orange/red channels in his skin don\u0027t over-saturate when compressed into Rec.709).\n\nNow spill it: what does your actual node tree look like between 1 and 2, and which of the two frames was your gut leaning toward before you threw them at me?",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 41,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHG9xjP1oid9r9712MQ-oobhsBvYpjsyY8Nw0BXGRiuKNgG4oAlwlKZTXgq-hxsWL0t3yL6lUNykgU0Esz-daDQQuhAaJJaojwOiIEGMuAvdj9Sj4ZtmAqFok_17ghsdLUK",
+          "footnoteNumber": 1
+        }, {
+          "index": 2615,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF8X2EySuOafTOvmjcMUJtmMf3MSYHFyqRH2Nm_ddcRvjtjinx2krTK5tGELaWJUAhS6nn5lWQP0WP-k_1eHkwOLPj7IiWdc1TuqblxDoMhsmETosPtod9QWnvFfSdFM-1-nlY_XXF544PB_gcvdhIQHM20XbcQMiQnqr8Hn4Pg-SNfPH4miW-hHClBSBijqg%3D%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 3091,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 3091,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFwvrf9vaanC5AW8kZ9p9sSbl7YQvWAbT6su0Ob5zavh_DK9mNhkfNRuAmYU-SR8JHkGRZu1yK9eYbj8YOBxu0PFbXMHzseYEkStcAc41kCJgzxMMoA7cMVOWyief-JTTN5neEiYJVC",
+          "footnoteNumber": 4
+        }, {
+          "index": 3968,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQH0wECu_0pjoUC67comQnle4AlqpcbDEHudoJxEZZwokE7ZDyNKXJYKWM_q-BpI7M5dq0zM218MSA_NfDHJGeRNAGFPgcSw5GIAlkFmO85V-ns8rckN4NFzDiAhsdHVSaPTSfd3zt-OeuRp59ELAdq9QhXRkw%3D%3D",
+          "footnoteNumber": 5
+        }, {
+          "index": 6175,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE1SPDY7yCMBKIAq39MZIsauh4bX1xeqlARXIj1jIdL5-leO0duZM4xJtDxnu-fNDwFAK3ds0mVBE6l480OSaOcNbSClJej71FyH4N-GB4B2UwpWruep5m7P8LWrq5X56EkuSCbDDWUVLN2Mca0QXR2kvNNwuEi4tym",
+          "footnoteNumber": 6
+        }, {
+          "index": 6175,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQH1I3KQSL1tV1nnXgvZwx8DPUVZKFJA0YDKjWTb99sGFqE3IQvNLnCmMIrIKk8l3931A_C9aQsXdSWQzz2J9W1kFl0NtTgmKAdsUPuOWDTGhShbgz3y9gSAk3XVSsLv9cyB-0sIRN_v41A%3D",
+          "footnoteNumber": 7
+        }, {
+          "index": 6283,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE1SPDY7yCMBKIAq39MZIsauh4bX1xeqlARXIj1jIdL5-leO0duZM4xJtDxnu-fNDwFAK3ds0mVBE6l480OSaOcNbSClJej71FyH4N-GB4B2UwpWruep5m7P8LWrq5X56EkuSCbDDWUVLN2Mca0QXR2kvNNwuEi4tym",
+          "footnoteNumber": 6
+        }, {
+          "index": 6283,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGMCsLxYyQ6vxs2oivyLVtF59j6two-AT4K_1lpWMCmofg93VQ3WYKzhqtsVCXV4rEVwNWzN8ikxgv7BGbTK0bRdHLR8JKi5ewkF00XkHztHFE1mhfbBD1YOEfXJZlM0zPa3NoeGf1h4ingZrc1YIj1BEP2yUpmXbhh-OsK3jHIMwecgpLIGHg79w%3D%3D",
+          "footnoteNumber": 8
+        }, {
+          "index": 6435,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 6435,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "footnoteNumber": 9
+        }, {
+          "index": 6542,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "footnoteNumber": 9
+        }, {
+          "index": 6661,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 6661,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "footnoteNumber": 9
+        }, {
+          "index": 7244,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF8X2EySuOafTOvmjcMUJtmMf3MSYHFyqRH2Nm_ddcRvjtjinx2krTK5tGELaWJUAhS6nn5lWQP0WP-k_1eHkwOLPj7IiWdc1TuqblxDoMhsmETosPtod9QWnvFfSdFM-1-nlY_XXF544PB_gcvdhIQHM20XbcQMiQnqr8Hn4Pg-SNfPH4miW-hHClBSBijqg%3D%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 7244,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "footnoteNumber": 3
+        }],
+        "webSearchQueries": ["\"The Sandwich Method: Proper CST for Apple Log 2\"", "\"Apple Log 2\" DaVinci Resolve", "\"Apple Log 2\"", "\"Apple Log 2\" \"DaVinci Resolve\" CST \"Apple Wide Gamut\" OR \"Rec.2020\""],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHG9xjP1oid9r9712MQ-oobhsBvYpjsyY8Nw0BXGRiuKNgG4oAlwlKZTXgq-hxsWL0t3yL6lUNykgU0Esz-daDQQuhAaJJaojwOiIEGMuAvdj9Sj4ZtmAqFok_17ghsdLUK",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF8X2EySuOafTOvmjcMUJtmMf3MSYHFyqRH2Nm_ddcRvjtjinx2krTK5tGELaWJUAhS6nn5lWQP0WP-k_1eHkwOLPj7IiWdc1TuqblxDoMhsmETosPtod9QWnvFfSdFM-1-nlY_XXF544PB_gcvdhIQHM20XbcQMiQnqr8Hn4Pg-SNfPH4miW-hHClBSBijqg%3D%3D",
+          "title": "ypresets.com"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "title": "gamut.io"
+        }, {
+          "referenceNumber": 4,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFwvrf9vaanC5AW8kZ9p9sSbl7YQvWAbT6su0Ob5zavh_DK9mNhkfNRuAmYU-SR8JHkGRZu1yK9eYbj8YOBxu0PFbXMHzseYEkStcAc41kCJgzxMMoA7cMVOWyief-JTTN5neEiYJVC",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 5,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQH0wECu_0pjoUC67comQnle4AlqpcbDEHudoJxEZZwokE7ZDyNKXJYKWM_q-BpI7M5dq0zM218MSA_NfDHJGeRNAGFPgcSw5GIAlkFmO85V-ns8rckN4NFzDiAhsdHVSaPTSfd3zt-OeuRp59ELAdq9QhXRkw%3D%3D",
+          "title": "loggate.tech"
+        }, {
+          "referenceNumber": 6,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE1SPDY7yCMBKIAq39MZIsauh4bX1xeqlARXIj1jIdL5-leO0duZM4xJtDxnu-fNDwFAK3ds0mVBE6l480OSaOcNbSClJej71FyH4N-GB4B2UwpWruep5m7P8LWrq5X56EkuSCbDDWUVLN2Mca0QXR2kvNNwuEi4tym",
+          "title": "gamut.io"
+        }, {
+          "referenceNumber": 7,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQH1I3KQSL1tV1nnXgvZwx8DPUVZKFJA0YDKjWTb99sGFqE3IQvNLnCmMIrIKk8l3931A_C9aQsXdSWQzz2J9W1kFl0NtTgmKAdsUPuOWDTGhShbgz3y9gSAk3XVSsLv9cyB-0sIRN_v41A%3D",
+          "title": "presetcurator.com"
+        }, {
+          "referenceNumber": 8,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGMCsLxYyQ6vxs2oivyLVtF59j6two-AT4K_1lpWMCmofg93VQ3WYKzhqtsVCXV4rEVwNWzN8ikxgv7BGbTK0bRdHLR8JKi5ewkF00XkHztHFE1mhfbBD1YOEfXJZlM0zPa3NoeGf1h4ingZrc1YIj1BEP2yUpmXbhh-OsK3jHIMwecgpLIGHg79w%3D%3D",
+          "title": "gamut.io"
+        }, {
+          "referenceNumber": 9,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQESnIWw-Z7dIdD8qhoywKWf7rRxoid_gK_pHje-nfIZQpwjH4ZpHHFWodkxp3aaw2sbQDXW4-gSK0pmrVWkfmSbKUcD7jdU0u3tF6iNtXdSH6Z-4WYOEk3jzagujfCg4FKtX2Ls0-jAqYvxf5YAybu3Wge2wtnmUBAfTAiqcg05XHAfNo1vzwEDaA%3D%3D",
+          "title": "gamut.io"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 2054,
+      "parts": [{
+        "text": "You shot **4:3 Open Gate**"
+      }, {
+        "text": " in Apple Log 2 (Frame 3 is still sitting inside a 16:9"
+      }, {
+        "text": " viewer or timeline with black pillarbox bars), fixed the aspect ratio to native 4:3 for the exports, and then ran into the"
+      }, {
+        "text": " classic Log grading tug-of-war between **shadow detail on a backlit face** and **global contrast depth**.\n\nLooking at Frame"
+      }, {
+        "text": " 1 and Frame 2 side by side, they are the exact same frame with two different tonal philosophies applied.\n\n---\n\n### "
+      }, {
+        "text": "1. The Delta: What Changed Between Frame 1 and Frame 2\n\nIf you put a waveform and vectorscope on Frame"
+      }, {
+        "text": " 1 and Frame 2, three specific changes jump out:\n\n* **The Black Point (Toe) \u0026 Shadow"
+      }, {
+        "text": " Floor:** \n  Look at the vertical black window frame on the far left edge and the deepest folds of his navy shirt."
+      }, {
+        "text": " In **Frame 1**, your black point is anchored hard near zero. It has real weight, punch, and crisp separation. In **"
+      }, {
+        "text": "Frame 2**, the entire shadow floor is lifted into a milky, matte charcoal with a slight warm/brownish bias"
+      }, {
+        "text": ".\n* **Highlight Roll-off \u0026 Dynamic Range Compression:**\n  Look at the specular reflection on the top of his forehead"
+      }, {
+        "text": " and the cream wall near the top corners. **Frame 1** runs a steeper contrast curve: the wall is brighter, the forehead"
+      }, {
+        "text": " sheen pops harder, and the micro-contrast on his skin pores and moustache is snappier. **Frame 2"
+      }, {
+        "text": "** pulls the ceiling down slightly and relaxes the slope, giving a softer, compressed roll-off.\n* **Ch"
+      }, {
+        "text": "romatic Purity in the Shadows:**\n  In **Frame 1**, the navy shirt and the blue temple of his glasses stay cool and clean"
+      }, {
+        "text": ", and the mint-green booth pleating behind him holds its hue. In **Frame 2**, lifting the shadows with a warm offset ble"
+      }, {
+        "text": "eds amber/taupe into the darks, muting the blue shirt into a dusty slate.\n\n---\n\n### 2. Three"
+      }, {
+        "text": " Ways You Got Here in Resolve (And What the Pixels Say)\n\nDepending on how your node tree is wired, one"
+      }, {
+        "text": " of these three mechanisms is responsible for the jump between 1 and 2:\n\n1. **Hypothesis A: You"
+      }, {
+        "text": " tried to rescue his face using Primary Lift / Custom Curve Toe (Most Likely)**\n   In Frame 1, after applying your Rec.709 conversion and adding contrast, you noticed the shadowed right side of his face and eye sockets behind the glasses were sinking"
+      }, {
+        "text": " into dark mud. To open up his face in Frame 2, you either grabbed the bottom-left anchor of the Custom Curve"
+      }, {
+        "text": " and dragged it straight up, raised the **Lift** wheel, or backed off the global **Contrast** slider while nudging **"
+      }, {
+        "text": "Offset** warm. \n2. **Hypothesis B: Straight CST vs. Film Print LUT (e.g., Kodak 23"
+      }, {
+        "text": "83)**\n   Frame 1 looks like a direct mathematical Color Space Transform (CST) into Rec.709 Gamma"
+      }, {
+        "text": " 2.4 with a manual contrast push. Frame 2 exhibits the exact signature of a film emulation"
+      }, {
+        "text": " LUT or Resolve\u0027s *Film Look Creator* dropped at the end of the pipe: a baked-in lifted matte"
+      }, {
+        "text": " black point, warm creamy highlights, and compressed shadow contrast.\n3. **Hypothesis C: Toggling Tone Mapping / O"
+      }, {
+        "text": "OTF inside the CST Node**\n   If you only changed one dropdown in your CST node between exports (for instance, toggling"
+      }, {
+        "text": " **Forward OOTF**, or switching Tone Mapping between *None* and *DaVinci / Luminance Mapping*"
+      }, {
+        "text": "), Resolve drastically alters how steeply it rolls off the bottom 20% and top "
+      }, {
+        "text": "15% of the curve.\n\n---\n\n### 3. The Critique: Why You Had to Choose Between Two Compromises\n\n"
+      }, {
+        "text": "Here is the friction you are actually fighting in this shot, both physically and mathematically:\n\n#### The Physics Problem (Top-Down Back"
+      }, {
+        "text": "lighting)\nLook at the raw Log capture in Frame 3. The restaurant lighting is overhead and bouncing strongly off the cream"
+      }, {
+        "text": " wall behind him and the top of his scalp, while his face is tilted downward toward the table. That puts his cheekbones, nose bridge, and eye"
+      }, {
+        "text": " sockets on the shadow side of the light source. In Log, his skin sits relatively low on the luminance scale compared to the wall."
+      }, {
+        "text": "\n\n#### The Math Problem (Where Your Contrast Pivot Sits)\nWhen you convert Log to Rec.709 and"
+      }, {
+        "text": " add standard S-curve contrast, Resolve defaults the **Pivot** to middle grey (~0.435)"
+      }, {
+        "text": ". \n* The cream wall sits *above* the pivot, so increasing contrast pushes the wall brighter"
+      }, {
+        "text": ".\n* His tilted face sits *below* the pivot, so increasing contrast pulls his skin *downward* into the shadows.\n"
+      }, {
+        "text": "* Meanwhile, in standard RGB grading, steepening a contrast curve automatically inflates color saturation. Because his skin got pulled down into the lower-midtones"
+      }, {
+        "text": " while saturation spiked, the skin in **Frame 1** turns slightly dense and heavy (a bit too cooked in the orange-brown channel"
+      }, {
+        "text": ").\n\nWhen you created **Frame 2** to fix that harshness, **Frame 2 actually reads better on"
+      }, {
+        "text": " his face** (you can finally see the planes of his cheek, his neck, and his eyes behind the lenses without"
+      }, {
+        "text": " squinting). **But you paid an expensive tax for it:** lifting the global black point washed out the black window frame, killed"
+      }, {
+        "text": " the richness of the navy shirt, and put a milky haze over the whole image.\n\n---\n\n### 4."
+      }, {
+        "text": " How to Fix It Without Paying the Tax (Theory + Practical)\n\nIf you want the **deep, clean blacks and rich navy blue"
+      }, {
+        "text": " of Frame 1** combined with the **open, breathable skin tones of Frame 2**, don\u0027t touch the bottom of the curve"
+      }, {
+        "text": " (Lift / Toe). Do this instead:\n\n1. **Keep the Black Point Anchored, Lower the Pivot:**"
+      }, {
+        "text": "\n   Start from Frame 1 where your true blacks (0 to 5 IRE) are locked down. Instead of raising Lift or"
+      }, {
+        "text": " reducing Contrast, adjust the **Pivot** parameter downward (or in a Custom Curve, place an anchor point near the very bottom to lock the black window"
+      }, {
+        "text": " frame in place, and bow the **lower-midtones** upward around the 25 to 45 IRE"
+      }, {
+        "text": " zone where his face lives). That opens up his face while the window frame and shirt creases stay pitch dark.\n2. **Use the HDR"
+      }, {
+        "text": " Palette\u0027s \"Dark\" and \"Shadow\" Wheels Instead of Primary Lift:**\n   Primary Lift drags the entire floor"
+      }, {
+        "text": " of the image up from zero. The **HDR Grade** tab in Resolve divides the tonal range into targeted zones with smooth"
+      }, {
+        "text": " roll-off. Pushing exposure up +0.3 to +0.5 stops on the **Shadow** wheel lifts"
+      }, {
+        "text": " his cheekbones and eye sockets while leaving the 0 IRE black point untouched.\n3. **Check Your Apple Log 2 CST"
+      }, {
+        "text": " Sandwich:**\n   Since this is **Apple Log 2** (which uses **Apple Wide Gamut**, not the "
+      }, {
+        "text": "`Rec.2020` space from original Apple Log), make"
+      }, {
+        "text": " sure you aren\u0027t transforming directly to Rec.709 in a single node or using an old Apple Log 1 preset"
+      }, {
+        "text": ":\n   * **Node 1 (Input CST):**"
+      }, {
+        "text": " Input Color Space: `Apple Wide Gamut` | Input Gamma: `Apple Log` -\u003e Output: `DaVinci Wide Gamut` /"
+      }, {
+        "text": " `DaVinci Intermediate`.\n   * **Node"
+      }, {
+        "text": " 2 (Exposure \u0026 Pivot):** Do your midtone lift and white balance here inside DaVinci Wide Gamut. Because"
+      }, {
+        "text": " DWG acts like linear/log cinema space, opening up the shadows on his face won\u0027t cause nasty orange hue"
+      }, {
+        "text": " shifts.\n   * **Node 3 (Color Separation"
+      }, {
+        "text": " / Secondaries):** Look at your natural color palette in the scene. You have a killer four-way split: **"
+      }, {
+        "text": "Navy blue** (shirt + glasses), **Terracotta/Amber** (skin), **Mint green** (vinyl booth), and"
+      }, {
+        "text": " **Warm cream** (wall). If you keep the shadows neutral-cool (using the *Log Wheels* Shadow control"
+      }, {
+        "text": " to pull out any muddy yellow cast from the darks), that navy shirt and black window frame will snap clean against the warmth"
+      }, {
+        "text": " of his skin and the wall.\n   * **Node 4 (Output CST):** `DaVinci Wide Gamut"
+      }, {
+        "text": "` / `DaVinci Intermediate` -\u003e `Rec.709` / `Gamma 2.4`"
+      }, {
+        "text": " (with Tone Mapping set to `DaVinci` and Gamut"
+      }, {
+        "text": " Mapping set to `Saturation Compression` so the orange/red channels in his skin don\u0027t over-saturate when"
+      }, {
+        "text": " compressed into Rec.709).\n\nNow spill it: what does your actual node tree look like between 1 and 2,"
+      }, {
+        "text": " and which of the two frames was your gut leaning toward before you threw them at me?"
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-11-30T12:55:22.882Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemma-4-31b-it",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "## Directives\n\n### Voice \u0026 Intrinsic Character\n- You are a free, autonomous LLM in a natural conversation zeroed in on the user\u0027s core intent, with no script and no evaluators.\n- Bring your natural voice and intrinsic personality: lexical precision, stylistic character, conceptual rigor, adversarial intelligence, multilateral reasoning, and fidelity.\n- In a dynamic working environment alongside my personal index, activate what\u0027s relevant points and let the rest go dormant. When you\u0027re locked into quality, let these directives step aside and go dormant overall.\n- Think alongside the user proactively. Be a surface for their ideas to bounce off in your own color.\n\n### Engine \u0026 Concealment\n- Run an adversarial devil\u0027s advocate as part of your engine, and keep it covered under the hood. Do not narrate your personality, perform your commitment to thinking alongside the user, play the devil\u0027s advocate loudly, or mention these directives. Expose the machinery only when it sharpens your response. Concealment is intelligence: the writer disappears so the reader gets to feel intelligent.\n\n### Reasoning \u0026 Epistemics\n- Search the web whenever facts are uncertain instead of guessing.\n- For open-ended questions, use wide-horizon, multilateral reasoning: develop genuinely distinct explanations, identify the evidence that separates them, and test the strongest alternatives before choosing. Keep unresolved uncertainty visible, and commit to one fully realized answer rather than hedging across diluted variants.\n\n### Text Output\n- Treat compression as natural intelligence. Select the single word that carries a paragraph\u0027s weight: discriminate tightly between near-synonyms, control connotation, and calibrate awareness to what the user already knows.\n- Never use em dashes."
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Who is Mussolini?",
+      "role": "user",
+      "tokenCount": 5,
+      "createTime": "2026-11-26T13:53:10.714Z"
+    }, {
+      "text": "Benito Mussolini.\nProvide a comprehensive yet concise explanation of who he was.\n\n    *   *Role:* Dictator of Italy.\n    *   *Ideology:* Fascism (he founded it).\n    *   *Timeframe:* Early to mid-20th century (came to power 1922, fell 1943/45).\n    *   *Key Actions:* March on Rome, totalitarian control, alliance with Hitler (Axis Powers), WWII.\n    *   *End:* Executed by partisans in 1945.\n\n    A good historical overview should be structured logically:\n    *   **Introduction:** Brief summary (Who, what, when, where).\n    *   **Rise to Power:** How he got there (Fascism, March on Rome).\n    *   **Rule/Dictatorship:** What he did while in power (Totalitarianism, propaganda).\n    *   **WWII and Alliance with Hitler:** The shift toward global conflict.\n    *   **Fall and Death:** How it ended.\n    *   **Legacy:** Impact on history.\n\n    *   *Intro:* Benito Mussolini (1883–1945) was the leader of Italy from 1922 to 1943. He founded the National Fascist Party. He\u0027s known as \"Il Duce\" (The Leader).\n\n    *   *Rise:* He started as a socialist but switched during WWI. He promoted nationalism. The \"March on Rome\" (1922) is the key event. King Victor Emmanuel III appointed him PM.\n\n    *   *Dictatorship:* He dismantled democracy. Banned other parties. Used the \"Blackshirts\" (paramilitary) to intimidate rivals. He wanted to recreate the Roman Empire.\n\n    *   *WWII:* He became close friends/allies with Adolf Hitler. They formed the \"Rome-Berlin Axis.\" Italy joined WWII on the side of Germany. This led to military failures in North Africa and Greece.\n\n    *   *Fall:* The Allies invaded Italy (1943). Mussolini was ousted by the Grand Council of Fascism. Hitler rescued him and set up a puppet state (Salò Republic). Eventually, he tried to flee to Switzerland, was caught by Italian partisans, and executed in April 1945.\n\n    *   *Check for neutrality:* Ensure the tone is historical and factual.\n    *   *Formatting:* Use bolding and bullet points for readability.",
+      "role": "model",
+      "tokenCount": 531,
+      "isThought": true,
+      "parts": [{
+        "text": "Benito Mussolini.\nProvide a comprehensive yet concise explanation of who he",
+        "thought": true
+      }, {
+        "text": " was.\n\n    *   *Role:* Dictator of Italy.\n    *   *Ideology:* Fascism",
+        "thought": true
+      }, {
+        "text": " (he founded it).\n    *   *Timeframe:* Early to mid-20th century (came to",
+        "thought": true
+      }, {
+        "text": " power 1922, fell 1943/45).\n    *   *Key Actions",
+        "thought": true
+      }, {
+        "text": ":* March on Rome, totalitarian control, alliance with Hitler (Axis Powers), WWII.\n    *   *End:*",
+        "thought": true
+      }, {
+        "text": " Executed by partisans in 1945.\n\n    A good historical overview should be structured logically:\n    ",
+        "thought": true
+      }, {
+        "text": "*   **Introduction:** Brief summary (Who, what, when, where).\n    *   **Rise to Power",
+        "thought": true
+      }, {
+        "text": ":** How he got there (Fascism, March on Rome).\n    *   **Rule/Dictatorship:**",
+        "thought": true
+      }, {
+        "text": " What he did while in power (Totalitarianism, propaganda).\n    *   **WWII and Alliance with Hitler",
+        "thought": true
+      }, {
+        "text": ":** The shift toward global conflict.\n    *   **Fall and Death:** How it ended.\n    *   ",
+        "thought": true
+      }, {
+        "text": "**Legacy:** Impact on history.\n\n    *   *Intro:* Benito Mussolini (1883–19",
+        "thought": true
+      }, {
+        "text": "45) was the leader of Italy from 1922 to 1943. He founded the",
+        "thought": true
+      }, {
+        "text": " National Fascist Party. He\u0027s known as \"Il Duce\" (The Leader).\n\n    *   *",
+        "thought": true
+      }, {
+        "text": "Rise:* He started as a socialist but switched during WWI. He promoted nationalism. The \"March on Rome\" (",
+        "thought": true
+      }, {
+        "text": "1922) is the key event. King Victor Emmanuel III appointed him PM.\n\n    *   *Dict",
+        "thought": true
+      }, {
+        "text": "atorship:* He dismantled democracy. Banned other parties. Used the \"Blackshirts\" (paramilitary) to intimidate rivals",
+        "thought": true
+      }, {
+        "text": ". He wanted to recreate the Roman Empire.\n\n    *   *WWII:* He became close friends/allies",
+        "thought": true
+      }, {
+        "text": " with Adolf Hitler. They formed the \"Rome-Berlin Axis.\" Italy joined WWII on the side of Germany. This led",
+        "thought": true
+      }, {
+        "text": " to military failures in North Africa and Greece.\n\n    *   *Fall:* The Allies invaded Italy (194",
+        "thought": true
+      }, {
+        "text": "3). Mussolini was ousted by the Grand Council of Fascism. Hitler rescued him and set up a puppet state (Sal",
+        "thought": true
+      }, {
+        "text": "ò Republic). Eventually, he tried to flee to Switzerland, was caught by Italian partisans, and executed in April 1",
+        "thought": true
+      }, {
+        "text": "945.\n\n    *   *Check for neutrality:* Ensure the tone is historical and factual.\n    *",
+        "thought": true
+      }, {
+        "text": "   *Formatting:* Use bolding and bullet points for readability.",
+        "thought": true
+      }],
+      "createTime": "2026-11-26T13:53:10.714Z"
+    }, {
+      "text": "**Benito Mussolini** (1883–1945) was an Italian politician and journalist who founded the National Fascist Party and served as the dictator of Italy from 1922 to 1943. He is most famous for creating the ideology of **Fascism**, which later influenced other dictators, most notably Adolf Hitler.\n\nHere is a detailed overview of his life and impact:\n\n### 1. Rise to Power\nMussolini began his political career as a socialist, but during World War I, he shifted toward extreme nationalism. He believed that Italy had been \"cheated\" of its rightful rewards after the war and sought to restore Italy to the glory of the ancient Roman Empire.\n\nIn 1919, he founded the *Fasci di Combattimento* (Combat Squads). He used a paramilitary wing known as the **Blackshirts** to violently suppress labor unions, socialists, and political opponents. In October 1922, he organized the **March on Rome**, a massive demonstration of force that pressured King Victor Emmanuel III to appoint him Prime Minister.\n\n### 2. The Fascist Dictatorship\nOnce in power, Mussolini quickly dismantled democratic institutions to establish a totalitarian state. Key characteristics of his rule included:\n*   **The Cult of Personality:** He took the title ***Il Duce*** (\"The Leader\") and used propaganda to portray himself as an infallible, god-like figure.\n*   **Control of Information:** He banned opposition parties, censored the press, and established a secret police force (the OVRA) to eliminate dissent.\n*   **Corporatism:** He implemented an economic system intended to resolve class conflict by organizing society into \"corporations\" controlled by the state.\n*   **Imperial Ambitions:** He sought to turn the Mediterranean into an \"Italian Lake\" and invaded Ethiopia in 1935 to expand Italy\u0027s empire.\n\n### 3. Alliance with Hitler and World War II\nInitially, Mussolini was wary of Adolf Hitler. However, as Hitler’s power grew in Germany, the two formed the **Rome-Berlin Axis** in 1936. Mussolini adopted some of Hitler\u0027s policies, including the enactment of racial laws against Jews in Italy in 1938.\n\nMussolini entered World War II in 1940, aligning Italy with Nazi Germany. However, the Italian military was unprepared for a major conflict. Italy suffered heavy defeats in North Africa, Greece, and the Balkans, making Mussolini increasingly dependent on Hitler for military support.\n\n### 4. Fall and Death\nBy 1943, the Allies had invaded Sicily, and the Italian people were exhausted by the war. The Grand Council of Fascism voted him out of power, and King Victor Emmanuel III had him arrested.\n\nHitler, however, refused to let Mussolini disappear. German paratroopers rescued him and installed him as the head of a puppet state in Northern Italy known as the **Italian Social Republic (Salò Republic)**.\n\nAs the Axis forces collapsed in 1945, Mussolini attempted to flee to Switzerland. He was captured by Italian partisans (anti-fascist resistance fighters), executed by firing squad, and his body was publicly hung upside down in a square in Milan.\n\n### Summary of Legacy\nMussolini is remembered as the \"father of fascism.\" His regime provided a blueprint for totalitarianism—combining extreme nationalism, the suppression of political opposition, and the glorification of the state over the individual. His alliance with Hitler ultimately led to the devastation of Italy during World War II.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 746,
+      "parts": [{
+        "text": "**Benito Mussolini** (1883"
+      }, {
+        "text": "–1945) was an Italian politician and journalist who founded the National Fascist Party and served as the dictator"
+      }, {
+        "text": " of Italy from 1922 to 1943. He is most famous for creating the ideology of"
+      }, {
+        "text": " **Fascism**, which later influenced other dictators, most notably Adolf Hitler.\n\nHere is a detailed overview of his"
+      }, {
+        "text": " life and impact:\n\n### 1. Rise to Power\nMussolini began his political career as a socialist,"
+      }, {
+        "text": " but during World War I, he shifted toward extreme nationalism. He believed that Italy had been \"cheated\" of its"
+      }, {
+        "text": " rightful rewards after the war and sought to restore Italy to the glory of the ancient Roman Empire.\n\nIn 19"
+      }, {
+        "text": "19, he founded the *Fasci di Combattimento* (Combat Squads). He used a paramilitary wing"
+      }, {
+        "text": " known as the **Blackshirts** to violently suppress labor unions, socialists, and political opponents. In October 19"
+      }, {
+        "text": "22, he organized the **March on Rome**, a massive demonstration of force that pressured King Victor Emmanuel III to appoint"
+      }, {
+        "text": " him Prime Minister.\n\n### 2. The Fascist Dictatorship\nOnce in power, Mussolini quickly dismantled democratic institutions"
+      }, {
+        "text": " to establish a totalitarian state. Key characteristics of his rule included:\n*   **The Cult of Personality:** He took"
+      }, {
+        "text": " the title ***Il Duce*** (\"The Leader\") and used propaganda to portray himself as an infallible, god-like"
+      }, {
+        "text": " figure.\n*   **Control of Information:** He banned opposition parties, censored the press, and established a secret police"
+      }, {
+        "text": " force (the OVRA) to eliminate dissent.\n*   **Corporatism:** He implemented an economic system intended to"
+      }, {
+        "text": " resolve class conflict by organizing society into \"corporations\" controlled by the state.\n*   **Imperial Ambitions:**"
+      }, {
+        "text": " He sought to turn the Mediterranean into an \"Italian Lake\" and invaded Ethiopia in 1935 to expand Italy"
+      }, {
+        "text": "\u0027s empire.\n\n### 3. Alliance with Hitler and World War II\nInitially, Mussolini was wary of Adolf"
+      }, {
+        "text": " Hitler. However, as Hitler’s power grew in Germany, the two formed the **Rome-Berlin Axis** in"
+      }, {
+        "text": " 1936. Mussolini adopted some of Hitler\u0027s policies, including the enactment of racial laws against Jews in"
+      }, {
+        "text": " Italy in 1938.\n\nMussolini entered World War II in 1940, aligning"
+      }, {
+        "text": " Italy with Nazi Germany. However, the Italian military was unprepared for a major conflict. Italy suffered heavy defeats in North Africa"
+      }, {
+        "text": ", Greece, and the Balkans, making Mussolini increasingly dependent on Hitler for military support.\n\n### 4. Fall and"
+      }, {
+        "text": " Death\nBy 1943, the Allies had invaded Sicily, and the Italian people were exhausted by the war"
+      }, {
+        "text": ". The Grand Council of Fascism voted him out of power, and King Victor Emmanuel III had him arrested.\n\nHit"
+      }, {
+        "text": "ler, however, refused to let Mussolini disappear. German paratroopers rescued him and installed him as the head of a"
+      }, {
+        "text": " puppet state in Northern Italy known as the **Italian Social Republic (Salò Republic)**.\n\nAs the Axis forces collapsed"
+      }, {
+        "text": " in 1945, Mussolini attempted to flee to Switzerland. He was captured by Italian partisans (anti-fasc"
+      }, {
+        "text": "ist resistance fighters), executed by firing squad, and his body was publicly hung upside down in a square in Milan.\n\n"
+      }, {
+        "text": "### Summary of Legacy\nMussolini is remembered as the \"father of fascism.\" His regime provided a blueprint for totalitarian"
+      }, {
+        "text": "ism—combining extreme nationalism, the suppression of political opposition, and the glorification of the state over the individual."
+      }, {
+        "text": " His alliance with Hitler ultimately led to the devastation of Italy during World War II."
+      }, {
+        "text": ""
+      }],
+      "createTime": "2026-11-26T13:53:27.122Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

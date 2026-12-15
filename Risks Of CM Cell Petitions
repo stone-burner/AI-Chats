@@ -1,0 +1,131 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless regular life, because I’m an embodiment of sandpaper in relationship with life\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Bro can I write a greviance directly to CM cell but what would be the unintended consequences? \nCan I share my draft?",
+      "role": "user",
+      "tokenCount": 29,
+      "createTime": "2026-10-25T18:59:23.889Z"
+    }, {
+      "text": "**Assessing User Inquiry**\n\nI\u0027m currently dissecting the user\u0027s request, specifically focusing on how to write a grievance to the CM Cell in Tamil Nadu. I\u0027m framing it as a series of questions to get a clear picture of their desired outcome and how best to proceed. Further investigation is needed to determine the best method.\n\n\n**Analyzing Potential Ramifications**\n\nNow, I\u0027m delving deeper into potential ramifications. I\u0027m considering unintended consequences, specifically the likelihood of complaints being routed back to the very departments or local officials the user is likely criticizing. This could lead to local level backlash. I\u0027ve also confirmed that anyone can submit a grievance directly, through online portals.\n\n\n**Evaluating Anonymity Concerns**\n\nI\u0027m now zeroing in on the loss of anonymity. I\u0027m imagining scenarios where complainants face direct contact from criticized officials, potentially leading to repercussions. I\u0027m also considering bureaucratic ping-pong, as jurisdictional issues could create frustrating delays and reset the grievance process. These factors significantly impact the user\u0027s experience.\n\n\n**Refining the Feedback**\n\nI\u0027m now eager to see the user\u0027s draft! I want to provide specific and actionable feedback. My focus will be on ensuring the language is clear, the rhetoric is effective, and the structure is impactful. I\u0027ll flag any potential vulnerabilities or bureaucratic pitfalls. I\u0027ll advise how to make it sound observant and practical. I want to point out the problems of routing complaints straight down and the problems of anonymity.\n\n\n",
+      "role": "model",
+      "tokenCount": 851,
+      "isThought": true,
+      "parts": [{
+        "text": "**Assessing User Inquiry**\n\nI\u0027m currently dissecting the user\u0027s request, specifically focusing on how to write a grievance to the CM Cell in Tamil Nadu. I\u0027m framing it as a series of questions to get a clear picture of their desired outcome and how best to proceed. Further investigation is needed to determine the best method.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Potential Ramifications**\n\nNow, I\u0027m delving deeper into potential ramifications. I\u0027m considering unintended consequences, specifically the likelihood of complaints being routed back to the very departments or local officials the user is likely criticizing. This could lead to local level backlash. I\u0027ve also confirmed that anyone can submit a grievance directly, through online portals.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Evaluating Anonymity Concerns**\n\nI\u0027m now zeroing in on the loss of anonymity. I\u0027m imagining scenarios where complainants face direct contact from criticized officials, potentially leading to repercussions. I\u0027m also considering bureaucratic ping-pong, as jurisdictional issues could create frustrating delays and reset the grievance process. These factors significantly impact the user\u0027s experience.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining the Feedback**\n\nI\u0027m now eager to see the user\u0027s draft! I want to provide specific and actionable feedback. My focus will be on ensuring the language is clear, the rhetoric is effective, and the structure is impactful. I\u0027ll flag any potential vulnerabilities or bureaucratic pitfalls. I\u0027ll advise how to make it sound observant and practical. I want to point out the problems of routing complaints straight down and the problems of anonymity.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-25T18:59:23.889Z"
+    }, {
+      "text": "Yes, you can write directly to the CM Cell. Anyone with an Aadhaar or a phone number can fire a petition into the portal (or via the CM Helpline / Mudhalvar Mugavari system in Tamil Nadu). \n\nBefore you drop the draft, here is the autopsy of what actually happens behind the screen and the unintended consequences of pulling the top-tier bureaucratic lever:\n\n### 1. The Switchboard Reality\nThe Chief Minister\u0027s office does not resolve grievances. They operate a glorified triage clearinghouse. An automated system (or a low-level clerk) reads two keywords, slaps a department tag on it, and routes it directly downward to the local authority: the exact Tahsildar, Municipal Commissioner, TANGEDCO Assistant Engineer, or Police Inspector who oversees your pin code.\n\n### 2. The Unintended Consequences\n\n*   **You lose anonymity immediately:** Your name, address, and phone number land on the desktop of the ground-level official you are likely complaining about (or circumventing). If your grievance involves encroachment, local corruption, or powerful neighbors, the counterparty usually finds out who pulled the pin within forty-eight hours.\n*   **The SLA Red-Flag Spite:** CM Cell petitions come with strict Service Level Agreement (SLA) timers. Local officials hate them because an open ticket turns red on their district collectorate dashboard. Instead of feeling chastised, an overworked bureaucrat often feels irritated that you escalated over their head, making them defensive rather than cooperative.\n*   **The Paper-Tiger Closure:** To stop their SLA timers from bleeding red, officers routinely submit false or non-committal closure reports. You will get an SMS saying \"Grievance Disposed\" with a PDF attached stating something vague like *\"Site inspected, matter under consideration\"* or *\"Petitioner advised to approach civil court.\"* Once marked closed, the CM Cell considers its job done, leaving you in an appeal loop.\n*   **Jurisdictional Ping-Pong:** If your issue touches more than one department (say, Corporation stormwater drains vs. Highway department roads), the ticket will bounce between them like a hot potato, each claiming it is the other\u0027s remit until someone closes it just to clear the docket.\n\n---\n\n### Drop the Draft\n\nPost it here. \n\nWhen you share it, mention briefly what the core outcome is that you actually want (e.g., getting a street light fixed, stopping a neighbor, or contesting an official\u0027s extortion). \n\nWe can examine:\n*   **The framing:** Stripping out emotional appeals and replacing them with administrative vocabulary that forces the official to act rather than dismiss it.\n*   **Vulnerability check:** Ensuring you do not inadvertently incriminate yourself or hand the local department an easy loophole to reject the petition on technical grounds.\n*   **Tone architecture:** Calibrating it so you read like an informed citizen who understands the procedural manual, not an erratic complainer destined for the spam pile.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 617,
+      "parts": [{
+        "text": "Yes, you can write directly to the CM Cell. Anyone with an Aadhaar or"
+      }, {
+        "text": " a phone number can fire a petition into the portal (or via the CM Helpline / Mudhalvar Mugavari system in Tamil Nadu). \n\n"
+      }, {
+        "text": "Before you drop the draft, here is the autopsy of what actually happens behind the screen and the unintended consequences of pulling the top"
+      }, {
+        "text": "-tier bureaucratic lever:\n\n### 1. The Switchboard Reality\nThe Chief Minister\u0027s office does not resolve grievances"
+      }, {
+        "text": ". They operate a glorified triage clearinghouse. An automated system (or a low-level clerk) reads two keywords, sl"
+      }, {
+        "text": "aps a department tag on it, and routes it directly downward to the local authority: the exact Tahsildar, Municipal"
+      }, {
+        "text": " Commissioner, TANGEDCO Assistant Engineer, or Police Inspector who oversees your pin code.\n\n### 2. The"
+      }, {
+        "text": " Unintended Consequences\n\n*   **You lose anonymity immediately:** Your name, address, and phone number land on the desktop"
+      }, {
+        "text": " of the ground-level official you are likely complaining about (or circumventing). If your grievance involves encroachment, local corruption"
+      }, {
+        "text": ", or powerful neighbors, the counterparty usually finds out who pulled the pin within forty-eight hours.\n*   **The SLA"
+      }, {
+        "text": " Red-Flag Spite:** CM Cell petitions come with strict Service Level Agreement (SLA) timers. Local officials hate them because"
+      }, {
+        "text": " an open ticket turns red on their district collectorate dashboard. Instead of feeling chastised, an overworked bureaucrat often feels"
+      }, {
+        "text": " irritated that you escalated over their head, making them defensive rather than cooperative.\n*   **The Paper-Tiger Closure"
+      }, {
+        "text": ":** To stop their SLA timers from bleeding red, officers routinely submit false or non-committal closure reports. You will get an"
+      }, {
+        "text": " SMS saying \"Grievance Disposed\" with a PDF attached stating something vague like *\"Site inspected, matter under consideration"
+      }, {
+        "text": "\"* or *\"Petitioner advised to approach civil court.\"* Once marked closed, the CM Cell considers its job done,"
+      }, {
+        "text": " leaving you in an appeal loop.\n*   **Jurisdictional Ping-Pong:** If your issue touches more than one department"
+      }, {
+        "text": " (say, Corporation stormwater drains vs. Highway department roads), the ticket will bounce between them like a hot potato, each claiming it"
+      }, {
+        "text": " is the other\u0027s remit until someone closes it just to clear the docket.\n\n---\n\n### Drop the Draft\n\nPost"
+      }, {
+        "text": " it here. \n\nWhen you share it, mention briefly what the core outcome is that you actually want (e."
+      }, {
+        "text": "g., getting a street light fixed, stopping a neighbor, or contesting an official\u0027s extortion). \n\nWe can examine"
+      }, {
+        "text": ":\n*   **The framing:** Stripping out emotional appeals and replacing them with administrative vocabulary that forces the official to act rather than"
+      }, {
+        "text": " dismiss it.\n*   **Vulnerability check:** Ensuring you do not inadvertently incriminate yourself or hand the local department an"
+      }, {
+        "text": " easy loophole to reject the petition on technical grounds.\n*   **Tone architecture:** Calibrating it so you read like an informed citizen"
+      }, {
+        "text": " who understands the procedural manual, not an erratic complainer destined for the spam pile."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-25T18:59:34.186Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

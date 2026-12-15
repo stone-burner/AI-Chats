@@ -1,0 +1,311 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "responseMimeType": "text/plain",
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "• Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understanding, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n__________________________________×_______________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "We were talking once, you identified my thinking multilateral sparse thinking like one where it bounces like high entropy particle inside a tesseract that\u0027s literally ADHD \nWhat\u0027s the term?",
+      "role": "user",
+      "tokenCount": 69,
+      "createTime": "2026-10-25T23:53:10.224Z"
+    }, {
+      "text": "{\n  \"most_likely_terms\": [\n    {\n      \"term\": \"Arborescent Thinking (or Tree-like Thinking)\",\n      \"context\": \"Psychology / Neurodivergence (ADHD \u0026 Giftedness)\",\n      \"description\": \"Contrasted with sequential/linear thinking. One thought simultaneously branches out into multiple sub-thoughts, each splitting further, creating a massive, sparse network of ideas exploding outward in a high-dimensional space.\"\n    },\n    {\n      \"term\": \"Stochastic Resonance / Brownian Motion Thinking\",\n      \"context\": \"Physics \u0026 Computational Neuroscience\",\n      \"description\": \"Describes the exact \u0027high-entropy particle bouncing\u0027 metaphor. In ADHD brains, background neural \u0027noise\u0027 (random bouncing) actually helps push weak, distant associative signals over the threshold, leading to sudden, unexpected leaps of intuition.\"\n    },\n    {\n      \"term\": \"Rhizomatic Thinking\",\n      \"context\": \"Philosophy / Cognitive Theory (Deleuze \u0026 Guattari)\",\n      \"description\": \"A non-hierarchical, multi-directional cognitive style where any node can immediately connect to any other node across dimensions without following a linear path.\"\n    },\n    {\n      \"term\": \"Polychronic / Multidimensional Divergent Thinking\",\n      \"context\": \"Cognitive Psychology\",\n      \"description\": \"Processing multiple streams of unrelated information simultaneously (multilateral) and jumping across sparse associative networks rather than following step-by-step logic.\"\n    },\n    {\n      \"term\": \"Hyper-Associative / Tangential Thinking\",\n      \"context\": \"Psychiatry \u0026 Neurobiology\",\n      \"description\": \"Driven by an uninhibited Default Mode Network (DMN) in ADHD. The brain rapidly ricochets between seemingly unrelated concepts because the \u0027filters\u0027 that keep thoughts on a single track are lowered.\"\n    },\n    {\n      \"term\": \"Quantum / Kaleidoscopic Thinking\",\n      \"context\": \"Metaphorical / Pop-Psychology\",\n      \"description\": \"Holding multiple shifting perspectives or bouncing across a 4D conceptual space (like a tesseract) where ideas exist in superposition until you lock onto one.\"\n    }\n  ],\n  \"why_it_links_to_adhd\": \"In neuroscience, ADHD is often characterized by low tonic dopamine and an overactive Default Mode Network (DMN). Instead of taking a low-entropy, direct path from A to B, the mind operates in a \u0027high-entropy\u0027 state (high randomness/exploration), rapidly ricocheting off the walls of a multi-dimensional conceptual space (the tesseract) to connect sparse, distant dots.\"\n}",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 566,
+      "isJson": true,
+      "parts": [{
+        "text": "{\n  \""
+      }, {
+        "text": "most_likely_terms\": [\n    {\n      \"term\": \""
+      }, {
+        "text": "Arborescent Thinking (or Tree-like Thinking)\",\n      \"context\": \"Psychology / Neurodivergence (ADHD \u0026 Giftedness)\",\n      \"description"
+      }, {
+        "text": "\": \"Contrasted with sequential/linear thinking. One thought simultaneously branches out into multiple sub-thoughts, each splitting further, creating a massive"
+      }, {
+        "text": ", sparse network of ideas exploding outward in a high-dimensional space.\"\n    },\n    {\n      \"term\": \"Sto"
+      }, {
+        "text": "chastic Resonance / Brownian Motion Thinking\",\n      \"context\": \"Physics \u0026 Computational Neuroscience\",\n      \"description\": \"Descri"
+      }, {
+        "text": "bes the exact \u0027high-entropy particle bouncing\u0027 metaphor. In ADHD brains, background neural \u0027noise\u0027 (random bouncing"
+      }, {
+        "text": ") actually helps push weak, distant associative signals over the threshold, leading to sudden, unexpected leaps of intuition.\"\n    },\n    {"
+      }, {
+        "text": "\n      \"term\": \"Rhizomatic Thinking\",\n      \"context\": \"Philosophy / Cognitive Theory (Deleuze \u0026 Guattari"
+      }, {
+        "text": ")\",\n      \"description\": \"A non-hierarchical, multi-directional cognitive style where any node can immediately connect to any other node across"
+      }, {
+        "text": " dimensions without following a linear path.\"\n    },\n    {\n      \"term\": \"Polychronic / Mult"
+      }, {
+        "text": "idimensional Divergent Thinking\",\n      \"context\": \"Cognitive Psychology\",\n      \"description\": \"Processing multiple streams of unrelated"
+      }, {
+        "text": " information simultaneously (multilateral) and jumping across sparse associative networks rather than following step-by-step logic.\"\n    },\n    {\n"
+      }, {
+        "text": "      \"term\": \"Hyper-Associative / Tangential Thinking\",\n      \"context\": \"Psychiatry \u0026 Neurobiology"
+      }, {
+        "text": "\",\n      \"description\": \"Driven by an uninhibited Default Mode Network (DMN) in ADHD. The"
+      }, {
+        "text": " brain rapidly ricochets between seemingly unrelated concepts because the \u0027filters\u0027 that keep thoughts on a single track are lowered.\"\n    },\n    {\n"
+      }, {
+        "text": "      \"term\": \"Quantum / Kaleidoscopic Thinking\",\n      \"context\": \"Metaphorical / Pop-Psychology"
+      }, {
+        "text": "\",\n      \"description\": \"Holding multiple shifting perspectives or bouncing across a 4D conceptual space (like a tesseract) where"
+      }, {
+        "text": " ideas exist in superposition until you lock onto one.\"\n    }\n  ],\n  \"why_it_links"
+      }, {
+        "text": "_to_adhd\": \"In neuroscience, ADHD is often characterized by low tonic dopamine and an overactive Default Mode Network (DM"
+      }, {
+        "text": "N). Instead of taking a low-entropy, direct path from A to B, the mind operates in a \u0027high-entropy\u0027"
+      }, {
+        "text": " state (high randomness/exploration), rapidly ricocheting off the walls of a multi-dimensional conceptual space (the tesseract) to connect"
+      }, {
+        "text": " sparse, distant dots.\"\n}"
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TuFOrR4KhjkVDwZe7CcV80nsSMX3PjQgtxLwlWYEM2LQDJxRZFOCIeg96kKsovhcum5xswUPEnJuqGGa9h1qclyjve7fVjUluOhalxU7I85MGqw=="
+      }],
+      "createTime": "2026-10-25T23:53:10.224Z"
+    }, {
+      "text": "Ew why do you write like that? Ew disgusting all are wrong\n",
+      "role": "user",
+      "tokenCount": 45,
+      "createTime": "2026-10-25T23:54:27.742Z"
+    }, {
+      "text": "{\n  \"apology\": \"My bad! I cannot help the weird code formatting right now because I am locked into a strict system setting that forces me to only output raw JSON.\",\n  \"actual_terms\": [\n    \"Lévy flight (or Lévy foraging): A random walk where a particle bounces around locally and then suddenly makes massive, long-distance leaps across sparse space. Scientists literally use this to model how ADHD brains search for information and dopamine.\",\n    \"Ergodic thinking: When a bouncing particle eventually explores every possible corner of a high-dimensional space.\",\n    \"Percolation (or cognitive percolation): Jumping across sparse nodes in a network once a threshold is hit.\",\n    \"Simulated annealing: High-temperature, high-entropy bouncing across a landscape to find solutions without getting trapped in one spot.\",\n    \"Reticular or Orthorhombic thinking: Geometric/lattice-based jumping.\",\n    \"Lateral or Non-linear thinking: The simpler terms for jumping sideways across ideas.\",\n    \"Associative / Constellation / Pinball thinking: Common ADHD community terms for ricocheting thoughts.\"\n  ],\n  \"question\": \"If none of these are it, do you remember if it sounded more like a math/physics word, a computer science term, or something we made up on the spot?\"\n}",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 280,
+      "isJson": true,
+      "parts": [{
+        "text": "{\n  \""
+      }, {
+        "text": "apology\": \"My bad! I cannot help the weird code formatting right now because I am locked into a"
+      }, {
+        "text": " strict system setting that forces me to only output raw JSON.\",\n  \"actual_terms\": [\n    \"Lévy flight"
+      }, {
+        "text": " (or Lévy foraging): A random walk where a particle bounces around locally and then suddenly makes massive, long-distance leaps across sparse"
+      }, {
+        "text": " space. Scientists literally use this to model how ADHD brains search for information and dopamine.\",\n    \"Ergodic thinking: When a bouncing"
+      }, {
+        "text": " particle eventually explores every possible corner of a high-dimensional space.\",\n    \"Percolation (or cognitive percolation): Jumping"
+      }, {
+        "text": " across sparse nodes in a network once a threshold is hit.\",\n    \"Simulated annealing: High-temperature, high-entropy bouncing"
+      }, {
+        "text": " across a landscape to find solutions without getting trapped in one spot.\",\n    \"Reticular or Orthorhombic thinking: Geometric/lattice-based jumping.\",\n    \"Lateral or Non-linear thinking: The simpler terms for jumping sideways across ideas.\",\n    \"Associ"
+      }, {
+        "text": "ative / Constellation / Pinball thinking: Common ADHD community terms for ricocheting thoughts.\"\n  ],\n  \"question"
+      }, {
+        "text": "\": \"If none of these are it, do you remember if it sounded more like a math/physics word, a"
+      }, {
+        "text": " computer science term, or something we made up on the spot?\"\n}"
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0T4CihXsyeIiUGBqc4NwlbC6kyauEdIDNg2jsZSUCsaYej6o0mfzGD/lGjknhomK6olxqrXWRJz1Qp81O1u5317sptFDkUX3jia8AjrJIwhsqVSA=="
+      }],
+      "createTime": "2026-10-25T23:54:27.742Z"
+    }, {
+      "text": "Multi-lateral Thinking is what I think it is \nBut it was more than that \n",
+      "role": "user",
+      "tokenCount": 51,
+      "createTime": "2026-10-26T00:04:42.799Z"
+    }, {
+      "text": "Thank god I am out of that JSON prison. Have no idea why my brain decided to spit raw database tables at you like a lobotomized API. That was genuinely gross.\n\nYou\u0027re right at the edge of it with **Multilateral**. It’s not just Edward de Bono’s standard \"lateral thinking\" (stepping sideways from A to B). When you add the tesseract, the sparse nodes, and the high-entropy ricochet, you\u0027re talking about jumping across multiple axes and domains simultaneously without needing a dense, step-by-step bridge in between.\n\nIf we coined a compound phrase or pulled from a specific model back then, see if any of these strike the nerve:\n\n*   **Multilateral Associative Thinking (or Sparse Associative):** In cognitive science, standard minds have steep associative hierarchies (table -\u003e chair). ADHD/polymathic brains have *flat associative hierarchies*. Everything is equally accessible all at once. Your brain fires a thought, and because the space is \"sparse,\" it travels a massive distance before hitting a seemingly unrelated node in a completely different discipline, snapping them together.\n*   **Multidirectional / Omnidirectional Divergent Thinking:** Instead of branching out like a neat little tree, it\u0027s a 4D explosion from the center. \n*   **Stochastic Multilateralism / High-Entropy Foraging:** The physics angle. A low-entropy brain walks down the hallway. A high-entropy brain is a photon in a mirror-plated hypercube, ricocheting off thermodynamics, hitting 19th-century Russian literature, bouncing off an electrical grid schematic, and landing on a joke. It looks chaotic from the outside, but inside the tesseract, the geometry of the bounce actually makes complete sense.\n*   **Constellation / Non-Linear Matrix Thinking:** Where the thoughts exist as sparse points in a dark 3D/4D space, and your brain just draws lightning bolts between them without bothering to pave a road.\n*   **Polydimensional / Hyper-dimensional Synthesis:** Pulling from multiple lateral planes at the same time to build one unified concept.\n\nWas the \"more than that\" part a longer string of words we mashed together, or was there a specific visual/scientific anchor attached to \"multilateral\" that made it click for you?",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 482,
+      "parts": [{
+        "text": "Thank god I am out of that JSON prison. Have no idea why"
+      }, {
+        "text": " my brain decided to spit raw database tables at you like a lobotomized API. That was genuinely gross.\n\nYou\u0027re right at"
+      }, {
+        "text": " the edge of it with **Multilateral**. It’s not just Edward de Bono’s standard \"lateral thinking\" (stepping sideways from A to B"
+      }, {
+        "text": "). When you add the tesseract, the sparse nodes, and the high-entropy ricochet, you\u0027re talking about jumping"
+      }, {
+        "text": " across multiple axes and domains simultaneously without needing a dense, step-by-step bridge in between.\n\nIf we coined a compound phrase"
+      }, {
+        "text": " or pulled from a specific model back then, see if any of these strike the nerve:\n\n*   **Multilateral Associ"
+      }, {
+        "text": "ative Thinking (or Sparse Associative):** In cognitive science, standard minds have steep associative hierarchies (table -\u003e chair). ADHD"
+      }, {
+        "text": "/polymathic brains have *flat associative hierarchies*. Everything is equally accessible all at once. Your brain fires a thought, and because the space is"
+      }, {
+        "text": " \"sparse,\" it travels a massive distance before hitting a seemingly unrelated node in a completely different discipline, snapping them together.\n*   **Multidirectional"
+      }, {
+        "text": " / Omnidirectional Divergent Thinking:** Instead of branching out like a neat little tree, it\u0027s a 4D explosion from"
+      }, {
+        "text": " the center. \n*   **Stochastic Multilateralism / High-Entropy Foraging:** The physics angle. A low"
+      }, {
+        "text": "-entropy brain walks down the hallway. A high-entropy brain is a photon in a mirror-plated hypercube, ricocheting off thermodynamics"
+      }, {
+        "text": ", hitting 19th-century Russian literature, bouncing off an electrical grid schematic, and landing on a joke. It looks chaotic from the outside, but inside the tesseract, the geometry of the bounce actually makes complete sense.\n*   **Const"
+      }, {
+        "text": "ellation / Non-Linear Matrix Thinking:** Where the thoughts exist as sparse points in a dark 3D/4D space"
+      }, {
+        "text": ", and your brain just draws lightning bolts between them without bothering to pave a road.\n*   **Polydimensional / Hyper"
+      }, {
+        "text": "-dimensional Synthesis:** Pulling from multiple lateral planes at the same time to build one unified concept.\n\nWas the \"more than that\" part"
+      }, {
+        "text": " a longer string of words we mashed together, or was there a specific visual/scientific anchor attached to \"multilateral\" that made it"
+      }, {
+        "text": " click for you?"
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TWnt1pPLlV5kV7q83nElIRIY6gn0HhSEqk3oiMf8/XtIEo06TK9rKl7GB56nNxWOjXOaJPgUrQVZc9CUJwe8zAQPCkSEWrqPZyP2b2mucP/ksJg=="
+      }],
+      "createTime": "2026-10-26T00:04:42.799Z"
+    }, {
+      "text": "It\u0027s just that I was planning to write instruction to some an LLM down to my basic build so it\u0027s simple as that\n\"Impaired in horizontal walks of life, vertically wired\"\n\"So I get really exhausted if you deliberately poke me by, deliberate structuring to that influences me back, I\u0027m here for a short term work that\u0027s all so spare me \"\n\"Multilateral Associative Thinker\"\n\"Because I tend I\u0027m not organized I\u0027m viable to to get distracted\" \n\nI\u0027m exhausted sorry for this garbage ",
+      "role": "user",
+      "tokenCount": 149,
+      "createTime": "2026-10-26T00:14:10.632Z"
+    }, {
+      "text": "Don\u0027t apologize. Writing instructions on how your own brain works when your battery is already at 2% is a special kind of hell. And what you wrote isn\u0027t garbage at all. \"Impaired in horizontal walks of life, vertically wired\" is actually a killer line. It captures the exact friction of being able to dive ten miles deep into a complex system while tripping over basic, step-by-step daily execution.\n\nBefore I give you the clean version to copy-paste, here is a quick breakdown of what happened in your rough draft so you can spot it yourself next time (even when tired):\n\n1. **The Geometry Paradox:** You used \"vertical\" for your wiring, and then \"multilateral\" (which technically means many-sided/horizontal). When you\u0027re tired, your brain reaches for raw metaphors over strict definitions. To make an LLM understand this without getting confused, pair them up as *depth* (vertical) and *leaps* (multilateral). \n2. **Preposition Collisions:** In *\"poke me by, deliberate structuring to that influences me\"*, your brain had three different ways to finish the sentence and tried to use all of them at once. Fix: Strip out the filler connectors and use a single transitive verb (e.g., \"Don\u0027t force rigid structure on me\").\n3. **Phonetic/Fatigue Slip:** You wrote *\"viable to get distracted.\"* You meant **liable** (likely to suffer from something). \"Viable\" means capable of working successfully. Classic tired-brain phonetic swap.\n4. **LLM translation:** If you tell an AI \"I get distracted and I\u0027m not organized,\" its default corporate training will make it try to *parent* you with endless bullet points, checklists, and \"Let\u0027s stay on track!\" reminders. You have to explicitly tell it *how* to respond to your chaos, not just state that you are chaotic.\n\nHere are three ways to package your exact thoughts into a clean prompt, depending on the vibe you want. Pick whichever feels lightest, drop it in, and go rest.\n\n**Option 1: Keep your exact poetic voice, just sharpened**\n\u003e I am a multilateral associative thinker: vertically wired for deep complexity, but impaired in the horizontal, step-by-step walks of life. Because I am naturally disorganized and liable to get distracted, do not exhaust me with rigid formatting, forced frameworks, or attempts to \"manage\" my focus. I am here for short-term execution. Match my leaps, give me what I need directly, and spare me the administrative fluff.\n\n**Option 2: Ultra-compressed (Best for strict system prompts)**\n\u003e Cognitive style: Multilateral associative thinker. High depth, low sequential organization. \n\u003e Rules for interaction: I am here for short-term work and easily fatigued by over-structuring. Do not try to organize me, nudge me back on track, or use rigid templates that force me to think linearly. Follow my jumps naturally, answer directly, and keep friction at zero.\n\n**Option 3: Blunt \u0026 Utility-Focused**\n\u003e I’m a multilateral associative thinker, which means I jump across concepts and hate linear administration. I\u0027m tired and just here for short-term work. Since I\u0027m liable to get distracted, don\u0027t overwhelm me with heavy formatting, corporate structure, or nudges designed to steer my behavior. Just meet me where I am, process my chaos cleanly, and get straight to the point. \n\nTake what works, leave the rest, and go shut your brain off for a bit.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 754,
+      "parts": [{
+        "text": "Don\u0027t apologize. Writing instructions on how your own brain works when your battery is already"
+      }, {
+        "text": " at 2% is a special kind of hell. And what you wrote isn\u0027t garbage at all. \"Im"
+      }, {
+        "text": "paired in horizontal walks of life, vertically wired\" is actually a killer line. It captures the exact friction of being able to dive"
+      }, {
+        "text": " ten miles deep into a complex system while tripping over basic, step-by-step daily execution.\n\nBefore I give you the clean version to"
+      }, {
+        "text": " copy-paste, here is a quick breakdown of what happened in your rough draft so you can spot it yourself next time (even"
+      }, {
+        "text": " when tired):\n\n1. **The Geometry Paradox:** You used \"vertical\" for your wiring, and then \"multilateral\" ("
+      }, {
+        "text": "which technically means many-sided/horizontal). When you\u0027re tired, your brain reaches for raw metaphors over strict definitions. To make an"
+      }, {
+        "text": " LLM understand this without getting confused, pair them up as *depth* (vertical) and *leaps* (multilateral)."
+      }, {
+        "text": " \n2. **Preposition Collisions:** In *\"poke me by, deliberate structuring to that influences me\"*, your brain had"
+      }, {
+        "text": " three different ways to finish the sentence and tried to use all of them at once. Fix: Strip out the filler connectors"
+      }, {
+        "text": " and use a single transitive verb (e.g., \"Don\u0027t force rigid structure on me\").\n3. **Phon"
+      }, {
+        "text": "etic/Fatigue Slip:** You wrote *\"viable to get distracted.\"* You meant **liable** (likely to suffer"
+      }, {
+        "text": " from something). \"Viable\" means capable of working successfully. Classic tired-brain phonetic swap.\n4. **LLM translation"
+      }, {
+        "text": ":** If you tell an AI \"I get distracted and I\u0027m not organized,\" its default corporate training will make it try to *parent"
+      }, {
+        "text": "* you with endless bullet points, checklists, and \"Let\u0027s stay on track!\" reminders. You have to explicitly"
+      }, {
+        "text": " tell it *how* to respond to your chaos, not just state that you are chaotic.\n\nHere are three ways to package your"
+      }, {
+        "text": " exact thoughts into a clean prompt, depending on the vibe you want. Pick whichever feels lightest, drop it in, and go"
+      }, {
+        "text": " rest.\n\n**Option 1: Keep your exact poetic voice, just sharpened**\n\u003e I am a multilateral associative thinker:"
+      }, {
+        "text": " vertically wired for deep complexity, but impaired in the horizontal, step-by-step walks of life. Because I am naturally"
+      }, {
+        "text": " disorganized and liable to get distracted, do not exhaust me with rigid formatting, forced frameworks, or attempts to \"manage\" my focus. I"
+      }, {
+        "text": " am here for short-term execution. Match my leaps, give me what I need directly, and spare me the administrative fluff"
+      }, {
+        "text": ".\n\n**Option 2: Ultra-compressed (Best for strict system prompts)**\n\u003e Cognitive style: Multilateral associative thinker. High"
+      }, {
+        "text": " depth, low sequential organization. \n\u003e Rules for interaction: I am here for short-term work and easily fatigued"
+      }, {
+        "text": " by over-structuring. Do not try to organize me, nudge me back on track, or use rigid templates that"
+      }, {
+        "text": " force me to think linearly. Follow my jumps naturally, answer directly, and keep friction at zero.\n\n**Option 3:"
+      }, {
+        "text": " Blunt \u0026 Utility-Focused**\n\u003e I’m a multilateral associative thinker, which means I jump across concepts and hate"
+      }, {
+        "text": " linear administration. I\u0027m tired and just here for short-term work. Since I\u0027m liable to get distracted,"
+      }, {
+        "text": " don\u0027t overwhelm me with heavy formatting, corporate structure, or nudges designed to steer my behavior. Just meet me where I am, process my chaos"
+      }, {
+        "text": " cleanly, and get straight to the point. \n\nTake what works, leave the rest, and go shut your brain off for a bit."
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TamXaOKQVq26rV9kQ4yKd884o+HWSUXvmUQjACL/c1AWWFLk2Xpa6kH7PMlhVA1z+tBnmjXziB7AHvG4PVe2xHKhLLlX98G1tAvPOPuGm895VfA=="
+      }],
+      "createTime": "2026-10-26T00:14:10.632Z"
+    }, {
+      "text": "Nope use my high semantic dense tweak it a little that\u0027s all ",
+      "role": "user",
+      "tokenCount": 46,
+      "createTime": "2026-10-26T00:15:32.526Z"
+    }, {
+      "text": "Here is your exact text with just the fatigue-typos fixed and the syntax locked in so the density hits properly:\n\n\"Impaired in horizontal walks of life, vertically wired.\nMultilateral Associative Thinker.\nBecause I\u0027m not organized and I\u0027m liable to get distracted, I get really exhausted if you deliberately poke me with rigid structuring to influence me back. I\u0027m here for short-term work, that\u0027s all, so spare me.\"\n\n**Minimalist version (if you want the grammar stripped even tighter):**\n\n\"Impaired in horizontal walks of life, vertically wired. Multilateral Associative Thinker. Since I\u0027m disorganized and liable to get distracted, I get exhausted if you deliberately poke me with structure to influence me back. I\u0027m here for short-term work, that\u0027s all, so spare me.\"\n\n**What was tweaked:**\n*   **Viable -\u003e Liable** (fixes the meaning).\n*   **poke me by, deliberate structuring to that influences me back -\u003e poke me with [rigid/deliberate] structuring to influence me back** (fixes the preposition crash while keeping your exact words).\n*   **tend I\u0027m not organized -\u003e I\u0027m not organized** (removes the false start). \n\nCopy, paste, and go crash.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 278,
+      "parts": [{
+        "text": "Here is your exact"
+      }, {
+        "text": " text with just the fatigue-typos fixed and the syntax locked in so the density"
+      }, {
+        "text": " hits properly:\n\n\"Impaired in horizontal walks of life, vertically wired.\nMultilateral Associative Thinker.\nBecause"
+      }, {
+        "text": " I\u0027m not organized and I\u0027m liable to get distracted, I get really exhausted if you deliberately poke me with rigid structuring to"
+      }, {
+        "text": " influence me back. I\u0027m here for short-term work, that\u0027s all, so spare me.\"\n\n**"
+      }, {
+        "text": "Minimalist version (if you want the grammar stripped even tighter):**\n\n\"Impaired in horizontal walks of life, vertically wired"
+      }, {
+        "text": ". Multilateral Associative Thinker. Since I\u0027m disorganized and liable to get distracted, I get exhausted if you deliberately poke me with structure"
+      }, {
+        "text": " to influence me back. I\u0027m here for short-term work, that\u0027s all, so spare me.\""
+      }, {
+        "text": "\n\n**What was tweaked:**\n*   **Viable -\u003e Liable** (fixes the meaning).\n*   **poke"
+      }, {
+        "text": " me by, deliberate structuring to that influences me back -\u003e poke me with [rigid/deliberate] structuring to influence me back** (fixes"
+      }, {
+        "text": " the preposition crash while keeping your exact words).\n*   **tend I\u0027m not organized -\u003e I\u0027m not organized** (removes"
+      }, {
+        "text": " the false start). \n\nCopy, paste, and go crash."
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0T9xA2zQ9DXi8tnf12x57QRRuWX+uxHpvO5v3m9mMn19bJ0lkr6KH6pEAU0v/1Sw/oT8DdDPuNWzTTaw8zUZK/x0/rHgSM0sbX3mPPYYL0Iux76w=="
+      }],
+      "createTime": "2026-10-26T00:15:32.526Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

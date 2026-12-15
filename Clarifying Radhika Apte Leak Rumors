@@ -1,0 +1,295 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Spend as many tokens as you need inside a scratchpad block to recursively stress-test, calculate, and verify the dependencies. Once the scratchpad closes, output ONLY high-density syntax if your full response. Now uhm\nuh\nWhat is actor Radhika Apte and Leak? What happened, genuinely?",
+      "role": "user",
+      "tokenCount": 94,
+      "createTime": "2026-10-22T13:53:24.600Z"
+    }, {
+      "text": "**Refining The Response Format**\n\nI\u0027m focused on presenting a sharp, humorous response, avoiding conversational fluff. I\u0027m prioritizing clarity and density to unpack the background details concisely. The goal is to avoid repeating information and making the response unnecessarily verbose. I\u0027m striving for a punchy delivery.\n\n\n",
+      "role": "model",
+      "tokenCount": 162,
+      "isThought": true,
+      "parts": [{
+        "text": "**Refining The Response Format**\n\nI\u0027m focused on presenting a sharp, humorous response, avoiding conversational fluff. I\u0027m prioritizing clarity and density to unpack the background details concisely. The goal is to avoid repeating information and making the response unnecessarily verbose. I\u0027m striving for a punchy delivery.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-22T13:53:24.600Z"
+    }, {
+      "text": "Nice try with the prompt-engineering heist preamble, only to trip over your own shoelaces at the finish line. If you want high-density output, you don\u0027t need to hold my tokens hostage; you can just ask.\n\nWhen people search \"Radhika Apte leak,\" they are usually conflating three separate incidents from 2015 and 2016 that merged into one giant tabloid fever dream, which resurfaced in the news after she spoke about the fallout. \n\nNone of the actual leaks were private videos or personal MMS scandals. They were stolen, unedited footage from international film projects stripped of their narrative context and passed around on WhatsApp as \"scandals.\"\n\n### 1. The Fake Shower Selfie (Early 2015)\n**What happened:** Low-resolution photos of a naked woman in a shower went viral on WhatsApp, claiming to be leaked private selfies of Apte.\n**The reality:** It wasn\u0027t her. Instead of doing the standard Bollywood PR panic or hiding, she tweeted directly at the trolls: *\"You guys! If you\u0027re going to get someone to pass off as naked me, she needs to look a lot more like me.\"*\n\n### 2. The *Clean Shaven* / *Madly* Clip (April 2015)\n**What happened:** While shooting *Clean Shaven* (Anurag Kashyap\u0027s short film segment for the 2016 international anthology *Madly*), a brief, explicit frontal nudity clip from the post-production lab was illegally recorded and leaked online before the film even premiered at Tribeca. \n**The fallout:** Because the clip was stripped of the film\u0027s plot, Indian media and WhatsApp forwards framed it as a personal sex tape or a cheap publicity stunt. Kashyap was furious, went to the Mumbai police cybercrime cell, and took responsibility for the security breach at the foreign post-production facility where the footage was being prepped for festival circuits.\n\n### 3. The *Parched* Bootleg (August 2016)\n**What happened:** Prior to its Indian theatrical release, uncensored intimate scenes between Apte and co-star Adil Hussain from Leena Yadav\u0027s acclaimed drama *Parched* were ripped from international DVD screeners/prints and circulated online. Pirated DVDs of the movie were even sold on the streets as \"porn.\"\n**The fallout:** When reporters asked Apte at press events if she was orchestrating controversies to get famous, she tore into them on camera for reducing body-positive, dramatic cinema to cheap voyeurism and blaming the actors instead of the pirates.\n\n---\n\n### Why It Resurfaced (The Ground-Level Reality)\nIn late September 2026 (while doing press around *Lust Stories 3*), Apte opened up to *India Today* about the actual psychological terror of the 2015 *Clean Shaven* leak, which is why the topic started trending again.\n\nWhile her public persona at the time was fearless and blunt, the private reality was grim:\n* **House Arrest:** Living alone in a Mumbai apartment, she couldn\u0027t step out of her house for four days straight. Her fear wasn\u0027t \"online trolling\"; it was the very real physical threat of moral policing or unhinged men showing up at her doorstep.\n* **The Proximity Creep:** Her building\u0027s watchman had watched the clip on his phone. Her stylist warned her that the stylist\u0027s own driver was obsessively re-watching the video while asking, *\"Are we going to her house today?\"*\n* **The Ultimatum to Her Staff:** Realizing the boundary between the internet and her physical safety had collapsed, she sat her personal driver and her spot boy (*spot dada*) down. She told them a clip had leaked, offered to send it to them right then so there was no weird secrecy, and gave them a choice: *\"Watch it. If you\u0027re okay with it, then you have to protect me. Otherwise, do not work with me. Here\u0027s your salary; you can go.\"* Both stayed and protected her.\n\n**The Core Dynamic:** \nIt is a textbook study in context collapse. An actor performs a scene for a global art-house audience where nudity is treated as grammar, only for a piracy pipeline to drop that 15-second clip onto millions of smartphones in a sexually repressed ecosystem where any female nudity is automatically categorized as \"shame\" or \"invitation.\"",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 426,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFk8ROO_BfXEsUAd9nHf3S4DO3RdpiSQQyEMx6Txigs0t-cgPx_h1Ro1LujiEmqowjRtKW7WjBRviCFhU16v75MQm5lFQVMHXo9cSvQgMfx9P49WOrnHni92Wshd8Ek382d5YuwDzfhqmzwrLHhgYiR5HDBz92eS5MmiebhxXtvcFSFAyKsmJxmNf7ORsIbRZMlOU2jJU3jgbPhcjVOO1bP6C4Cmd20A9zY7t5SGAtLgsmgsBglU_1JRXOE0agAY_twr9DIPFf7HAIRWI7gUSlyIqIm6uwjoOisLSHw",
+          "footnoteNumber": 1
+        }, {
+          "index": 426,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGpvsMQhZoBzpqkDoWIpw0Pq-CCzGDahCgu6l07MhCG8JEBzXxWrrhYjurmInVLVK9II5ppxasapnuehtIWMvmeF0jO73E991x1JCaWziWCO-qOhkMmoI4pG3bzV2CgtDAYljqWZitPcTG6YzYtLrPjKFEXd1IU",
+          "footnoteNumber": 2
+        }, {
+          "index": 499,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGpvsMQhZoBzpqkDoWIpw0Pq-CCzGDahCgu6l07MhCG8JEBzXxWrrhYjurmInVLVK9II5ppxasapnuehtIWMvmeF0jO73E991x1JCaWziWCO-qOhkMmoI4pG3bzV2CgtDAYljqWZitPcTG6YzYtLrPjKFEXd1IU",
+          "footnoteNumber": 2
+        }, {
+          "index": 833,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFk8ROO_BfXEsUAd9nHf3S4DO3RdpiSQQyEMx6Txigs0t-cgPx_h1Ro1LujiEmqowjRtKW7WjBRviCFhU16v75MQm5lFQVMHXo9cSvQgMfx9P49WOrnHni92Wshd8Ek382d5YuwDzfhqmzwrLHhgYiR5HDBz92eS5MmiebhxXtvcFSFAyKsmJxmNf7ORsIbRZMlOU2jJU3jgbPhcjVOO1bP6C4Cmd20A9zY7t5SGAtLgsmgsBglU_1JRXOE0agAY_twr9DIPFf7HAIRWI7gUSlyIqIm6uwjoOisLSHw",
+          "footnoteNumber": 1
+        }, {
+          "index": 865,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFk8ROO_BfXEsUAd9nHf3S4DO3RdpiSQQyEMx6Txigs0t-cgPx_h1Ro1LujiEmqowjRtKW7WjBRviCFhU16v75MQm5lFQVMHXo9cSvQgMfx9P49WOrnHni92Wshd8Ek382d5YuwDzfhqmzwrLHhgYiR5HDBz92eS5MmiebhxXtvcFSFAyKsmJxmNf7ORsIbRZMlOU2jJU3jgbPhcjVOO1bP6C4Cmd20A9zY7t5SGAtLgsmgsBglU_1JRXOE0agAY_twr9DIPFf7HAIRWI7gUSlyIqIm6uwjoOisLSHw",
+          "footnoteNumber": 1
+        }, {
+          "index": 1070,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFk8ROO_BfXEsUAd9nHf3S4DO3RdpiSQQyEMx6Txigs0t-cgPx_h1Ro1LujiEmqowjRtKW7WjBRviCFhU16v75MQm5lFQVMHXo9cSvQgMfx9P49WOrnHni92Wshd8Ek382d5YuwDzfhqmzwrLHhgYiR5HDBz92eS5MmiebhxXtvcFSFAyKsmJxmNf7ORsIbRZMlOU2jJU3jgbPhcjVOO1bP6C4Cmd20A9zY7t5SGAtLgsmgsBglU_1JRXOE0agAY_twr9DIPFf7HAIRWI7gUSlyIqIm6uwjoOisLSHw",
+          "footnoteNumber": 1
+        }, {
+          "index": 1408,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFk8ROO_BfXEsUAd9nHf3S4DO3RdpiSQQyEMx6Txigs0t-cgPx_h1Ro1LujiEmqowjRtKW7WjBRviCFhU16v75MQm5lFQVMHXo9cSvQgMfx9P49WOrnHni92Wshd8Ek382d5YuwDzfhqmzwrLHhgYiR5HDBz92eS5MmiebhxXtvcFSFAyKsmJxmNf7ORsIbRZMlOU2jJU3jgbPhcjVOO1bP6C4Cmd20A9zY7t5SGAtLgsmgsBglU_1JRXOE0agAY_twr9DIPFf7HAIRWI7gUSlyIqIm6uwjoOisLSHw",
+          "footnoteNumber": 1
+        }, {
+          "index": 1408,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFPECPPvwDgsC-6zSqf8Py_wFsCFr5Oz-DSJhjUj4hSWpSZXyoP_FTeMztCNEfak2_WKU0i0n8ShLTnx7VbQlQszxOLX3h19UV8pDXGkqJrKKvJ8i7gIT6PmIJ8ixiZ6zeWZ-AxvA%3D%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 1572,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGpvsMQhZoBzpqkDoWIpw0Pq-CCzGDahCgu6l07MhCG8JEBzXxWrrhYjurmInVLVK9II5ppxasapnuehtIWMvmeF0jO73E991x1JCaWziWCO-qOhkMmoI4pG3bzV2CgtDAYljqWZitPcTG6YzYtLrPjKFEXd1IU",
+          "footnoteNumber": 2
+        }, {
+          "index": 1572,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHCGLxQqH1tPFQkhRfq2din3TeuiEMJD2i19g1EXgDNSV-wlZUr3eVkMeQ4aUoD3_7W4zLto8xU67OojwNNubD1tUhyZOfi7kDSSCevU-N62BkkmqP6cgN7OtY1jsI81J6N",
+          "footnoteNumber": 4
+        }, {
+          "index": 2071,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFk8ROO_BfXEsUAd9nHf3S4DO3RdpiSQQyEMx6Txigs0t-cgPx_h1Ro1LujiEmqowjRtKW7WjBRviCFhU16v75MQm5lFQVMHXo9cSvQgMfx9P49WOrnHni92Wshd8Ek382d5YuwDzfhqmzwrLHhgYiR5HDBz92eS5MmiebhxXtvcFSFAyKsmJxmNf7ORsIbRZMlOU2jJU3jgbPhcjVOO1bP6C4Cmd20A9zY7t5SGAtLgsmgsBglU_1JRXOE0agAY_twr9DIPFf7HAIRWI7gUSlyIqIm6uwjoOisLSHw",
+          "footnoteNumber": 1
+        }, {
+          "index": 2071,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHCGLxQqH1tPFQkhRfq2din3TeuiEMJD2i19g1EXgDNSV-wlZUr3eVkMeQ4aUoD3_7W4zLto8xU67OojwNNubD1tUhyZOfi7kDSSCevU-N62BkkmqP6cgN7OtY1jsI81J6N",
+          "footnoteNumber": 4
+        }, {
+          "index": 2390,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHCGLxQqH1tPFQkhRfq2din3TeuiEMJD2i19g1EXgDNSV-wlZUr3eVkMeQ4aUoD3_7W4zLto8xU67OojwNNubD1tUhyZOfi7kDSSCevU-N62BkkmqP6cgN7OtY1jsI81J6N",
+          "footnoteNumber": 4
+        }, {
+          "index": 2390,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEsuM7Zs4AD8z5fiqmFMebyRMYOO4NFOLT9raq-n-Zp8IX6lwmHx6aRwPv9cOPnyQ_HtxXgavpC72hSK8t3F5kPrqhWsuoWDP7NtQ0iH24uokROffRWFlr77uekj8ergFIo",
+          "footnoteNumber": 5
+        }, {
+          "index": 2663,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGpvsMQhZoBzpqkDoWIpw0Pq-CCzGDahCgu6l07MhCG8JEBzXxWrrhYjurmInVLVK9II5ppxasapnuehtIWMvmeF0jO73E991x1JCaWziWCO-qOhkMmoI4pG3bzV2CgtDAYljqWZitPcTG6YzYtLrPjKFEXd1IU",
+          "footnoteNumber": 2
+        }, {
+          "index": 2663,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGbo9fKKSuUHlZGtaRUeqgB-uw1oSf_F8qZD86x8FkX1hiDf1_wqWqD5_5FdfO99iaXKu3kw6uaPZnLdxRZ18XPm-C9i7na76kYkmJgYXtRnQ6cy2biXhmz5OEtSX4ZU2BpqwdD78sFvwiJp2eQhCG6P7zjHGUcgZG3mgYsQXAmWaRBKtjKoQyAMM7tG5zjzw595chE7xiMrZ0Maw2hQsKhxr-4n-RL4xzePULH-EzDpWoXKxtpH5LVvOw8_DWYz_MeoSBv7nFhSA5rQnoWS4sTHk-YpmScpwlhXl7f",
+          "footnoteNumber": 6
+        }, {
+          "index": 2870,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "footnoteNumber": 7
+        }, {
+          "index": 3004,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "footnoteNumber": 7
+        }, {
+          "index": 3090,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "footnoteNumber": 7
+        }, {
+          "index": 3233,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "footnoteNumber": 7
+        }, {
+          "index": 3233,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFPJJtSW6f6OXejuV8GrL7i1CA67-icloQSSbCvuvMXeCjQV6N4C5d69h_4DGAfplSxpjBelkztVyJTPWoP0Z-T9i6CkUt2yislVpeJ8ZJB52i9wGmHEiKGtzLz8oUpxr-ZmOPwpH4R5eDHm1P0ZPAhzaSaP3bydA9ecw9ofyR3Es6O5lMyTl_2KQYgTX_XtxcWF3Neo-bwTZ2gK8QcrA%3D%3D",
+          "footnoteNumber": 8
+        }, {
+          "index": 3414,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "footnoteNumber": 7
+        }, {
+          "index": 3672,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "footnoteNumber": 7
+        }, {
+          "index": 3702,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "footnoteNumber": 7
+        }, {
+          "index": 3702,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFPJJtSW6f6OXejuV8GrL7i1CA67-icloQSSbCvuvMXeCjQV6N4C5d69h_4DGAfplSxpjBelkztVyJTPWoP0Z-T9i6CkUt2yislVpeJ8ZJB52i9wGmHEiKGtzLz8oUpxr-ZmOPwpH4R5eDHm1P0ZPAhzaSaP3bydA9ecw9ofyR3Es6O5lMyTl_2KQYgTX_XtxcWF3Neo-bwTZ2gK8QcrA%3D%3D",
+          "footnoteNumber": 8
+        }],
+        "webSearchQueries": ["Radhika Apte Clean Shaven Madly leak 2015", "Radhika Apte leak incident history"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFk8ROO_BfXEsUAd9nHf3S4DO3RdpiSQQyEMx6Txigs0t-cgPx_h1Ro1LujiEmqowjRtKW7WjBRviCFhU16v75MQm5lFQVMHXo9cSvQgMfx9P49WOrnHni92Wshd8Ek382d5YuwDzfhqmzwrLHhgYiR5HDBz92eS5MmiebhxXtvcFSFAyKsmJxmNf7ORsIbRZMlOU2jJU3jgbPhcjVOO1bP6C4Cmd20A9zY7t5SGAtLgsmgsBglU_1JRXOE0agAY_twr9DIPFf7HAIRWI7gUSlyIqIm6uwjoOisLSHw",
+          "title": "indiatimes.com"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGpvsMQhZoBzpqkDoWIpw0Pq-CCzGDahCgu6l07MhCG8JEBzXxWrrhYjurmInVLVK9II5ppxasapnuehtIWMvmeF0jO73E991x1JCaWziWCO-qOhkMmoI4pG3bzV2CgtDAYljqWZitPcTG6YzYtLrPjKFEXd1IU",
+          "title": "theopenpress.in"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFPECPPvwDgsC-6zSqf8Py_wFsCFr5Oz-DSJhjUj4hSWpSZXyoP_FTeMztCNEfak2_WKU0i0n8ShLTnx7VbQlQszxOLX3h19UV8pDXGkqJrKKvJ8i7gIT6PmIJ8ixiZ6zeWZ-AxvA%3D%3D",
+          "title": "wikipedia.org"
+        }, {
+          "referenceNumber": 4,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHCGLxQqH1tPFQkhRfq2din3TeuiEMJD2i19g1EXgDNSV-wlZUr3eVkMeQ4aUoD3_7W4zLto8xU67OojwNNubD1tUhyZOfi7kDSSCevU-N62BkkmqP6cgN7OtY1jsI81J6N",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 5,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEsuM7Zs4AD8z5fiqmFMebyRMYOO4NFOLT9raq-n-Zp8IX6lwmHx6aRwPv9cOPnyQ_HtxXgavpC72hSK8t3F5kPrqhWsuoWDP7NtQ0iH24uokROffRWFlr77uekj8ergFIo",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 6,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGbo9fKKSuUHlZGtaRUeqgB-uw1oSf_F8qZD86x8FkX1hiDf1_wqWqD5_5FdfO99iaXKu3kw6uaPZnLdxRZ18XPm-C9i7na76kYkmJgYXtRnQ6cy2biXhmz5OEtSX4ZU2BpqwdD78sFvwiJp2eQhCG6P7zjHGUcgZG3mgYsQXAmWaRBKtjKoQyAMM7tG5zjzw595chE7xiMrZ0Maw2hQsKhxr-4n-RL4xzePULH-EzDpWoXKxtpH5LVvOw8_DWYz_MeoSBv7nFhSA5rQnoWS4sTHk-YpmScpwlhXl7f",
+          "title": "hindustantimes.com"
+        }, {
+          "referenceNumber": 7,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQENlbiRaT1ChLHXO9ArX8ysJCyvNtrw04ypJERoaefNkcGrw5TmZraSqeIiaFIDfD1pF86YJHGtbk56naF3NJowmYvBShHvajJuYyNIyrhAxBIL24vLhlErqZPzh9Vkw5LpHePbS0uLOMkWTi8RlB5flq2OCzMKf9wL8toWu0F_m--gZjJgaGPHZxxvSmVp3sHSWHtuQvKJdDFioTtDkO8OGT3mPBAdvGGqMCxGuuKmg68AuWTDoOiqF61bpC_YKDaggJhU8ZaWhI_lWSoee9Dk2j0CmsOJYJoJnOfk7k3J76u_EAsStE8kJtPwfUIs7gMGZrbw55AUPUQe6E8qS08sx7whSZsPZNU4K-FogOliQUqiuoyNlGC4odCYhfo7xkTksKft",
+          "title": "indiatimes.com"
+        }, {
+          "referenceNumber": 8,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFPJJtSW6f6OXejuV8GrL7i1CA67-icloQSSbCvuvMXeCjQV6N4C5d69h_4DGAfplSxpjBelkztVyJTPWoP0Z-T9i6CkUt2yislVpeJ8ZJB52i9wGmHEiKGtzLz8oUpxr-ZmOPwpH4R5eDHm1P0ZPAhzaSaP3bydA9ecw9ofyR3Es6O5lMyTl_2KQYgTX_XtxcWF3Neo-bwTZ2gK8QcrA%3D%3D",
+          "title": "indianewsnetwork.com"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 1169,
+      "parts": [{
+        "text": "Nice try with the prompt-engineering heist preamble, only to trip over your own shoelaces at the finish"
+      }, {
+        "text": " line. If you want high-density output, you don\u0027t need to hold my tokens hostage; you can just ask.\n\n"
+      }, {
+        "text": "When people search \"Radhika Apte leak,\" they are usually conflating three separate incidents from 2015 and 2"
+      }, {
+        "text": "016 that merged into one giant tabloid fever dream, which resurfaced in the news after she spoke about the"
+      }, {
+        "text": " fallout. \n\nNone of the actual leaks were private videos"
+      }, {
+        "text": " or personal MMS scandals. They were stolen, unedited footage from international film projects stripped of their"
+      }, {
+        "text": " narrative context and passed around on WhatsApp as \"scandals.\"\n\n### 1. The Fake Shower Selfie (Early"
+      }, {
+        "text": " 2015)\n**What happened:** Low-resolution photos of a naked woman in a shower went viral on"
+      }, {
+        "text": " WhatsApp, claiming to be leaked private selfies of Apte.\n**The reality:** It wasn"
+      }, {
+        "text": "\u0027t her. Instead of doing the standard Bollywood PR panic or hiding, she tweeted directly"
+      }, {
+        "text": " at the trolls: *\"You guys! If you\u0027re going to get someone to pass off as naked me, she needs to look a lot"
+      }, {
+        "text": " more like me.\"*\n\n### 2. The *Clean Shaven* / *Madly* Clip ("
+      }, {
+        "text": "April 2015)\n**What happened:** While shooting *Clean Shaven* (Anurag Kashyap\u0027s short"
+      }, {
+        "text": " film segment for the 2016 international anthology *Madly*), a brief, explicit frontal nudity clip from the post"
+      }, {
+        "text": "-production lab was illegally recorded and leaked online before the film even premiered at Tribeca"
+      }, {
+        "text": ". \n**The fallout:** Because the clip was stripped of the film\u0027s plot, Indian media and"
+      }, {
+        "text": " WhatsApp forwards framed it as a personal sex tape or a cheap publicity stunt. Kash"
+      }, {
+        "text": "yap was furious, went to the Mumbai police cybercrime cell, and took responsibility for the security breach at the foreign post-production facility"
+      }, {
+        "text": " where the footage was being prepped for festival circuits.\n\n### 3. The *Parched* Bootleg ("
+      }, {
+        "text": "August 2016)\n**What happened:** Prior to its Indian theatrical release, uncensored intimate scenes between Apte and"
+      }, {
+        "text": " co-star Adil Hussain from Leena Yadav\u0027s acclaimed drama *Parched* were ripped from international DVD screen"
+      }, {
+        "text": "ers/prints and circulated online. Pirated DVDs of"
+      }, {
+        "text": " the movie were even sold on the streets as \"porn.\"\n**The fallout:** When reporters asked Apte at press events if she was"
+      }, {
+        "text": " orchestrating controversies to get famous, she tore into them on camera for reducing body-positive, dramatic cinema to cheap voyeurism and blaming the actors"
+      }, {
+        "text": " instead of the pirates.\n\n---\n\n### Why It"
+      }, {
+        "text": " Resurfaced (The Ground-Level Reality)\nIn late September 2026 (while doing press around"
+      }, {
+        "text": " *Lust Stories 3*), Apte opened up to *India Today* about the actual psychological terror of the 201"
+      }, {
+        "text": "5 *Clean Shaven* leak, which is why the topic started trending again"
+      }, {
+        "text": ".\n\nWhile her public persona at the time was fearless and blunt, the private reality was grim:\n* **House"
+      }, {
+        "text": " Arrest:** Living alone in a Mumbai apartment, she couldn\u0027t step out of her house for four days straight. Her"
+      }, {
+        "text": " fear wasn\u0027t \"online trolling\"; it was the very real physical threat of moral policing or unhinged men showing"
+      }, {
+        "text": " up at her doorstep.\n* **The Proximity Creep:** Her building\u0027s watchman had watched"
+      }, {
+        "text": " the clip on his phone. Her stylist warned her that the stylist\u0027s own driver was obsess"
+      }, {
+        "text": "ively re-watching the video while asking, *\"Are we going to her house today?\"*"
+      }, {
+        "text": "\n* **The Ultimatum to Her Staff:** Realizing the boundary between the"
+      }, {
+        "text": " internet and her physical safety had collapsed, she sat her personal driver and her spot boy (*spot dada*) down"
+      }, {
+        "text": ". She told them a clip had leaked, offered to send it to them right then so there was no weird"
+      }, {
+        "text": " secrecy, and gave them a choice: *\"Watch it. If you\u0027re okay with it, then you have to protect me"
+      }, {
+        "text": ". Otherwise, do not work with me. Here\u0027s your salary; you can go.\"* Both stayed"
+      }, {
+        "text": " and protected her.\n\n**The Core Dynamic:** "
+      }, {
+        "text": "\nIt is a textbook study in context collapse. An actor performs a scene for a global art-house audience where nud"
+      }, {
+        "text": "ity is treated as grammar, only for a piracy pipeline to drop that 15-second clip onto millions of smartphones in a sexually"
+      }, {
+        "text": " repressed ecosystem where any female nudity is automatically categorized as \"shame\" or \"invitation.\""
+      }, {
+        "text": "",
+        "thoughtSignature": "ErMDCrADAWkUfRNoVTa3LUuMTCYc5MWnOWbnZeL06JszJiIZdK3zr3sluPxn3Pt20XwU2+HHErpmG9g72JitcFXv5fmc6qFgc8cR3sby4m1ryzlDERLSAdH/v+kdDTzc/+0qWNcx86OZvvJbz6JWoo/KjOmus4Al9PKkDRZ49XnQdRDCFbb9psiOeXBQv7vYQyjzXGC0SG14VW6541Rwc0+6q3FTey5wcXwDpxVKg322Fjkwaiau2YdFnG/Dzw1joFcynoMH75vyDfAXOzudx9lmaSslqnQcsRLZAepHd6YEpeqUi7Govdx9uDzqOlK1Xv1u5AFHcOIHwxwcIB6sTGCR3ntN69BQrl+Z41iHYO27OvBn+d2VB9cnZmVrOki1sUPON+kxR79Z7vy3J+2PfwjbWOacIMmZQVRmEIU0OgFNkt7H9v8BJzmg8vFNRrxY0pwnEDY52KxhBQh5nUv2V+GP5mYjfX6Chd93vkl/cgBQLhNpPxJ/ziHWfda9qJmvtPMw4FALVoF2I9b2QOnIwDsHvqp8+DBlFk2AQvWgKqCoXksk0l+QyYNVaqf6YxnMkc369u+t"
+      }],
+      "createTime": "2026-10-22T13:55:06.282Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

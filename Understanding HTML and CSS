@@ -1,0 +1,96 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.1-pro-preview",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unles"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "HTML \u0026 CSS abbreviation ",
+      "role": "user",
+      "tokenCount": 6,
+      "createTime": "2026-10-12T15:01:40.497Z"
+    }, {
+      "text": "**Defining the Abbreviations**\n\nI\u0027ve determined the user is asking about the full forms of \"HTML\" and \"CSS.\" The persona seems to be an aspiring polymath, likely looking for a concise and accurate answer. I\u0027m focusing on providing this information directly.\n\n\n**Refining the Approach**\n\nI\u0027m now zeroing in on the best way to present the information. I\u0027ve compiled my internal knowledge of HTML and CSS. I\u0027m focusing on the user\u0027s intent: they want context, not just definitions. This led me to a rough draft: \"HTML is the skeleton (nouns/structure). CSS is the wardrobe/makeup (adjectives/style).\"\n\n\n**Clarifying the Definitions**\n\nI\u0027ve decided to emphasize the definitions of HTML and CSS. I will maintain the \"bones and clothes\" analogy to enhance memorability. I am going to try to keep it more concise now, avoiding repetition and focusing on the core essence. I\u0027ve re-written the definitions, trying to be more specific. I think it is going to work.\n\n\n",
+      "role": "model",
+      "tokenCount": 798,
+      "isThought": true,
+      "parts": [{
+        "text": "**Defining the Abbreviations**\n\nI\u0027ve determined the user is asking about the full forms of \"HTML\" and \"CSS.\" The persona seems to be an aspiring polymath, likely looking for a concise and accurate answer. I\u0027m focusing on providing this information directly.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining the Approach**\n\nI\u0027m now zeroing in on the best way to present the information. I\u0027ve compiled my internal knowledge of HTML and CSS. I\u0027m focusing on the user\u0027s intent: they want context, not just definitions. This led me to a rough draft: \"HTML is the skeleton (nouns/structure). CSS is the wardrobe/makeup (adjectives/style).\"\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Clarifying the Definitions**\n\nI\u0027ve decided to emphasize the definitions of HTML and CSS. I will maintain the \"bones and clothes\" analogy to enhance memorability. I am going to try to keep it more concise now, avoiding repetition and focusing on the core essence. I\u0027ve re-written the definitions, trying to be more specific. I think it is going to work.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-12T15:01:40.497Z"
+    }, {
+      "text": "**HTML** stands for **HyperText Markup Language**. \nIt is the structural skeleton of the web. It handles the nouns. \n*   **HyperText:** Text that links to other text, which is the entire foundational point of the internet.\n*   **Markup:** Annotating text with tags so the browser knows what it is looking at (\"This is a heading\", \"This is an image\").\n\n**CSS** stands for **Cascading Style Sheets**. \nIt is the wardrobe and cosmetic surgery for that skeleton. It handles the adjectives. \n*   **Cascading:** The rules fall from top to bottom. If you paint a room blue, but specifically tell the browser to paint one chair red, the specific rule overrides the general one. \n*   **Style Sheets:** A separate document dedicated entirely to making the raw, ugly HTML look presentable (\"Make that heading neon green\", \"Center that image\").",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 191,
+      "parts": [{
+        "text": "**HTML** stands for **HyperText Markup Language**. \n"
+      }, {
+        "text": "It is the structural skeleton of the web. It handles the nouns. \n*   **HyperText:** Text that"
+      }, {
+        "text": " links to other text, which is the entire foundational point of the internet.\n*   **Markup:** Annotating text with tags so"
+      }, {
+        "text": " the browser knows what it is looking at (\"This is a heading\", \"This is an image\").\n\n**CSS** stands for"
+      }, {
+        "text": " **Cascading Style Sheets**. \nIt is the wardrobe and cosmetic surgery for that skeleton. It handles the adjectives."
+      }, {
+        "text": " \n*   **Cascading:** The rules fall from top to bottom. If you paint a room blue, but specifically tell"
+      }, {
+        "text": " the browser to paint one chair red, the specific rule overrides the general one. \n*   **Style Sheets:** A"
+      }, {
+        "text": " separate document dedicated entirely to making the raw, ugly HTML look presentable (\"Make that heading neon green\", \"Center that"
+      }, {
+        "text": " image\")."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-12T15:02:00.969Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

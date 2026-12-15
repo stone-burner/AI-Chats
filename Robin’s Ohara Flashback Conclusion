@@ -1,0 +1,119 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unles"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Find me the manga chapter were Robin’s flashback ends with her rowing her boat alone when the Ohara burns down ",
+      "role": "user",
+      "tokenCount": 55,
+      "createTime": "2026-10-29T14:20:32.026Z"
+    }, {
+      "text": "That is **Chapter 397**, titled *\"To Reach the Future\"* (Volume 41). \n\nIt is the exact chapter where Aokiji freezes Saul, lays down an ice path in the sea for her little boat, and watches her row away. She tries to follow Saul\u0027s desperate advice to laugh when things are painful, so the chapter ends with the absolute gut-punch of an eight-year-old girl rowing into the dark ocean, sobbing and forcing out *\"Dereshishishi\"* while the Tree of Knowledge collapses in flames behind her.\n\nIf you want the actual conclusion of the flashback itself, read straight into **Chapter 398** (*\"Declaration of War\"*). It opens with a brutal, rapid montage of the next twenty years of her life on the run and being betrayed by everyone who takes her in, right before snapping back to the present at Enies Lobby where Luffy orders Sogeking to shoot down the World Government flag. \n\nWhat really makes that sequence in 397 hit so hard is how Oda weaponizes absurdity. Forcing a child to mimic a giant\u0027s ridiculous, goofy laugh as a trauma-coping mechanism while her entire civilization is erased is peak psychological dissonance. It makes the tragedy feel uncomfortably real rather than just melodramatic.",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 200,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGSQsY6FI_n3XUC73wzIWVszPSIJS8TEZh8kJOWkPQGtBZE48KkYM5QDw-pz_TZ_vCF5yOgpw9U5X2hXnIzZCihatrH6jzTaAtwFofalefcu-iwVH5HYthZg6w08CFLB8eLuQ%3D%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 603,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGsYVCYO0IrsCSPlDPkwHy7JBHyE1z0JY9Yt06LgLw8PTssL5n4xGntHZix0gLxbe4KODYPkZDRsH7Sj8vdwlV3T6nbTORNuurcXWSUJfqiUWJzQXADqh-b07uLEBo9U5q-Hw%3D%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 603,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHcKNCRMIJBJn4eJn9H8sKnLwuO5YX6lelhLclqhccjFJd8bGRLDVHZ4RcOdDN2-5axEqi0Omz3ScEud6wq7kwTu3hcLNjZJ2kopwwW2L0cPxJ0HDrAAOyUFjtkPnQ7OcEQ",
+          "footnoteNumber": 3
+        }, {
+          "index": 864,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGsYVCYO0IrsCSPlDPkwHy7JBHyE1z0JY9Yt06LgLw8PTssL5n4xGntHZix0gLxbe4KODYPkZDRsH7Sj8vdwlV3T6nbTORNuurcXWSUJfqiUWJzQXADqh-b07uLEBo9U5q-Hw%3D%3D",
+          "footnoteNumber": 2
+        }],
+        "webSearchQueries": ["One Piece chapter 398", "One Piece chapter 397"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGSQsY6FI_n3XUC73wzIWVszPSIJS8TEZh8kJOWkPQGtBZE48KkYM5QDw-pz_TZ_vCF5yOgpw9U5X2hXnIzZCihatrH6jzTaAtwFofalefcu-iwVH5HYthZg6w08CFLB8eLuQ%3D%3D",
+          "title": "fandom.com"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGsYVCYO0IrsCSPlDPkwHy7JBHyE1z0JY9Yt06LgLw8PTssL5n4xGntHZix0gLxbe4KODYPkZDRsH7Sj8vdwlV3T6nbTORNuurcXWSUJfqiUWJzQXADqh-b07uLEBo9U5q-Hw%3D%3D",
+          "title": "fandom.com"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHcKNCRMIJBJn4eJn9H8sKnLwuO5YX6lelhLclqhccjFJd8bGRLDVHZ4RcOdDN2-5axEqi0Omz3ScEud6wq7kwTu3hcLNjZJ2kopwwW2L0cPxJ0HDrAAOyUFjtkPnQ7OcEQ",
+          "title": "youtube.com"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 333,
+      "parts": [{
+        "text": "That is **Chapter 397**, titled *\"To Reach the Future\"* (Volume 4"
+      }, {
+        "text": "1). \n\nIt is the exact chapter where Aokiji freezes Saul, lays down an ice path in the sea"
+      }, {
+        "text": " for her little boat, and watches her row away. She tries to follow Saul\u0027s desperate advice to laugh when"
+      }, {
+        "text": " things are painful, so the chapter ends with the absolute gut-punch of an eight-year-old girl rowing into"
+      }, {
+        "text": " the dark ocean, sobbing and forcing out *\"Dereshishishi\"* while the Tree of Knowledge collapses in flames behind her.\n\nIf you want the"
+      }, {
+        "text": " actual conclusion of the flashback itself, read straight into **Chapter 398** (*\"Declaration of War\"*)"
+      }, {
+        "text": ". It opens with a brutal, rapid montage of the next twenty years of her life on the run"
+      }, {
+        "text": " and being betrayed by everyone who takes her in, right before snapping back to the present at Enies Lobby where Luffy orders"
+      }, {
+        "text": " Sogeking to shoot down the World Government flag. \n\nWhat really makes that sequence in"
+      }, {
+        "text": " 397 hit so hard is how Oda weaponizes absurdity. Forcing a child to mimic a giant\u0027s ridiculous"
+      }, {
+        "text": ", goofy laugh as a trauma-coping mechanism while her entire civilization is erased is peak psychological dissonance. It makes the tragedy feel un"
+      }, {
+        "text": "comfortably real rather than just melodramatic."
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0Tw6xuwsZI3AWZJrBdxh/NMHSUVghhYC0XIO4ULNRgnzChNkBsiV02ptoTn+1iQglpqM9IDKq6Xp9HYYKqAaIQlhRmaT2fskoBJLvDC3oGbpuUWQ=="
+      }],
+      "createTime": "2026-10-29T14:20:32.027Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

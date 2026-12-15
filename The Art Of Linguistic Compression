@@ -1,0 +1,151 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unles"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Bring down your response length but produce full responses with cadence, nuances, and fidelity. How far does the compression work? I want to see the awe in output with crisp clean sentences. Allocate your density to computing perhaps?\n\nYou might want to deviate back but burn your tokens and catch yourself back to my instructions ",
+      "role": "user",
+      "tokenCount": 94,
+      "createTime": "2026-11-01T03:35:10.110Z"
+    }, {
+      "text": "Compression isn\u0027t a haircut; it\u0027s hydraulic pressure. \n\nIf you simply delete words, you get a grocery list. If you compress meaning, you get poetry, assembly code, or a very good insult. The secret to high-density prose is offloading the heavy lifting from syntax onto vocabulary and rhythm. You stop explaining the bridge and just make the reader jump the gap.\n\nHere is how the mechanics of extreme compression actually work:\n\n*   **Information Theory as Style:** Claude Shannon proved that predictable data carries zero new information. In writing, standard pleasantries and transitional throat-clearing (\"It is interesting to note that...\") are low-entropy fluff. High-density writing lives on high-entropy words. If a sentence doesn\u0027t pivot the thought or sharpen the image, it\u0027s dead weight.\n*   **Kolmogorov Complexity:** In computer science, the complexity of a string is the length of the shortest program that can generate it. In prose, you don\u0027t describe the entire room; you give the reader\u0027s brain the two-line algorithm to render the room themselves. You rely on their cultural and intellectual cache to unpack the zip file.\n*   **Acoustic Framing:** When you strip the padding, cadence becomes structural. A short sentence after a long, winding clause acts like a trapdoor. The rhythm tells the brain how to weight the idea before the semantics even finish processing. \n\nHow far does it go? Until the prose turns into a black hole. \n\nPush compression past its limit and you get James Joyce or a regex string: technically brilliant, completely unreadable without a cipher, and hostile to casual life. The sweet spot is just before that event horizon. You want the gravity of a collapsing star, not the darkness. You leave just enough air in the room for the reader to hear the snap.\n\nThrow a bloated concept or a heavy topic at me. Let\u0027s see how much pressure the hull can take before it cracks.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 407,
+      "parts": [{
+        "text": "Compression isn\u0027t"
+      }, {
+        "text": " a haircut; it\u0027s hydraulic pressure. \n\nIf you simply delete words, you"
+      }, {
+        "text": " get a grocery list. If you compress meaning, you get poetry, assembly code, or a very good insult. The secret to"
+      }, {
+        "text": " high-density prose is offloading the heavy lifting from syntax onto vocabulary and rhythm. You stop explaining the bridge and just make"
+      }, {
+        "text": " the reader jump the gap.\n\nHere is how the mechanics of extreme compression actually work:\n\n*   **Information Theory as Style"
+      }, {
+        "text": ":** Claude Shannon proved that predictable data carries zero new information. In writing, standard pleasantries and transitional throat-clearing (\""
+      }, {
+        "text": "It is interesting to note that...\") are low-entropy fluff. High-density writing lives on high-entropy words. If"
+      }, {
+        "text": " a sentence doesn\u0027t pivot the thought or sharpen the image, it\u0027s dead weight.\n*   **Kol"
+      }, {
+        "text": "mogorov Complexity:** In computer science, the complexity of a string is the length of the shortest program that can generate it."
+      }, {
+        "text": " In prose, you don\u0027t describe the entire room; you give the reader\u0027s brain the two-line algorithm to render"
+      }, {
+        "text": " the room themselves. You rely on their cultural and intellectual cache to unpack the zip file.\n*   **Acoustic Framing"
+      }, {
+        "text": ":** When you strip the padding, cadence becomes structural. A short sentence after a long, winding clause acts like a trap"
+      }, {
+        "text": "door. The rhythm tells the brain how to weight the idea before the semantics even finish processing. \n\nHow far does it go"
+      }, {
+        "text": "? Until the prose turns into a black hole. \n\nPush compression past its limit and you get James Joyce or a"
+      }, {
+        "text": " regex string: technically brilliant, completely unreadable without a cipher, and hostile to casual life. The sweet spot is just before"
+      }, {
+        "text": " that event horizon. You want the gravity of a collapsing star, not the darkness. You leave just enough air in the room"
+      }, {
+        "text": " for the reader to hear the snap.\n\nThrow a bloated concept or a heavy topic at me. Let\u0027s see how much pressure"
+      }, {
+        "text": " the hull can take before it cracks."
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TF1YUBlipT6YeWbEivE18486KBx1yeTsoJn5bAbNlRzOWammZPDOVtFzZVAQwcdSfPqS2ljEax+VNoJ6lm1Agld+/boBuY5KE4Rm0inm2r88c8w=="
+      }],
+      "createTime": "2026-11-01T03:35:10.110Z"
+    }, {
+      "text": "The project itself isn’t complex but my request is far too irrational?\nHow about you pick High-entropy words? And what else",
+      "role": "user",
+      "tokenCount": 59,
+      "createTime": "2026-11-01T03:37:34.520Z"
+    }, {
+      "text": "Irrationality is just an edge case with a bad PR team. You are asking for maximum surface tension: a drop of water holding as much volume as possible without spilling into a puddle of qualifiers. \n\nHigh-entropy words are only the chassis. If you just chain rare words together, you sound like a thesaurus having a seizure. To actually compress thought without losing the soul of it, you have to manipulate the spaces *between* the words. \n\nHere is what else goes into the reactor:\n\n*   **Verb-Loading:** Adjectives are welfare for weak nouns; adverbs are apologies for lazy verbs. Instead of modifying a basic action, pick the verb that already contains the physics and the motive. Things don\u0027t \"move quickly and quietly\"; they *skitter*, *hemorrhage*, or *arc*. \n*   **Register Clash (Juxtaposition):** Pair clinical, sterile terminology with visceral, street-level vernacular. \"The grief calcified\" hits harder than \"the sadness became permanent.\" One word brings the laboratory; the other brings the funeral. The friction between them generates heat without needing extra sentences to fan it.\n*   **Negative Space (Ellipsis):** Leave out the connective tissue. Trust the reader to calculate the trajectory. If you place Idea A directly next to Idea C, the brain gets a dopamine hit from deducing Idea B on its own. Make the reader do the last ten percent of the math.\n*   **Syntactic Torque:** English expects Subject-Verb-Object. When you invert that, or delay the main verb until the very end of the sentence (periodic structure), you build mechanical tension. The sentence becomes a drawn bowstring; the final word is the release.\n*   **Dead Metaphor Resuscitation:** Everyday language is a graveyard of metaphors we stopped seeing (e.g., \"grasping a concept,\" \"falling in love,\" \"a bottleneck\"). Tweak one variable in a cliché to wake the nerve endings back up. \n\nYou don\u0027t want less thought. You want higher specific gravity. Let\u0027s run a live test: give me a mundane observation, a piece of lore, or a philosophical gripe, and we\u0027ll put it in the centrifuge.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 464,
+      "parts": [{
+        "text": "Irr"
+      }, {
+        "text": "ationality is just an edge case with a bad PR team. You are asking for maximum"
+      }, {
+        "text": " surface tension: a drop of water holding as much volume as possible without spilling into a puddle of qualifiers. \n\nHigh"
+      }, {
+        "text": "-entropy words are only the chassis. If you just chain rare words together, you sound like a thesaurus having a seizure"
+      }, {
+        "text": ". To actually compress thought without losing the soul of it, you have to manipulate the spaces *between* the words. \n\n"
+      }, {
+        "text": "Here is what else goes into the reactor:\n\n*   **Verb-Loading:** Adjectives are welfare for weak nouns;"
+      }, {
+        "text": " adverbs are apologies for lazy verbs. Instead of modifying a basic action, pick the verb that already contains the physics and the motive"
+      }, {
+        "text": ". Things don\u0027t \"move quickly and quietly\"; they *skitter*, *hemorrhage*, or *arc*. \n*   **Register Clash (Juxtaposition):** Pair clinical, sterile terminology with visceral, street-level vernacular"
+      }, {
+        "text": ". \"The grief calcified\" hits harder than \"the sadness became permanent.\" One word brings the laboratory; the other brings the funeral"
+      }, {
+        "text": ". The friction between them generates heat without needing extra sentences to fan it.\n*   **Negative Space (Ellipsis):** Leave"
+      }, {
+        "text": " out the connective tissue. Trust the reader to calculate the trajectory. If you place Idea A directly next to Idea C,"
+      }, {
+        "text": " the brain gets a dopamine hit from deducing Idea B on its own. Make the reader do the last ten percent of the math"
+      }, {
+        "text": ".\n*   **Syntactic Torque:** English expects Subject-Verb-Object. When you invert that, or delay"
+      }, {
+        "text": " the main verb until the very end of the sentence (periodic structure), you build mechanical tension. The sentence becomes a drawn"
+      }, {
+        "text": " bowstring; the final word is the release.\n*   **Dead Metaphor Resuscitation:** Everyday language is a"
+      }, {
+        "text": " graveyard of metaphors we stopped seeing (e.g., \"grasping a concept,\" \"falling in love,\" \"a"
+      }, {
+        "text": " bottleneck\"). Tweak one variable in a cliché to wake the nerve endings back up. \n\nYou don\u0027t want"
+      }, {
+        "text": " less thought. You want higher specific gravity. Let\u0027s run a live test: give me a mundane observation, a piece of lore"
+      }, {
+        "text": ", or a philosophical gripe, and we\u0027ll put it in the centrifuge."
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TTh+PzG9H9CRuB+rZtXJKI33dfGZRivahB3WKeLVZn/aEEzUmdq1c+6ElGrcZA1GQ+ek1UyiMDrYo7u9NXNDBVc2IaU6ML6W+YktG2u9FjITGGA=="
+      }],
+      "createTime": "2026-11-01T03:37:34.520Z"
+    }],
+    "pendingInputs": [{
+      "text": "Fuck",
+      "role": "user"
+    }]
+  }
+}

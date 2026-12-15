@@ -1,0 +1,113 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unles"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveImage": {
+        "id": "1hoXeFNEvvQl_-gj_O7ApPkguB9DvRfc6"
+      },
+      "role": "user",
+      "tokenCount": 1079,
+      "createTime": "2026-10-24T16:07:07.122Z"
+    }, {
+      "text": "Help, two days in nd group and this happened ",
+      "role": "user",
+      "tokenCount": 12,
+      "createTime": "2026-10-24T16:07:07.122Z"
+    }, {
+      "text": "**Considering Nuances of Reality**\n\nI\u0027m currently focused on the user\u0027s input, specifically a screenshot from a \"Neurodiversity Matters\" WhatsApp group and a message mentioning \"bandwidth.\" The core issue is this: a fellow group member is hinting at some limitations within my perspectives that might be hindering me from seeing the complete picture. The key phrase \"bandwidth aspect you seem to be overlooking here\" suggests there might be more nuances to existence than I\u0027m currently considering.\n\n\n**Analyzing the User\u0027s Draft**\n\nI\u0027ve been analyzing the user\u0027s draft response and the context surrounding it. My focus is on understanding the dynamics within this neurodivergent group. I see the user\u0027s draft as a defense of their behavior, potentially stemming from anxiety. My goal is to grasp the situation fully, by considering that a lack of response doesn\u0027t equal being ignored.\n\n\n**Evaluating the Draft\u0027s Tone**\n\nI\u0027m now fully immersed in dissecting the user\u0027s draft. It\u0027s clear that the tone is overly self-critical and defensive, reflecting a possible RSD spiral. I\u0027ve pinpointed its stiff formality as a key issue, making the situation more awkward. My focus is now on offering de-escalating alternatives to the user, from a casual acknowledgement to more concise options, all while maintaining a grounded and perceptive tone.\n\n\n",
+      "role": "model",
+      "tokenCount": 857,
+      "isThought": true,
+      "parts": [{
+        "text": "**Considering Nuances of Reality**\n\nI\u0027m currently focused on the user\u0027s input, specifically a screenshot from a \"Neurodiversity Matters\" WhatsApp group and a message mentioning \"bandwidth.\" The core issue is this: a fellow group member is hinting at some limitations within my perspectives that might be hindering me from seeing the complete picture. The key phrase \"bandwidth aspect you seem to be overlooking here\" suggests there might be more nuances to existence than I\u0027m currently considering.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing the User\u0027s Draft**\n\nI\u0027ve been analyzing the user\u0027s draft response and the context surrounding it. My focus is on understanding the dynamics within this neurodivergent group. I see the user\u0027s draft as a defense of their behavior, potentially stemming from anxiety. My goal is to grasp the situation fully, by considering that a lack of response doesn\u0027t equal being ignored.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Evaluating the Draft\u0027s Tone**\n\nI\u0027m now fully immersed in dissecting the user\u0027s draft. It\u0027s clear that the tone is overly self-critical and defensive, reflecting a possible RSD spiral. I\u0027ve pinpointed its stiff formality as a key issue, making the situation more awkward. My focus is now on offering de-escalating alternatives to the user, from a casual acknowledgement to more concise options, all while maintaining a grounded and perceptive tone.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-24T16:07:07.122Z"
+    }, {
+      "text": "**Do not hit send on that draft.** Step away from the keyboard for ten seconds.\n\nYour draft reads like a formal deposition before a military tribunal. *\"I respect everyone\u0027s autonomy here and my actions are unwarranted. Consider it not happening again\"* has the energy of someone solemnly taking the black on the Wall. It radiates pure Rejection Sensitive Dysphoria, and ironically, making a massive, dramatic self-indictment puts *more* emotional weight and demand for reassurance on a group that just told you they are low on bandwidth.\n\n### What actually happened\nYou got enthusiastic, info-dumped, nudged, or took silence as rejection. It is day two in an ND space. People there oscillate between intense hyperfixation and absolute catatonic exhaustion where replying to a text feels like quarrying granite. Yogeshwar’s message was a standard, slightly paternalistic boundary check (\"Hey buddy\"), not an eviction notice.\n\n### What to send instead\nKeep it small, human, and zero-maintenance. Give them nothing they are obligated to soothe or reply to.\n\n**Option 1 (Clean, low friction, best choice):**\n\u003e \"Fair point, heard! My bad, appreciate the check.\"\n\n**Option 2 (Slightly more self-aware, casual):**\n\u003e \"Understood. Got carried away, will dial it back.\"\n\n**Option 3 (Minimalist absolute zero):**\n\u003e Just a 👍 reaction to his message. \n\nDrop Option 1 or the thumbs-up, put the phone face down, and let the thread breathe. You haven\u0027t ruined anything; you just bumped into the furniture on day two.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 346,
+      "parts": [{
+        "text": "**Do not hit send on that draft.** Step away from the keyboard for ten seconds.\n\nYour draft reads"
+      }, {
+        "text": " like a formal deposition before a military tribunal. *\"I respect everyone\u0027s autonomy here and my actions are unwarranted. Consider it not happening again\"*"
+      }, {
+        "text": " has the energy of someone solemnly taking the black on the Wall. It radiates pure Rejection Sensitive Dysphoria, and ironically"
+      }, {
+        "text": ", making a massive, dramatic self-indictment puts *more* emotional weight and demand for reassurance on a group that just"
+      }, {
+        "text": " told you they are low on bandwidth.\n\n### What actually happened\nYou got enthusiastic, info-dumped, nudged"
+      }, {
+        "text": ", or took silence as rejection. It is day two in an ND space. People there oscillate between intense hyperfixation and absolute cat"
+      }, {
+        "text": "atonic exhaustion where replying to a text feels like quarrying granite. Yogeshwar’s message was a standard, slightly paternal"
+      }, {
+        "text": "istic boundary check (\"Hey buddy\"), not an eviction notice.\n\n### What to send instead\nKeep it small, human, and zero"
+      }, {
+        "text": "-maintenance. Give them nothing they are obligated to soothe or reply to.\n\n**Option 1 (Clean, low friction, best"
+      }, {
+        "text": " choice):**\n\u003e \"Fair point, heard! My bad, appreciate the check.\"\n\n**Option 2 ("
+      }, {
+        "text": "Slightly more self-aware, casual):**\n\u003e \"Understood. Got carried away, will dial it back.\"\n\n**"
+      }, {
+        "text": "Option 3 (Minimalist absolute zero):**\n\u003e Just a 👍 reaction to his message. \n\nDrop Option"
+      }, {
+        "text": " 1 or the thumbs-up, put the phone face down, and let the thread breathe. You haven\u0027t ruined"
+      }, {
+        "text": " anything; you just bumped into the furniture on day two."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-24T16:07:18.988Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

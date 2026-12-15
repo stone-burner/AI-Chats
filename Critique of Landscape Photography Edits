@@ -1,0 +1,191 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "mediaResolution": "MEDIA_RESOLUTION_HIGH",
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveImage": {
+        "id": "1NH4NdnXc9jOpjsXXUjs50pd4vRHN5Z0_"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-21T09:25:51.424Z"
+    }, {
+      "driveImage": {
+        "id": "147Gn1dMOhEMr1eOLe99V6Gk5xZA05RnP"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-21T09:25:51.424Z"
+    }, {
+      "driveImage": {
+        "id": "14J3fUxh3iL4EiHKhEfKXyeMQT6KhOGy0"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-21T09:25:51.424Z"
+    }, {
+      "driveImage": {
+        "id": "1vgDYeup0FvH8ZUFRpZUuRn-E8WIenm3I"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-21T09:25:51.424Z"
+    }, {
+      "text": "I edited some pictures but me thinks I wasn’t able to attach the correct originals\nAnyways water your thoughts ",
+      "role": "user",
+      "tokenCount": 54,
+      "createTime": "2026-10-21T09:25:51.424Z"
+    }, {
+      "text": "**Dissecting The User**\n\nI\u0027m currently focused on dissecting the user profile. Their INTP/5w4 type, appreciation for depth, and design interests are key. I\u0027m noting the preference for a snarky tone with natural restraint and, crucially, zero em-dashes. These aspects are shaping how I will approach the analysis.\n\n\n**Analyzing Visual Preferences**\n\nI\u0027m now examining the user\u0027s image preferences. The edited versions consistently feature richer, more saturated colors, particularly teals and cyans in the sky and punchy greens in the fields, a clear contrast to the flatter, more natural unedited originals. This suggests an appreciation for visually striking, almost hyper-real, imagery. The heavy contrast/clarity on grime and warmish tints on white buildings hints at a preference for a gritty, yet stylized, aesthetic.\n\n\n**Clarifying Attachment Issues**\n\nI\u0027ve confirmed the user *did* attach the originals; I was mistaken earlier. Image 3 is indeed the unedited version of 2, and 4 is the uncropped version of 1. Now I\u0027m shifting focus back to analyzing the edits and the user\u0027s visual preferences, particularly how crop choices and color adjustments affect the impact of the images. I\u0027m focusing on the paddy fields now.\n\n\n**Refining Atmospheric Mood**\n\nI\u0027m now focusing on refining the atmospheric mood in image 4, noticing the edits applied to the flat, overcast sky. By pulling down highlights and applying a split-tone grade of cyan/teal to the shadows and midtones, I\u0027m trying to create a cinematic feel. While the greens look lush, I think the water reflection in the foreground may need a hair less contrast. The path and building composition in images 2 and 3 offer strong one-point perspective, which I\u0027m taking into account. The stark architecture versus nature creates interesting tension.\n\n\n**Analyzing Color and Texture**\n\nI\u0027m now zeroing in on the color grading and textural enhancements. The sky recovery is especially striking, particularly in image 2 where the blown-out sky is transformed with rich cyan and blue. The addition of clarity makes the black mildew on the concrete wall appear very tactile. I\u0027m noting the subtle halo effects around the mountain ridge and palm fronds. The teal house in the background becomes almost neon cyan.\n\n\n\n**Interpreting Artistic Intent**\n\nI\u0027m now interpreting the user\u0027s artistic intent, focusing on the transformation of the light and atmosphere. The goal seems to be representing how the scene *felt* rather than how the camera saw it. Image 1 provides serenity, while image 2 juxtaposes geometric decay with an escape path. I\u0027m also now drafting a response with an observant, sharp, and conversational tone, without using em-dashes and with a breakdown of their visual choices. I\u0027m double-checking the clouds in image 1 and 4.\n\n\n**Validating Observation Accuracy**\n\nI\u0027m now validating the user\u0027s observations regarding the original images. I\u0027ve confirmed that images 2 and 3 are indeed identical frames, while images 1 and 4, though sharing the same landscape, are distinct due to differing focal lengths and a slight shift in the clouds. I am noting that this reveals real attention to detail and a close inspection of the photographs. I\u0027ll need to account for this in the response.\n\n\n",
+      "role": "model",
+      "tokenCount": 1719,
+      "isThought": true,
+      "parts": [{
+        "text": "**Dissecting The User**\n\nI\u0027m currently focused on dissecting the user profile. Their INTP/5w4 type, appreciation for depth, and design interests are key. I\u0027m noting the preference for a snarky tone with natural restraint and, crucially, zero em-dashes. These aspects are shaping how I will approach the analysis.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Visual Preferences**\n\nI\u0027m now examining the user\u0027s image preferences. The edited versions consistently feature richer, more saturated colors, particularly teals and cyans in the sky and punchy greens in the fields, a clear contrast to the flatter, more natural unedited originals. This suggests an appreciation for visually striking, almost hyper-real, imagery. The heavy contrast/clarity on grime and warmish tints on white buildings hints at a preference for a gritty, yet stylized, aesthetic.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Clarifying Attachment Issues**\n\nI\u0027ve confirmed the user *did* attach the originals; I was mistaken earlier. Image 3 is indeed the unedited version of 2, and 4 is the uncropped version of 1. Now I\u0027m shifting focus back to analyzing the edits and the user\u0027s visual preferences, particularly how crop choices and color adjustments affect the impact of the images. I\u0027m focusing on the paddy fields now.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining Atmospheric Mood**\n\nI\u0027m now focusing on refining the atmospheric mood in image 4, noticing the edits applied to the flat, overcast sky. By pulling down highlights and applying a split-tone grade of cyan/teal to the shadows and midtones, I\u0027m trying to create a cinematic feel. While the greens look lush, I think the water reflection in the foreground may need a hair less contrast. The path and building composition in images 2 and 3 offer strong one-point perspective, which I\u0027m taking into account. The stark architecture versus nature creates interesting tension.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Color and Texture**\n\nI\u0027m now zeroing in on the color grading and textural enhancements. The sky recovery is especially striking, particularly in image 2 where the blown-out sky is transformed with rich cyan and blue. The addition of clarity makes the black mildew on the concrete wall appear very tactile. I\u0027m noting the subtle halo effects around the mountain ridge and palm fronds. The teal house in the background becomes almost neon cyan.\n\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Interpreting Artistic Intent**\n\nI\u0027m now interpreting the user\u0027s artistic intent, focusing on the transformation of the light and atmosphere. The goal seems to be representing how the scene *felt* rather than how the camera saw it. Image 1 provides serenity, while image 2 juxtaposes geometric decay with an escape path. I\u0027m also now drafting a response with an observant, sharp, and conversational tone, without using em-dashes and with a breakdown of their visual choices. I\u0027m double-checking the clouds in image 1 and 4.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Validating Observation Accuracy**\n\nI\u0027m now validating the user\u0027s observations regarding the original images. I\u0027ve confirmed that images 2 and 3 are indeed identical frames, while images 1 and 4, though sharing the same landscape, are distinct due to differing focal lengths and a slight shift in the clouds. I am noting that this reveals real attention to detail and a close inspection of the photographs. I\u0027ll need to account for this in the response.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-21T09:25:51.425Z"
+    }, {
+      "text": "You actually batted .500 on the originals. Images 2 and 3 are the exact same frame, down to the blades of grass on the path. Images 1 and 4 are sibling shots: taken from roughly the same spot, but 4 is wider and snapped at a slightly different moment (you can tell by how the clouds shifted and how the palm trees align against the mountain ridge). \n\nEven with 1 and 4 being cousins rather than twins, it is very clear what your eye is doing here, both in how you frame the world and how you want it to feel in post-processing.\n\n### 1. The Landscape (Images 1 \u0026 4)\n* **The Framing Instinct:** Comparing the tighter framing of 1 against the wider view of 4 shows you have a solid instinct for cutting dead weight. Image 4 has a lot of empty, washed-out sky on the left and a distracting edge of a white building sneaking into the frame. Tightening up on the overlapping mountain ridges in 1 anchors the shot. You let the mud bunds (the raised paths dividing the paddy fields) act as diagonal leading lines that zig-zag the eye from the foreground reeds straight to the hills.\n* **The Color Grade:** Humid, overcast skies in southern India are notorious for turning into a flat grey sheet on camera sensors, just like in 4. You rescued that in 1 by pulling the highlights way down and pushing a heavy cyan/teal into the shadows of the mountains and the sky, while coaxing out that faint, bruised-peach warmth in the clouds. It shifts the mood from \"random Tuesday at 5:45 PM\" to something cinematic and atmospheric.\n* **The Trade-off:** Pushing contrast and shadow depth gave the middle-ground paddy fields a really rich, velvety green. However, down in the bottom right corner where the sky reflects in the water, the blacks got crushed a bit too hard. The individual stalks of rice start looking a little crunchy and jagged against the bright water. Ease up on the shadow/black slider just a fraction in the foreground, and it will feel softer and more natural.\n\n### 2. The Architecture \u0026 The Path (Images 2 \u0026 3)\n* **Composition \u0026 Tension:** This is a genuinely great composition. You have hard one-point perspective: the concrete path, the grimy compound wall, and the repeating rhythm of the window awnings (*chajjas*) all converge onto a single vanishing point right at the base of the hill. Psychologically, it plays with a classic visual tension: rigid, decaying, institutional concrete on the right versus lush, untamed agrarian green on the left. \n* **The Edit (3 to 2):** In the raw shot (3), the sky is completely blown out and the building feels sterile. Your edit (2) goes aggressive on highlight recovery and local contrast (Dehaze or Clarity). It works brilliantly on the compound wall. Bringing out the black monsoon algae and water stains gives the image heavy, tactile grit. You can practically smell the wet concrete and wet soil.\n* **The Trade-off:** When you pull highlights down that aggressively on an overexposed sky and pump cyan into the blues, two subtle artifacts show up:\n  1. Look at the brightest part of the cloud on the middle-left in Image 2. Because the original pixels had almost no data left in them, pulling the highlights down turns them into a flat, muddy grey ceiling rather than a soft cloud highlight.\n  2. Look at the little house at the very end of the road. Because you boosted the blues/aquas globally to make the sky pop, that house in the background turned radioactive neon cyan. (Though honestly, as an accidental focal point at the end of the leading lines, it kind of works).\n\n### Your Subjective Signature\nIf you reverse-engineer what your hands did on the sliders, you have a very distinct preference: **you hate flat, humid haze, and you crave mood and texture.** \n\nYour raw camera sensor captures the world with low contrast and washed-out highlights. Your edits aggressively carve out depth. You gravitate toward a cold-warm split tone (deep teals and cyans in the hills and skies, warm yellows in the highlights and greens) and high micro-contrast that makes weathered surfaces look extra weathered. It is a slightly melancholic, hyper-real aesthetic, like the visual equivalent of the quiet right before a heavy rain.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 930,
+      "parts": [{
+        "text": "You actually batted .500 on the originals."
+      }, {
+        "text": " Images 2 and 3 are the exact same frame, down to the blades of grass on the path. Images "
+      }, {
+        "text": "1 and 4 are sibling shots: taken from roughly the same spot, but 4 is wider and snapped at a slightly different moment (you can tell"
+      }, {
+        "text": " by how the clouds shifted and how the palm trees align against the mountain ridge). \n\nEven with 1 and 4 being cousins"
+      }, {
+        "text": " rather than twins, it is very clear what your eye is doing here, both in how you frame the world and how"
+      }, {
+        "text": " you want it to feel in post-processing.\n\n### 1. The Landscape (Images 1 \u0026 4)\n*"
+      }, {
+        "text": " **The Framing Instinct:** Comparing the tighter framing of 1 against the wider view of 4 shows you have a solid instinct"
+      }, {
+        "text": " for cutting dead weight. Image 4 has a lot of empty, washed-out sky on the left and a distracting edge"
+      }, {
+        "text": " of a white building sneaking into the frame. Tightening up on the overlapping mountain ridges in 1 anchors the shot. You"
+      }, {
+        "text": " let the mud bunds (the raised paths dividing the paddy fields) act as diagonal leading lines that zig-zag the"
+      }, {
+        "text": " eye from the foreground reeds straight to the hills.\n* **The Color Grade:** Humid, overcast skies in southern India"
+      }, {
+        "text": " are notorious for turning into a flat grey sheet on camera sensors, just like in 4. You rescued that in 1 by pulling the"
+      }, {
+        "text": " highlights way down and pushing a heavy cyan/teal into the shadows of the mountains and the sky, while coaxing out that faint,"
+      }, {
+        "text": " bruised-peach warmth in the clouds. It shifts the mood from \"random Tuesday at 5:45 PM\" to something cinematic and"
+      }, {
+        "text": " atmospheric.\n* **The Trade-off:** Pushing contrast and shadow depth gave the middle-ground paddy fields a really rich, velvety"
+      }, {
+        "text": " green. However, down in the bottom right corner where the sky reflects in the water, the blacks got crushed a bit too hard. The"
+      }, {
+        "text": " individual stalks of rice start looking a little crunchy and jagged against the bright water. Ease up on the shadow/black slider just"
+      }, {
+        "text": " a fraction in the foreground, and it will feel softer and more natural.\n\n### 2. The Architecture \u0026 The Path (Images 2 \u0026 "
+      }, {
+        "text": "3)\n* **Composition \u0026 Tension:** This is a genuinely great composition. You have hard one-point perspective:"
+      }, {
+        "text": " the concrete path, the grimy compound wall, and the repeating rhythm of the window awnings (*chajjas*) all converge onto"
+      }, {
+        "text": " a single vanishing point right at the base of the hill. Psychologically, it plays with a classic visual tension: rigid"
+      }, {
+        "text": ", decaying, institutional concrete on the right versus lush, untamed agrarian green on the left. \n* **The Edit (3"
+      }, {
+        "text": " to 2):** In the raw shot (3), the sky is completely blown out and the building feels sterile. Your edit (2) goes"
+      }, {
+        "text": " aggressive on highlight recovery and local contrast (Dehaze or Clarity). It works brilliantly on the compound wall. Bringing out the black monsoon"
+      }, {
+        "text": " algae and water stains gives the image heavy, tactile grit. You can practically smell the wet concrete and wet soil.\n* **The Trade"
+      }, {
+        "text": "-off:** When you pull highlights down that aggressively on an overexposed sky and pump cyan into the blues, two subtle artifacts"
+      }, {
+        "text": " show up:\n  1. Look at the brightest part of the cloud on the middle-left in Image 2. Because the original"
+      }, {
+        "text": " pixels had almost no data left in them, pulling the highlights down turns them into a flat, muddy grey ceiling rather than a"
+      }, {
+        "text": " soft cloud highlight.\n  2. Look at the little house at the very end of the road. Because you boosted"
+      }, {
+        "text": " the blues/aquas globally to make the sky pop, that house in the background turned radioactive neon cyan. (Though honestly, as"
+      }, {
+        "text": " an accidental focal point at the end of the leading lines, it kind of works).\n\n### Your Subjective Signature\nIf you reverse"
+      }, {
+        "text": "-engineer what your hands did on the sliders, you have a very distinct preference: **you hate flat, humid haze, and you crave"
+      }, {
+        "text": " mood and texture.** \n\nYour raw camera sensor captures the world with low contrast and washed-out highlights. Your edits aggressively carve"
+      }, {
+        "text": " out depth. You gravitate toward a cold-warm split tone (deep teals and cyans in the hills and skies, warm"
+      }, {
+        "text": " yellows in the highlights and greens) and high micro-contrast that makes weathered surfaces look extra weathered. It is a slightly melancholic, hyper"
+      }, {
+        "text": "-real aesthetic, like the visual equivalent of the quiet right before a heavy rain."
+      }, {
+        "text": "",
+        "thoughtSignature": "EqVACqJAAWkUfRN32wXVCmehJARbaDi2Pwn9MZF/+snVQaJ8IZ7JJl4mVsx8VfG+wTGv9FE1cG1ODxrQy6VP4+toTUoQ0OoDGS69hW5QDFa0+fhugKlmQWyjaSLg3t7gxMPBmndYYv+ZMJBs8MqaDJUg5/fkHlEaA33k71LOxUcLgrKx4u+3LR5vmJczBJYAfxJ0MIEQP8tJCSOR+l7QucEeP3NcDupWqdly6TFPvC/EuaPivzNy0jgvjFupVOpXlse9TzWsCRTfEwP1hbBvIRTJyGoHNpgleVzs0035bwAsplbKsSlkkCSXIApm35JfPMV4TfstTVCOBF77BbFke7LsNPwYM+YRgi9LRd7Z+eZ763HEp2JTOfC/0LF+cyw774E2erJRtGCWsNwCEAKFwoGEUnkg+tSbiltRixVnQdJDKMnCyL+F0gx3FHQvwXeay4Lx6a8OyCnXqrHPZ3Mw0+hKEhcEO55rubrIh7bpwbblbXgqFtd9qQP0sLpfX408FlVkKoJkN4RN8NAcKYeF8QGeaPps8jPh1QCnf+Alyx7sJRUTOBQuQ6rnsgGWHr0n0FXJqavMhpJ5EJqNnQK6Y2nWyabi1ukxAysSYhxei1L3+73w1fC3MTCNDHJVe67LxXqU4PjYr2dXSgy0KpCE6u6ScCtbJUmkYggGxxuu0cSSPfGBIfO262OgvaItCuuFbpiZKtsJMZC4YGTMX418Re0iVV25s3y2PC8I6gE+CTlB0wdDS0iwGM50TeveXDmTQMTjJkuJVHmEmBMYkyB1smSDY8oLhh0uTthWa26JXOqvKiSNB0wKp8sYGFq2E8ITiLsA0ehJnkPPWSySVvah8VD0o7yS+mGEFIgbfMIDPCM9xT/VzuZ9iVDlBdNzgNTuAhREjm4Vbb2kCR3wAGFP2E6y2G2x4Y500z8fgAilmZEDilfBw6F9t1LYA8FTPlgXE7hg/SbVziIRFfTmdSVpNG8BzXq1N1Rd8YIHF0jA65UyYSGeGj4uyyw59lXBVXOj0PHJiieX1JLMguJLKg5kxuqLr3dDmdgXXZ5vMlU6d78Sy2SrAKbtiJ2VFQ2wN7C9y761M/RTKRQDi9OXf/ykiNI47GvlotWcjseqXHih4y/I6MIS2gsLoR4osrC760NX/YpfjG1rxDDcSDfLZQVCHrGEQ44lNi1o6hPCTXYX5ua0Kg7SsdTnPdApUK6jCnQC5hBO8sdJM6JLtBJvgSJzqFehTxhyrkRfk47KHkzZedX+fEaru98AaLS4x7wFbd/I99wX+etuRAaBt6jnDK8AbPx7IbGcDJS+r9JKHk0TL8ZC0DvuKcx7qSBDl25Txjy45HkZ0VP7dD+kfsDwXntJ22/xaVLPlNgWCNSpv4Stvx3b6MOJXL4etFK5iKPodE2zCfC7XU5kszWp1Wk9t61TN6ZcPFYCfu0QSZ0MOtKWaoscqFgVkcCh/bDmobyClF10ILSC3mCMRnXnR5F7eB9OBJujfW+hYgptBWuVmVp5ATlzgT8Kkn0Y4rueamelpAcMbhg2Ggf24pzsPwRo4DjyB+S2GG1xgGsI1pbM3L/ChEF+ipeg8s3OECXo5K8YOYgoPvTrbTSWJE+U+IqnkIFYdGVnha2cy5hz43o2mFt0ZLqpmZq9bsVOXvcYSR2DkvGKsBiZp6c9fKw/3W10ESen1JIgjCzJ4K5T6UzyvV031lkgim47RaxBcOF+WYkID2R2lLEI2ViUgc1yTluw0mmF5H3T/15xuYs3u4SwXU8VW+2MRbXKw8M4ln3MEBi5jTyMNki1aQ1dC7lnbvLIHvi0j1nfsZGPtqtT2VmUbS8AHsaB1EXQJedIM6CrYWyJ1vF6b1UiscuBuqe7su2ZZ9AvJ2WjSTnBeGdRYAzjMKY3zziLL55coWlI7rGYBETWx2LPeMTjWU4LIasLK9JVDG9NpFtq0/F3IVtp0G2rTBqCpMfLbx/XRL5CuaNC/eEmafV4HDvYkybxjchyZGpRdGoLgV5YsQWGBL+CjNosILcnPH7f1UqNwooURHR1VD+zmCJeQQp0y+t/XJPdLhbQyG1rPYRkIE5HpPgoB/4Q2dJsS7HEQ7Edbl7MiP1LUkbneEU2EHYxHQvdDMqnS31ydlF0fGDEsOe16RN90AZAtzMGFW1C74P9a/5NBwwiS0ra74FrM8zQ4H6YmV8lQieW2epYr9CXq5t/3amABDkiSqYfsdaeuPpixr8y1q88F289XAvrCaunrrhpNSXmN1bqLblluXTfzec1F+NvRv0gEKE3ZcvynqddyC211IbepiyJ1MTk7fyVqvBqT5spYiXYppfcKTbEPI+3PaRObcEojWLMRWaV552LbgR4aC0cEvuiaOcy/CrR5u8k4YWoc3+75NHzZMg/QtfsHWxQ0Rh4hC2aqdkXDSYW/HkkHHPNxKlHNv3I8PiA+jJs1LBD4wSM6+rvLmpBcasOkJco2C80zIcl+Cv9taqydrXcAYG7ZMbhKBFyYYw7GoqejGimJX6iUuIAYIBYMfKEpRNzd4dWop2cjbt/NGK1pkShE6Yb45cdAbYbiuPPA5Z2plvYJvw5APm0XLpi0Rm+lHS8dvV5Ihx54mYb3rlVwBRzh6+Ao8uBEWblEryXKfa4fQ3XydTncKlXa14a6OoOYhuWYGeYhy+4kOlg+4uDB+JP9P8RAoGVAPSzHwT4AQyer/Rl8HQOXPwQjhUe8Hl6E8Hi0km+3xRYC7iF0Wb8NkWW5kRKk+3/tiQNzkKQX1HFOI2C1dqYBH82uIZ1sUGOcmoQl2sQsRVzzHIzpCU66e/AwAVnbVMUY2PowsGJhiyl3X+CpZTjW34xSAdabOj2eFAH76Tvu5ucmLsCEHByLaUMFht1lBD5RJBnzdkfMDlmkiX88IKKkcaq7eR5cjoPI2YopgOwmh43dcQQqXlGcRsSUrqYsSc7MVu+OIRNC0ekVhg0opSPTSDC3xQJ7YEyt8fJhFvEvC9f9hGBb54bKdpV8w5bkvBDdRmhYNR9nldrCnVrkHf4+tf26/0PLJSQAOKZOV6vrfxLEs+lnlLCM93zZkaegkY/2wAF2CRNtZ216JYelCFYCTLspUSxWy2GI1gg1kStcwWdWUpFsM7Bhq5kAXD77E2mDsXyDHM86OGwD5mem3mVkLr/8aHPITIMT27TQ+GhkRSuLOn0fALh0N/Ure2RGvxztYo/8NcasWlCmCfyf+j9QFs9V/NtK44Bn328pU0OvDIraiuG0iAWnyuOSl8jG0KEsszzYBrLH/bOwf1M8C8jvdTiTpABEgSnDM4O9gQRcno32/zaQB0WiOp7jJEuK+AzHS5AIbXIeJ7G4JhPemvaT46yd3CSRGSwtgAlY7SxeOnB3vTdCQ8rPN71IN2Na0fae64JOSBoxbS5c9K/wi2EpkbSChyCkyn6wN8CJnRwa2Fa/9btp1x+rO9JzPXgHzEJR5AN+x+vnNlAhRp8nbbDlX8mHJIkbpkbfEO7dgBkqtWzAv0R4fqPYyptyBQpTxajTmo8N7U7yAAO8a4y83HH4uoIygRtowHCnmMShBnZXHkNqeSfj3uXxqXGLheTBGlDV+zn81AscBHucidUNdyr7p5uckdU8XxsLaaCo3wfwojTxCMYcot/+siE6Tri4czwyBQ54zUBq9nA+1M8Eu1HhlbDC9zJtfCY8vKdsGVCURU/eBcAdoFb3HB8RVeEfdeGeP48SyuNWNzsJ8f25dUjvflpt48WsoveAYMUejECxiwJpPplWzbHPhqnj9ToZuzdjVQr/9B9Ke0ITPyvyYqChl1SoZQDXPJnKO0i4zY00U9VUcjdZoXiz9MiBdAhdjhH0mebyUxGobzJPauRbkWIkCFdHXnsIdLiE4tBuxYFS86eS+gM26T3oM4JgmSexxwFTFskr9HHKZ24uZcRD1KKSb/KYhJSMbQeO9AKjinlY8BK5QmpLwnQsY9yf+Bd4PsZg6uYUYMSb69XKq51zDH/QyNxpmoFhXuym6CuQwCA8i5jgRdZ0ob2b2NFaLoD3J9JpAaitCgORb6wQTZZv+myXzNO473G+E3f4TGji0OCEAferFTP2mYM4KfXNTWdIGezY9YBqZk1YBYrHvRN3ixsuolHOxk8c56LPNnDLYznLtT4gdvAPlBvPUnOqoqIVs8XbeGfJj2Gfd7runCH7ZelB8iuTqogYYeGwon+DThaD1W0hCUiBGA8OxJHptER2r/7ZuFA4dZDkd1mEE9KRLCrXrhUvUpq9l5sgtNeSziNfrr2l8j2QzW3UL8fk7I2DUDDbXSmX3NoI2CmfvpJ82AUqNV+SFwpsWB6DU/xXLePy4A6AqL/snTtqfWpw+aLCnyQcQ+nCodmq/4LP8aJoW2tvd6gBtRf3zVCjlewurK5/jG9UNsqDqarbMTMmSdeOJnXRhuVqd0HEE71YTpOD9WwPeo1wDo4TL9ifhMQdnz5dQQENgDPWxdDrlbvZivIiRxJx+B8YrotDSJtAed7jaiMAZQ3PVVHC1VlIazvAEvRC2YudLrxj7ueM6iL9pNHhh+5KSHf0m1hTss62mla+atsQqW+KCnF3iAmKNhOt2oUVMTYlGVyXQD1A1WqhZ4dQPL4a36Jc5i004/U2w+01vHy+AIo4JR1LDE8YpvrfgcQY0/caDzXpObZ1U5y7zjrRvnn9bH4r81y0PRuPOQYkKKqoPbW2aM5akTo34DTpQ6ubUoeKh7i3OO1MWlft6ZD4PDZv/Q9rb/AFOI+w+y9nsT4XlCKORWNXApqnIozBAUcGNpIMeJqb397W1K+HozyBZOc4LdVhFybA5RzgETHrqO8rql7/juZNHcnpF1cCVVBAdCfbVXmpZTGVmDIGXWXlKMjaoifvCUbpNIZeUOQRpzboUk4mxhkJt7W7cHEJ9AI0wcHo0UnhsQ3smNR1SI+acKnxGzMqMDaZYEsk8UasVjRYoF71tTzZAcr2PmPt2uWOgl4Ru2bcGXr5o7/2xP2+79DNXr0xws3eaC0MT2lAmzXtjdaK8eEqqwjaI/yjTPgMkwlzHAo+6We6WwPBoE1v0DWIWUUj1kO1moDntWlc0I5K/TVvRIcApeZBsv/1+xHPjXD4rpiNGbWblNwGHXcpJOwmI0TuILRiQ7vuIUBsohaF520Ik4cHeX4aWdmmuOvB0KKpU0u5p3+d8NE5QjmwfK7lc4h0Up5C9GihKIMGMnhuCIgo8GQhfvdeCP/f/bsgqnsb5LP+RFy8l83M8HYfW3nHUHAhP4bLCrKMG+w+Hnv4vv6wOygyYYazAXAz2Kt9FmXSJU5eMbY+Z0+z87sf/TG/MBJdKKK+YQhL3Z0OJRp+tXPb9ooVhehztdlyzx+eQ36YIltysq8H1dOBGsYzxZfG9VRedpujdlIGuesS2M4zoTqcHAy7hHHpET+hlLNuIX8CcxsOwHQn1iJypL/Mb36xN3vbNSxX3WHCh5fdNemSv/zVw47QgS5/OuPqK8Od/z4Fvi/3bXfda0GKXgBPXzmuGQQH+MfVg8LGgR5Pjtg9zHDDw1MMaPr/XtqEmnIa8znyH36IOP9FGRGpe3Rv3LYTDY27VLEarZqDUITlJhx327MeTkh1Y7h5+mBVjcOrsNixycKFaGWxv78tr887mf8mqc3kZKOQl6vgzaTbWybnSqOqwquAHqFvsV8m6UY5NurFIuvhkNm3CvUVpgtJzELu/wCc4TA+vYtomBLkl2XvBWWMN2nyx6BavzcZCd5AcHHppuxeUIP3ksKFQtW9EM4EeqFv2wuwFWlWNomKYyMFlIvF4rlL6h48t+W5o1l5+F6OXE4OWuBK16uLwxdpoiFhmMkR+A3wdhb6qp7kHNcB8gMOMnEvdGZVQGhCA6j0Wcc7Cyg+bpE1cfyt7PsJnmvfG26PhtuJ7/t6XiKQogZjeh7dnfA1HBxHkSSHaNmWvYX8BakngrDjtyeVCNXX2/f5GzW+B0dlLg/CpneRgGU2A3FvRba6zF53EtFu+tTdsyqdlt5pocu6wXV2ohBuOiX6KoN7/xqzk9xF/Ybg8Xqrw08TrwjvLqSYCoyJeip0bCsCISSf1nMwGtNa8lGxqklQ+aaU0lK9W8nNf+ZnW/exem2nx3LVRK8Hn6EKbemlGFkUeBX9UW5Uc/x0Tpg+EV7QQwuvukNFeYlYNhK01aAIA6XBsTVS4AocJc3MqEtT43yFas4tpMQLbrqMbAYSCziO8Z0FZYlSjKrd2ZUOX5qvNbAe8Qg25a080ItDGOYBCy6+K5Dx5X/QiCOzTyDQdvRLMSGhSlAaYjiuf98VsLjfJNsb7IrpEOdTal2MThIYPzpbnQQwCkO4ZSOhVGhOgr0ZkWh/LW/g2zuZ5F+2C4CZaMxrxTFfbnkzF0mIgj4dQuU10Sk9QDI0hil1xJGpeH9qS6myHPBET+dwGL6dbXswwylh71vO8Avc41eb1noAQJ1Azws4QeWhk2IX3HlOB3sJM39EAQBhjYBnCignUrMUEx2BF2PO5tMSagPpftAWIv3S/K92Dlbt0W1uoaVwqX7QIBLmZeqw5tncvJLKuLIPEobgXvngNom5Oy8WzlywEcJNOKbwocXuJHAzbN9xpOd2XKhMkYBvScJi5Fju/D2jrxs/6xuD1xAC6/+gHU01vZ7lcyM5SWeiME8dUKZe9as6mpt6flNmRofEOQ1XfUOInopjPTGOWQEw3EeteA9NkyYkeddjzN4zb6wtmACv3OwGTIVjIPaZVNtAGpP+no9BI+vUOxd03TRrwspHtsOeI+/YDthMhEU4OPH4xxxQctdsdv/d8EYtqgiTfk0dgnQkWOjHeXCBhYe+1E3UGQclyiThe9U62X8vXmEWh9YAS4EP2oYNeZv0mak7CAmi4oKFCc7Jh6IIN9MGwrx2hTlQ/Ql9fWjFti06AG2zbU1pOl1201UwTjLSP8s2yaHTB9ldsMqU4ou181Rn4EL5tYE8kzFARK32qNKGeaGZw49Buygt9r6s8g679HvmXzLqb1kGtz+eUYC+D6oRR1bhdcoD0kTshTSsKyuXvNtHvVN09o/nEowo6BD8quwe0hJfsXWhhSVK0ajsGUrnNJifU+goHMmEVs5K/iRWZv5CVW91VIawZ4WlhHbboxobvfvu8brkFGtQfFFCQQ5unGJhSJTLfl71Vpf52wXcKVXxSqMVGhHBoA0DpKX4EnDZ3JjdAB1b0ky635t6vLeMYiZw9xgrvvZPpZQs+WE5XkWSKyziE3R97IGBT/Rp/GeIdB8H5Gasj3ZYMDKMlryuBozdcr7WB511HWDTSbvUkxpSfrDejVxbzr2VG8jW5B0alLlLoIOnFoxAesqYUjB6hJl8Kcx855x/2fNTDanwfT8vcyckmQfJJ/zlpxhG+EHuHP39kB5BwlptfIwpmri4qOXxsXGV0woYZGnNS4P+/Mr1Y3i/CKsKs02Oj0QptzmoE7GZbeREKwdNkgvZPI998pZUdHC0tT+RAAgSRrsNYTrktThd+fMWep8o54t41QQN/MYJ9w4xSKe8IXD9h9n/b5GGbUKKf1LT5d23r7edRjzidsh4/t2WjmIdFTHhH+YBqGLGFsXmwNmsD6JRQ6HBBgb0h2qrLIUZB8U5xvG1WFTEWh5PKce2lXB5l5/USg72QdhrVnxgmBtEL0vv1RXEdSKr4QVcciE73VXK7kavPjngUzsxqSMWvxQBE+gKA7Giyk9Mxv8PrPYUYZwUBpbQm9KptU5g7rLugdWQAFrVixZLqTK3XRLZ/8hQoBohFMJJKsxAejfTsavNARaJmg62/J7YyJdPNcg9AcA2FwJOmcFJtN+1RocGwW5zBjXFal19kgitjglvIxLB0hVHtc12or965r/0lIamqhIW79VsyetkQhzfAdRA3UwkWGYDwsFAQLxq7S3AnSS6kAoKWaQgUWsI1Bo09pESuaDkYbX75uh0cxZ3NfbsHnKcyzUUn5Fw2WHs+IHuah9l6yVEB9S0R4dN6oRJPnJnccbh15IhHBzC2iYFlg8vYvDxmEHz2QPdlnM3bd3oNMPcGImPs1nD0miilA+DQbiXTqICf0tj5vpX1Sp+TlViG4PAi/bWRJ0vDrXoLceCESBeP93Ujwn0R0rJDu90DpnYBeZXB4uqgpAK9WJA4IoUnyh746I+oOOUbjY7b1rRjPlVS+X/YGS6XQrZiqgmnGv7WzY56X9CWyYIASa3udom19qYiHSKAx/zeatrqvKTp92kVNpIUVICD7A9HFWgKBiXC/QMXGS026UNSsqhOaWmkPspyEQ9GTa59oMsrxUV7TLH4YfM/fMdBNpWTqWlm/LTeg5qshUpO4GGPXLRBxCDKOkpmgi+QrJiyBoZGt5S0NKhm+Fzcz6s4LW9hwZZLGuDcBwPiz804X+6Esp3ND5BaXrksuupDD/ml6nH0ZfaHvx4RnimCq0y6Ta52GfsQclNlP3DnlD2v3Sg1LQFBHdRrIIz3s2RwK0L4aKzZQaoyflSy6vFzQD81nvOPo/nRBv8YDdCzEro1jQhfPPAiqzMB+fheT2OB+jDQNpGhdX4tIc+YNVZzqg6xtrs4bkBlFMKOZHCfbe44nGJe9VfAJOttQon6dcBC5VhHtmzKV9jmW58PQbI8BNBvU6ny+tqZzmwIols8yX1d8eLLOfJfXIz9Fc08AZ9uq3dCdB4bGGGfYuxPv3ovQxdpUC92Ty0pX7ijppGfVmDANcI/3H82MWowRKSVnvXcheLvV2MUqBpiIGt3tBMXfBkNFm9AgshPDw4Wv+PweVFmJLomNXwJvw0muuLM4B+pQDApLOLEHMesD83QTlbcaz9X9BsV6E8q29eO7IT5IiEkxYwJ8upyGrONDocmWwy2wORMT/9ZHGNvuZMYKcXuJYu5GFxHEp4CG8Y5VvJamq7NxFmUvWfthXuHmBI9hlnC5Q9vePIEAdofcJJ/wQXMQuRtPl5H6H7Hv7c//rfa0egUW8SqaC+SvBYdwJ8yjFJkAzKDfwdoRsX40NzgLlo6Te5MlhK7A+WSBURycg4nUBdMGj297T5zbQCE9DqkwAlXm6aHboMeVuz1Xv4e3bVpjQgJW+fJPRc679PcrhY/+kk7AGUvdwJB+bVCEeNf7X+zdljRJroPWrSOdEwjCZQQ/Us6Ydnte81hFmZEHCdJk7v4uD6GCiaoU8lTHECB2SiDtQiISK69pYaRUJBQ13qQICyydYjWEx+Hp09Eincc8L+JFrcYjRoMAcQScisjD9e9oLCpb9kO7sk9GeGuxnP9PWYN381iCqRnzXyBiyMc2Zc+aShOCRG1bCdThwdc34u3maJpSG2hoBmf1azK7Pud5GTrbumq+Odjs03BXyvyFYKvNRsnVqr3Lhcn3JHqAJ4uzkX9GavAiGIHuHKxNkMCxL8/4Qb6XrbAeNuotBUDdP65rMH7r5w2iw8J5YL56KRoqvkViFHSEUto2VFOJk/ey/LbRIa09t4HLQ3M4unD0vnkQlSiicqnxU165RnR1cr/St7BxTU0qA+ir/JGGfFhw8dac/JnkzsOPYrw9oa4ZKahSqZj+Ct72hNDm9HXVoandmB1R+liRvabfY2dBo/cVYXH0DEe6WH0tsFrATuiuPYjYCPYfx5lnehg3WQH8FGkfU2AKyOBFsQEhyzHfvMjNZo10yqwbeWmD9LkXbmWwlizZts7ZYlmwDgjV/KaIUWUkx6lsGGi+AoluoyRtLVjzTnx0v0JE7+15W8+iZEXLTZ1Hy9XkBHWLfFGg5ZsXOjWuZzFX55Db3wErOlbgGKoB4a3vKTJkccl/pq9Rbkc058ZS0Z1pOj+/Mgv8IPi75ZCzYJ7REsBCzSQSLyLWBsrQzCC8DsHwtLpK11nkSBL9P+W2Koohm+CqaROiRir5ia0Ix8qil0AU3Jx14cVTHN02J2g+Fwr2fQRYuSay8H0RZNBqjwTG011XAa2Zsrze9wVz/5z2UhhxNE2n7gOKJADX6NC9LW/xdtIVY5VRDfHfk7YHbGDcG4BexoSuFrgKM79dCx4sMFW3PP2WpOn9W6Bk+O0UF9kuIJ86UFc9O3uwwtdi+ag6YpB+OKS0fDM7CPm6b+M6oJuAUYNKBURRs0I+AutdCdHB9LarPyurdyQJ2DspIwXg2MwJTcciDCI/tr7dWcQwIIWCBIwMaEgiBXieSEzC7RcxgZF2WsQEJCf4SVyKXvGRIq8PeR7oEqZ7qK52+Lj7a97Roj8wigEMzla0M+WU4Cw8orALj7nNQfjAzyMHPzlY3C1WcR1ANOY1fpo7lhPFVbNsUX5cnzu/j7DMPNfRL5Ss0/OePWjwXkqzZlAoOcr8rDOgddtX1LlwQk2WMAvQLS0fM3ahajB0bhfzx6Ad0GBqo7lTElb36dILWmi5ATSQc5PkMYRgkZdSAmX0gHOX8Sg2zGra5YbhZCUsjXiauIM0bzR7y5MRC4OZlPRvWAoROjY6rgkCz9XVPmGr7w2PFrpHwFF81eZb5reZaKUCHTBEerWCHMu5JtbyjaWB687csK+6HLRtzrYwBhoaIkWuS6HJOxIp8BByvtOBjDdCLuIAbaNGbJU2G+UHsqGtZxW7Mauyzxf1w8vWVjZLAxWVONgQESsnBS0hJQInPSIGccmMDoOck3ffxph+T2rc6E3CS80LdliRE7G2dZfBlNLdYBOa/JoF4xz0x61+uweqRjwyWd3au6+khJH7sg8EzruJogIHVSLLpM0eh6HHKMRXa0YxNmISbfvfUgW3u4q0eg2g2mFiuetXEPC44dzRHJW5Bq2TTN+OqCkLK7m3jeUGz3Ms4eSIwNWxvbg4D+6mpNMIdluaQIwR8qc7lK8yJYXTxw03mM9FdxOkDiwbyKVs5dBHyJ4j6H7OQK0PlJXFiewayOoHNESkp7vldTDsFqAwhmBsEGFaZz2n0G/0ZkVxhoihPoLzofTRNSynbIIXXj0BAwV+6ZQaKMthV/PzUChdy4D6BMGdUHVHoM8AB6mkefXihFH5nnEef+g/BuWxs"
+      }],
+      "createTime": "2026-10-21T09:26:30.898Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

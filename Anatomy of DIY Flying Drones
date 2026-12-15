@@ -1,0 +1,189 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "• Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understanding, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n__________________________________×_______________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Could you give me an anatomy of a flying drone, from physical to other stuff that people make it at home as DIY projects. Is it rocket science?\n",
+      "role": "user",
+      "tokenCount": 33,
+      "createTime": "2026-10-21T19:18:32.318Z"
+    }, {
+      "text": "**Defining the Scope**\n\nI\u0027m currently focused on defining the scope for a comprehensive anatomy of DIY drones. The user clearly wants a deep dive, from the physical frame and motors to the intricate details of software, electronics, RF components, and firmware. I\u0027m considering how to address the underlying question, \"Is it rocket science?\", which will likely require a careful balance of detail and accessibility.\n\n\n**Refining the Approach**\n\nI\u0027m now zeroing in on the style constraints. I\u0027m aiming for concise, polymath-friendly writing, starting with conceptual compression before delving into detail. I want to incorporate a natural humor, maybe some snark. I\u0027ve broken down the core question into its component parts, highlighting that it\u0027s fundamentally fluid dynamics and feedback control, modularized into consumer tech. I\u0027ve also begun to outline the anatomy, from the frame and motors to the flight controller and software.\n\n\n**Outlining the Core Systems**\n\nI\u0027m now outlining the critical systems. I\u0027m focusing on firmware options like Betaflight, INAV, and ArduPilot, PID loops, and rate dynamics. Then, there\u0027s the tether: radio receivers (ELRS, Crossfire), communication protocols (CRSF, SBUS), and the transmitter. Finally, I\u0027m thinking about Vision/FPV: cameras, analog vs. digital VTX (like DJI O3 or Walksnail), and antennas.\n\n\n**Analyzing Avionics \u0026 RF**\n\nI\u0027m now diving deep into avionics. I\u0027m focusing on the vestibular system, the flight controller, its STM32 core, and the IMU, emphasizing the critical role of PID loops. I\u0027m also analyzing the puppet strings: the RF link, exploring protocols like ExpressLRS and CRSF with their high packet rates, and then looking at the eyes: FPV feed, both analog and digital variations. Finally, I\u0027ve got a preliminary breakdown of the real-world difficulty of DIY drone construction, and it is a combination of patience and careful process.\n\n\n",
+      "role": "model",
+      "tokenCount": 975,
+      "isThought": true,
+      "parts": [{
+        "text": "**Defining the Scope**\n\nI\u0027m currently focused on defining the scope for a comprehensive anatomy of DIY drones. The user clearly wants a deep dive, from the physical frame and motors to the intricate details of software, electronics, RF components, and firmware. I\u0027m considering how to address the underlying question, \"Is it rocket science?\", which will likely require a careful balance of detail and accessibility.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining the Approach**\n\nI\u0027m now zeroing in on the style constraints. I\u0027m aiming for concise, polymath-friendly writing, starting with conceptual compression before delving into detail. I want to incorporate a natural humor, maybe some snark. I\u0027ve broken down the core question into its component parts, highlighting that it\u0027s fundamentally fluid dynamics and feedback control, modularized into consumer tech. I\u0027ve also begun to outline the anatomy, from the frame and motors to the flight controller and software.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Outlining the Core Systems**\n\nI\u0027m now outlining the critical systems. I\u0027m focusing on firmware options like Betaflight, INAV, and ArduPilot, PID loops, and rate dynamics. Then, there\u0027s the tether: radio receivers (ELRS, Crossfire), communication protocols (CRSF, SBUS), and the transmitter. Finally, I\u0027m thinking about Vision/FPV: cameras, analog vs. digital VTX (like DJI O3 or Walksnail), and antennas.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Avionics \u0026 RF**\n\nI\u0027m now diving deep into avionics. I\u0027m focusing on the vestibular system, the flight controller, its STM32 core, and the IMU, emphasizing the critical role of PID loops. I\u0027m also analyzing the puppet strings: the RF link, exploring protocols like ExpressLRS and CRSF with their high packet rates, and then looking at the eyes: FPV feed, both analog and digital variations. Finally, I\u0027ve got a preliminary breakdown of the real-world difficulty of DIY drone construction, and it is a combination of patience and careful process.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-21T19:18:32.318Z"
+    }, {
+      "text": "No, it is decidedly not rocket science. Rockets are brute-force trajectory math wrapped around controlled explosions. A DIY flying drone is an aerodynamically unstable brick made miraculously obedient by a microcontroller doing high-speed calculus thousands of times a second.\n\nIf you can solder three wires without burning your knuckles and you understand basic DC circuits, you can build one on your kitchen table in a weekend. \n\nHere is the anatomy of a modern DIY multirotor, stripped down to functional systems.\n\n---\n\n### 1. The Skeleton: Mechanical \u0026 Structural\nA quadcopter does not have aerodynamic lift like an airplane; it relies entirely on thrust. The frame exists purely to hold components rigidly so vibrations do not confuse the sensors.\n\n* **Frame:** Usually carbon fiber sheets (matte 3K weave). You want high stiffness-to-weight ratio. Flexibility is the enemy because arm flex introduces mechanical resonance, which makes the flight computer think the drone is tumbling when it is just vibrating.\n* **Propellers:** Defined by diameter and pitch (e.g., 5043 means 5.0 inch diameter, 4.3 inch pitch per revolution). Two spin Clockwise (CW), two Counter-Clockwise (CCW) to cancel out rotational torque. \n\n---\n\n### 2. The Muscles: Propulsion \u0026 Power Train\nThis is the raw power loop, turning chemical energy into kinetic lift.\n\n* **BLDC Motors (Brushless DC):** These are permanent magnet, three-phase synchronous outrunners. The outer bell with permanent magnets spins around stationary electromagnetic stator coils. They are rated in **KV** (RPM per applied volt with no load). High KV spins small props fast; low KV swings massive props efficiently.\n* **ESCs (Electronic Speed Controllers):** The bridge between dumb power and smart signals. An ESC is essentially a bank of fast-switching MOSFETs controlled by a small processor running dedicated firmware (like AM32 or BLHeli_32). It translates a control throttle signal into high-frequency, three-phase alternating current to spin the BLDC motor smoothly at microsecond intervals.\n* **LiPo Battery (Lithium Polymer):** Chemistry optimized not for long life, but for violent discharge. A typical drone pack dumps its entire capacity in 3 to 5 minutes, sustaining draw rates of 100C or higher (a 1.3Ah battery delivering 130+ Amps momentarily without catching fire).\n\n---\n\n### 3. The Cerebellum: Avionics \u0026 Processing\nWithout this layer, an inherently unstable platform cannot fly. Human reflexes operate around 100 to 200 ms; a quadcopter loses balance in under 5 ms.\n\n* **Flight Controller (FC):** A tiny PCB housing an ARM Cortex microcontroller (STM32 F4, F7, or H7 architectures). \n* **The IMU (Inertial Measurement Unit):** The sensory organ. A tiny MEMS chip containing a 3-axis gyroscope (measuring angular velocity) and a 3-axis accelerometer (measuring gravity and linear acceleration).\n* **The Math (PID Loop \u0026 Filtering):** The gyro reads drift; the FC computes the error between where you *told* it to point and where the gyro says it is, runs it through a Proportional-Integral-Derivative (PID) loop, and commands the ESCs to speed up or slow down individual motors. This loop refreshes anywhere from 2,000 to 8,000 times every single second (2kHz to 8kHz).\n* **Firmware:** The open-source codebases people flash onto the board:\n  * **Betaflight:** Hyper-reactive, optimized for aggressive freestyle and racing.\n  * **INAV / ArduPilot:** Focused on autonomous flight, GPS waypoint navigation, and failsafe return-to-home behavior.\n\n---\n\n### 4. The Puppet Strings: Radio Frequency (RF) Control\nHow your hands on the ground talk to the machine in the air.\n\n* **Transmitter (TX) \u0026 Receiver (RX):** Modern DIY relies almost universally on open-source LoRa-based protocols like **ExpressLRS (ELRS)** or TBS Crossfire operating on 2.4 GHz or 868/915 MHz. \n* **The Interface:** The receiver gets serial radio packets over the air and feeds them to the Flight Controller via a hardware UART using a serial protocol (like CRSF). Latency runs well below 5 milliseconds with packet rates up to 1000Hz, providing near-telepathic input response over kilometers.\n\n---\n\n### 5. The Eyes: FPV System (First-Person View)\nOptional for automated drones, mandatory for manual flight.\n\n* **Camera:** Ultra-low-latency sensor (usually CMOS) mounted on the nose, tilted upward to match forward flight angle.\n* **Video Transmitter (VTX):** \n  * *Analog (5.8 GHz):* Raw FM transmission. Near-zero latency (under 15 ms), looks like an 80s VHS tape, degrades into static instead of cutting out.\n  * *Digital HD (DJI, Walksnail, HDZero):* Encodes H.264/H.265 video on the fly and broadcasts digital packets for clean 1080p feeds at the cost of variable latency or bulkier gear.\n\n---\n\n### The Reality Check: Is it hard?\n\nThe barrier to entry shifted drastically over the last decade. Ten years ago, you had to write custom Arduino code, balance your own prop hubs with sandpaper, and tune individual loop coefficients by trial and fire. \n\nToday, the hobby is modular:\n\n1. **20% Soldering:** Being able to flow 60/40 leaded solder onto small copper pads without bridging power to ground.\n2. **30% Systems Architecture:** Knowing which wire goes to which pad (TX connects to RX, RX connects to TX, power matches voltage tolerance).\n3. **20% Software GUI:** Connecting the FC to a computer via USB, toggling features in a graphical configurator, mapping your radio channels, and flashing ESC firmware.\n4. **30% Troubleshooting:** Chasing down electrical noise, dynamic gyro notch filtering, and understanding why a bad ground creates video interference.\n\nIt’s less \"rocket science\" and more a dense intersection of applied physics, basic embedded electronics, and RF plumbing. Once you build one, the magic evaporates into pure, predictable engineering, which is far more satisfying.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 1384,
+      "parts": [{
+        "text": "No, it is decidedly not rocket science. Rockets are brute-force trajectory math wrapped around controlled explosions. A DIY"
+      }, {
+        "text": " flying drone is an aerodynamically unstable brick made miraculously obedient by a microcontroller doing high-speed calculus thousands of times a second.\n\n"
+      }, {
+        "text": "If you can solder three wires without burning your knuckles and you understand basic DC circuits, you can build one on your kitchen table in a weekend"
+      }, {
+        "text": ". \n\nHere is the anatomy of a modern DIY multirotor, stripped down to functional systems.\n\n---\n\n### "
+      }, {
+        "text": "1. The Skeleton: Mechanical \u0026 Structural\nA quadcopter does not have aerodynamic lift like an airplane; it relies entirely"
+      }, {
+        "text": " on thrust. The frame exists purely to hold components rigidly so vibrations do not confuse the sensors.\n\n* **Frame:**"
+      }, {
+        "text": " Usually carbon fiber sheets (matte 3K weave). You want high stiffness-to-weight ratio. Flexibility is the enemy because"
+      }, {
+        "text": " arm flex introduces mechanical resonance, which makes the flight computer think the drone is tumbling when it is just vibrating.\n* **Prop"
+      }, {
+        "text": "ellers:** Defined by diameter and pitch (e.g., 5043 means 5.0 inch diameter, 4"
+      }, {
+        "text": ".3 inch pitch per revolution). Two spin Clockwise (CW), two Counter-Clockwise (CCW) to cancel out rotational"
+      }, {
+        "text": " torque. \n\n---\n\n### 2. The Muscles: Propulsion \u0026 Power Train\nThis is the raw power loop"
+      }, {
+        "text": ", turning chemical energy into kinetic lift.\n\n* **BLDC Motors (Brushless DC):** These are permanent magnet"
+      }, {
+        "text": ", three-phase synchronous outrunners. The outer bell with permanent magnets spins around stationary electromagnetic stator coils. They are rated in"
+      }, {
+        "text": " **KV** (RPM per applied volt with no load). High KV spins small props fast; low KV swings massive props efficiently"
+      }, {
+        "text": ".\n* **ESCs (Electronic Speed Controllers):** The bridge between dumb power and smart signals. An ESC is"
+      }, {
+        "text": " essentially a bank of fast-switching MOSFETs controlled by a small processor running dedicated firmware (like AM32 or BLHeli"
+      }, {
+        "text": "_32). It translates a control throttle signal into high-frequency, three-phase alternating current to spin the BL"
+      }, {
+        "text": "DC motor smoothly at microsecond intervals.\n* **LiPo Battery (Lithium Polymer):** Chemistry optimized not for long life, but for"
+      }, {
+        "text": " violent discharge. A typical drone pack dumps its entire capacity in 3 to 5 minutes, sustaining draw rates of 100C"
+      }, {
+        "text": " or higher (a 1.3Ah battery delivering 130+ Amps momentarily without catching fire).\n\n---\n\n###"
+      }, {
+        "text": " 3. The Cerebellum: Avionics \u0026 Processing\nWithout this layer, an inherently unstable platform cannot fly. Human"
+      }, {
+        "text": " reflexes operate around 100 to 200 ms; a quadcopter loses balance in under 5 ms.\n\n*"
+      }, {
+        "text": " **Flight Controller (FC):** A tiny PCB housing an ARM Cortex microcontroller (STM32 F4, F7, or H7 architectures"
+      }, {
+        "text": "). \n* **The IMU (Inertial Measurement Unit):** The sensory organ. A tiny MEMS chip"
+      }, {
+        "text": " containing a 3-axis gyroscope (measuring angular velocity) and a 3-axis accelerometer (measuring gravity and"
+      }, {
+        "text": " linear acceleration).\n* **The Math (PID Loop \u0026 Filtering):** The gyro reads drift; the FC computes the error"
+      }, {
+        "text": " between where you *told* it to point and where the gyro says it is, runs it through a Proportional-Integral"
+      }, {
+        "text": "-Derivative (PID) loop, and commands the ESCs to speed up or slow down individual motors. This loop refres"
+      }, {
+        "text": "hes anywhere from 2,000 to 8,000 times every single second (2kHz to 8kHz).\n"
+      }, {
+        "text": "* **Firmware:** The open-source codebases people flash onto the board:\n  * **Betaflight:** Hyper"
+      }, {
+        "text": "-reactive, optimized for aggressive freestyle and racing.\n  * **INAV / ArduPilot:** Focused on autonomous"
+      }, {
+        "text": " flight, GPS waypoint navigation, and failsafe return-to-home behavior.\n\n---\n\n### 4. The"
+      }, {
+        "text": " Puppet Strings: Radio Frequency (RF) Control\nHow your hands on the ground talk to the machine in the air.\n\n* **"
+      }, {
+        "text": "Transmitter (TX) \u0026 Receiver (RX):** Modern DIY relies almost universally on open-source LoRa-based protocols"
+      }, {
+        "text": " like **ExpressLRS (ELRS)** or TBS Crossfire operating on 2.4 GHz or 868/91"
+      }, {
+        "text": "5 MHz. \n* **The Interface:** The receiver gets serial radio packets over the air and feeds them to the Flight"
+      }, {
+        "text": " Controller via a hardware UART using a serial protocol (like CRSF). Latency runs well below 5 milliseconds with packet rates up"
+      }, {
+        "text": " to 1000Hz, providing near-telepathic input response over kilometers.\n\n---\n\n### 5"
+      }, {
+        "text": ". The Eyes: FPV System (First-Person View)\nOptional for automated drones, mandatory for manual flight.\n\n* **Camera"
+      }, {
+        "text": ":** Ultra-low-latency sensor (usually CMOS) mounted on the nose, tilted upward to match forward flight angle.\n* **"
+      }, {
+        "text": "Video Transmitter (VTX):** \n  * *Analog (5.8 GHz):* Raw FM transmission."
+      }, {
+        "text": " Near-zero latency (under 15 ms), looks like an 80s VHS tape, degrades into static instead"
+      }, {
+        "text": " of cutting out.\n  * *Digital HD (DJI, Walksnail, HDZero):* Encodes H"
+      }, {
+        "text": ".264/H.265 video on the fly and broadcasts digital packets for clean 1080p feeds"
+      }, {
+        "text": " at the cost of variable latency or bulkier gear.\n\n---\n\n### The Reality Check: Is it hard?\n\nThe"
+      }, {
+        "text": " barrier to entry shifted drastically over the last decade. Ten years ago, you had to write custom Arduino code, balance your"
+      }, {
+        "text": " own prop hubs with sandpaper, and tune individual loop coefficients by trial and fire. \n\nToday, the hobby is modular:"
+      }, {
+        "text": "\n\n1. **20% Soldering:** Being able to flow 60/40 leaded solder onto small"
+      }, {
+        "text": " copper pads without bridging power to ground.\n2. **30% Systems Architecture:** Knowing which wire goes to which pad ("
+      }, {
+        "text": "TX connects to RX, RX connects to TX, power matches voltage tolerance).\n3. **20% Software GUI:** Connecting the FC"
+      }, {
+        "text": " to a computer via USB, toggling features in a graphical configurator, mapping your radio channels, and flashing ESC firmware.\n4. **"
+      }, {
+        "text": "30% Troubleshooting:** Chasing down electrical noise, dynamic gyro notch filtering, and understanding why a bad ground creates video"
+      }, {
+        "text": " interference.\n\nIt’s less \"rocket science\" and more a dense intersection of applied physics, basic embedded electronics, and RF"
+      }, {
+        "text": " plumbing. Once you build one, the magic evaporates into pure, predictable engineering, which is far more satisfying."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-21T19:18:44.877Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

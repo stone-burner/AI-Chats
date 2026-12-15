@@ -1,0 +1,126 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless regular life, because I’m an embodiment of sandpaper in relationship with life\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveImage": {
+        "id": "1azqp8ZWx1ykRc8F3k1O9LzNDp72MP20d"
+      },
+      "role": "user",
+      "tokenCount": 1101,
+      "createTime": "2026-10-28T18:43:25.443Z"
+    }, {
+      "driveImage": {
+        "id": "1z-mXng9yqGENJ3-39RBY5piDYcMbtbtp"
+      },
+      "role": "user",
+      "tokenCount": 1117,
+      "createTime": "2026-10-28T18:43:25.443Z"
+    }, {
+      "text": "Isn\u0027t the tuck on upper edge of the towel holds the wrap together? From stationary Exhibit 1 to dynamic undone tuck in Exhibit 2. Do something bro",
+      "role": "user",
+      "tokenCount": 34,
+      "createTime": "2026-10-28T18:43:25.443Z"
+    }, {
+      "text": "**Observing Nami\u0027s Images**\n\nOkay, I\u0027m focusing on these images of Nami from *One Piece*, specifically the Wano arc. The second image is the key here; I\u0027m trying to place it in the context of the bathhouse scenes, either in the Flower Capital or after the raid.\n\n\n**Analyzing Towel Dynamics**\n\nI\u0027m now zeroing in on the physics-defying towel in Nami\u0027s second image. The upper flap is draping down, and the towel seems to be defying gravity. This is where the anime logic comes in to play. I\u0027m contrasting the initial static scene with the dynamic, loose towel in the second exhibit, as I try to understand the scene.\n\n\n**Deconstructing Fabric Folly**\n\nOkay, I\u0027m now wrestling with the engineering of this towel wrap. It\u0027s ludicrous, isn\u0027t it? Exhibit 2 shows a complete structural failure, as the tuck point has failed. Gravity and wet terry cloth should have caused instant collapse of the wrap. The friction wrap should be the only way to hold it together, and it\u0027s clearly not happening. What Oda\u0027s doing here is defying physics. I call \"shenanigans\".\n\n\n",
+      "role": "model",
+      "tokenCount": 679,
+      "isThought": true,
+      "parts": [{
+        "text": "**Observing Nami\u0027s Images**\n\nOkay, I\u0027m focusing on these images of Nami from *One Piece*, specifically the Wano arc. The second image is the key here; I\u0027m trying to place it in the context of the bathhouse scenes, either in the Flower Capital or after the raid.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Towel Dynamics**\n\nI\u0027m now zeroing in on the physics-defying towel in Nami\u0027s second image. The upper flap is draping down, and the towel seems to be defying gravity. This is where the anime logic comes in to play. I\u0027m contrasting the initial static scene with the dynamic, loose towel in the second exhibit, as I try to understand the scene.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Deconstructing Fabric Folly**\n\nOkay, I\u0027m now wrestling with the engineering of this towel wrap. It\u0027s ludicrous, isn\u0027t it? Exhibit 2 shows a complete structural failure, as the tuck point has failed. Gravity and wet terry cloth should have caused instant collapse of the wrap. The friction wrap should be the only way to hold it together, and it\u0027s clearly not happening. What Oda\u0027s doing here is defying physics. I call \"shenanigans\".\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-28T18:43:25.443Z"
+    }, {
+      "text": "You are witnessing a textbook violation of classical mechanics, where Newtonian shear stress has been completely overridden by the laws of Shonen plot armor.\n\nIn any real-world scenario involving wet cotton terry cloth, the mechanics of a chest wrap are brutally simple:\n\n1. **The Friction Lock:** A towel stays up because you wrap it under circumferential hoop tension, then roll the top seam inward or outward. That tuck wedges the fabric against the thoracic cage, generating enough normal force and friction ($\\mu \\cdot N$) to counteract gravity.\n2. **The Geometry Problem:** Exhibit 1 shows standard containment. She has a hand on it anyway because anyone with that center of mass knows a single friction tuck on a wet surface has a half-life of about four seconds.\n3. **The Catastrophic Failure in Exhibit 2:** Both hands are raised. Not only has the friction tuck unspooled, but the top edge is visibly sagging well below the apex of the contour. Mechanically, the moment that top hem drops below the widest circumference, the hoop tension goes to zero. The vector sum of gravity and moisture weight should cause an instantaneous, frictionless downward cascade. \n\nYet there it sits, hovering on her torso like structural carbon fiber. \n\nAt this point, we are no longer dealing with textiles. We are dealing with:\n* **Conqueror’s Haki as double-sided carpet tape:** A localized field of high-density willpower pinning the cotton directly to the epidermis.\n* **Atmospheric pressure differential:** A vacuum seal formed by anime censors furiously praying behind the animation cels.\n* **Economic thresholding:** That towel does not obey gravity; it obeys currency. In Nami\u0027s universe, fabric does not drop until the audience coughs up 100,000 Berries per glance for the Happiness Punch. \n\nUntil that invoice clears, standard friction is suspended indefinitely.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 394,
+      "parts": [{
+        "text": "You are witnessing a textbook violation"
+      }, {
+        "text": " of classical mechanics, where Newtonian shear stress has been completely overridden by the laws of Shonen plot armor.\n\nIn any"
+      }, {
+        "text": " real-world scenario involving wet cotton terry cloth, the mechanics of a chest wrap are brutally simple:\n\n1. **The"
+      }, {
+        "text": " Friction Lock:** A towel stays up because you wrap it under circumferential hoop tension, then roll the top seam inward or outward. That"
+      }, {
+        "text": " tuck wedges the fabric against the thoracic cage, generating enough normal force and friction ($\\mu \\cdot N$) to counteract gravity"
+      }, {
+        "text": ".\n2. **The Geometry Problem:** Exhibit 1 shows standard containment. She has a hand on it anyway because anyone"
+      }, {
+        "text": " with that center of mass knows a single friction tuck on a wet surface has a half-life of about four seconds.\n3. **"
+      }, {
+        "text": "The Catastrophic Failure in Exhibit 2:** Both hands are raised. Not only has the friction tuck unspooled, but the top"
+      }, {
+        "text": " edge is visibly sagging well below the apex of the contour. Mechanically, the moment that top hem drops below the widest"
+      }, {
+        "text": " circumference, the hoop tension goes to zero. The vector sum of gravity and moisture weight should cause an instantaneous, frictionless downward cascade. \n\nYet"
+      }, {
+        "text": " there it sits, hovering on her torso like structural carbon fiber. \n\nAt this point, we are no longer dealing"
+      }, {
+        "text": " with textiles. We are dealing with:\n* **Conqueror’s Haki as double-sided carpet tape:**"
+      }, {
+        "text": " A localized field of high-density willpower pinning the cotton directly to the epidermis.\n* **Atmospheric pressure differential:** A"
+      }, {
+        "text": " vacuum seal formed by anime censors furiously praying behind the animation cels.\n* **Economic thresholding:** That towel does"
+      }, {
+        "text": " not obey gravity; it obeys currency. In Nami\u0027s universe, fabric does not drop until the audience coughs up 100"
+      }, {
+        "text": ",000 Berries per glance for the Happiness Punch. \n\nUntil that invoice clears, standard friction is suspended"
+      }, {
+        "text": " indefinitely."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-28T18:43:36.045Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

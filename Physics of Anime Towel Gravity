@@ -1,0 +1,139 @@
+{
+  "runSettings": {
+    "temperature": 1.45,
+    "model": "models/gemini-3.1-pro-preview",
+    "topP": 1.0,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless regular life, because I’m an embodiment of sandpaper in relationship with life\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveImage": {
+        "id": "193yfEFYg-kzVVHUm6ym49QcIaGZ7TarX"
+      },
+      "role": "user",
+      "tokenCount": 1101,
+      "createTime": "2026-10-28T18:39:26.666Z"
+    }, {
+      "driveImage": {
+        "id": "1nOLg-qdDkVMMt1UIDKkyw3UTMX7SuGOz"
+      },
+      "role": "user",
+      "tokenCount": 1117,
+      "createTime": "2026-10-28T18:39:26.666Z"
+    }, {
+      "text": "Isn\u0027t the tuck (Exhibit 1) that pushed into the towel’s top edge to hold the wrap together? The force from opposing weights in the tuck is undone in (Exhibit 2) means the wrap no longer sustains against gravity. Do something bro\n",
+      "role": "user",
+      "tokenCount": 55,
+      "createTime": "2026-10-28T18:39:26.666Z"
+    }, {
+      "text": "**Examining the Images**\n\nI\u0027m currently analyzing the request, focusing on the two provided images of Nami. My initial thought is that \"Exhibit 1\" likely demonstrates a tuck used to hold the towel in place, relying on friction or tension. I\u0027m carefully comparing the images to see if this observation holds true across both. I\u0027m looking for subtle visual clues to support or refute this hypothesis.\n\n\n**Analyzing the Implication**\n\nNow I see an immediate contradiction in the second image; Nami\u0027s hands are up, so the towel should fall according to real-world physics! This leads to the absurdity, \"do something bro\" and highlights anime physics. I\u0027m considering the real-world versus animation realities, specifically the reliance on structural subjectivity.\n\n\n**Defining the Absurdity**\n\nI\u0027ve coined \"anime glue\" to describe the rigid-body topological lock used here. The censorship/rating constraint takes precedence over Newtonian reality, which is quite the contrast. I am now exploring how I will address the tension and explain the physics compression. My primary goal is to structure a response that\u0027s humorous, snarky, and concise, incorporating comparisons and acknowledgements.\n\n\n**Defining the Limits**\n\nI\u0027m now thinking about the classic \"censorship cantilever.\" The physics is breaking down: the towel\u0027s top relies on friction, not a secure knot. As arms raise, the stretch should widen the \"chest cylinder,\" destroying the static friction. Gravity would then do the rest. My solutions are to either embrace the non-Newtonian geometry or invoke the creator\u0027s structural limits (Oda space limiters). I am also checking against specific constraints.\n\n\n",
+      "role": "model",
+      "tokenCount": 862,
+      "isThought": true,
+      "parts": [{
+        "text": "**Examining the Images**\n\nI\u0027m currently analyzing the request, focusing on the two provided images of Nami. My initial thought is that \"Exhibit 1\" likely demonstrates a tuck used to hold the towel in place, relying on friction or tension. I\u0027m carefully comparing the images to see if this observation holds true across both. I\u0027m looking for subtle visual clues to support or refute this hypothesis.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing the Implication**\n\nNow I see an immediate contradiction in the second image; Nami\u0027s hands are up, so the towel should fall according to real-world physics! This leads to the absurdity, \"do something bro\" and highlights anime physics. I\u0027m considering the real-world versus animation realities, specifically the reliance on structural subjectivity.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining the Absurdity**\n\nI\u0027ve coined \"anime glue\" to describe the rigid-body topological lock used here. The censorship/rating constraint takes precedence over Newtonian reality, which is quite the contrast. I am now exploring how I will address the tension and explain the physics compression. My primary goal is to structure a response that\u0027s humorous, snarky, and concise, incorporating comparisons and acknowledgements.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining the Limits**\n\nI\u0027m now thinking about the classic \"censorship cantilever.\" The physics is breaking down: the towel\u0027s top relies on friction, not a secure knot. As arms raise, the stretch should widen the \"chest cylinder,\" destroying the static friction. Gravity would then do the rest. My solutions are to either embrace the non-Newtonian geometry or invoke the creator\u0027s structural limits (Oda space limiters). I am also checking against specific constraints.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-28T18:39:26.666Z"
+    }, {
+      "text": "You just hit the grandcap of anime non-Newtonian physics. Expecting *One Piece* to respect structural integrity on fabric when standard human anatomy was abandoned hundred of episodes prior is a beautiful, doomed exercise in logic. \n\nLet\u0027s reverse-engineer this blatant assault on gravity and terrycloth engineering.\n\n**The Reality of Towel Mechanics (Exhibit A vs. Exhibit B)**\nA standard tub-wrap functions heavily on **hoop tension and static friction.** \n1. **The Friction Baseline:** You tightly overlap fabric and tuck the tail *down* into the upper fold. Creating an artificial belt loop relies heavily on the tightness compressing into the breastbone to sustain upward force against gravity\u0027s downward yank.\n2. **The Exhibit 1 State (Manual Assist):** Here a physical anchor is visibly providing localized pressure. Her left hand is pinching the fabric together and holding it tight against the chest space, supplementing the static friction artificially.\n3. **The Exhibit 2 Paradigm (Total Structural Failure):** Getting hands up means expanding the latissimus expanses and stretching the pectoral canvas. This physical move instantly expands the circumference underneath the towel\u0027s \u0027belt loop,\u0027 warping the structure out and thereby reducing the contact friction holding that tuck in place inside. According to Earth mechanics, this should instantly turn the wrap from \u0027modestly strapped\u0027 into a crumpled floor rug in 0.4 seconds flat.\n\n**Why It Lingers (The Invisible Modesty Cantilever)**\nSince changing physics is generally impossible outside domain expansions, observe it for what it truly is: purely narrative-grade topology. \n* Japanese animation frequently relies on the \"absolute territory\" defense or static censorship forcefields. Once narrative parameters demand an extreme pose for emotive pacing (like cheering with upraised paws) yet also dictate a specific broadcast timeframe, you end up with phantom tensile strength. \n* The artists conceptually treat this towel piece less like fabric cloth acting inside gravity and more like rigidly glued PVC armor that has become one structural unit.\n\nSo how do we fix it to grant you relief from the paradox? We have only intellectual cop-outs. The cloth possesses localized observation haki, adhering closely out of localized fear of the censors, or Nami just happens to have tiny patches of velcro secretly embedded around her sternum for emergency sauna situations. That is the only logical comfort out here! Either that or the fabric fundamentally understands exactly how expensive age-restriction ratings can be in Japan. \n\nYou gotta embrace the pure chaotic structural subjectivity here friend! Anime gives out many things, but Newtonian validation is rarely amongst them.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 531,
+      "parts": [{
+        "text": "You just"
+      }, {
+        "text": " hit the grandcap of anime non-Newtonian physics. Expecting *One Piece* to respect structural integrity on fabric when standard"
+      }, {
+        "text": " human anatomy was abandoned hundred of episodes prior is a beautiful, doomed exercise in logic. \n\nLet\u0027s reverse-engineer this blatant"
+      }, {
+        "text": " assault on gravity and terrycloth engineering.\n\n**The Reality of Towel Mechanics (Exhibit A vs. Exhibit B"
+      }, {
+        "text": ")**\nA standard tub-wrap functions heavily on **hoop tension and static friction.** \n1. **The Friction Baseline"
+      }, {
+        "text": ":** You tightly overlap fabric and tuck the tail *down* into the upper fold. Creating an artificial belt loop relies heavily on the tightness"
+      }, {
+        "text": " compressing into the breastbone to sustain upward force against gravity\u0027s downward yank.\n2. **The Exhibit 1 State"
+      }, {
+        "text": " (Manual Assist):** Here a physical anchor is visibly providing localized pressure. Her left hand is pinching the fabric together and holding it tight against"
+      }, {
+        "text": " the chest space, supplementing the static friction artificially.\n3. **The Exhibit 2 Paradigm (Total Structural Failure):** Getting"
+      }, {
+        "text": " hands up means expanding the latissimus expanses and stretching the pectoral canvas. This physical move instantly expands the circumference underneath the towel"
+      }, {
+        "text": "\u0027s \u0027belt loop,\u0027 warping the structure out and thereby reducing the contact friction holding that tuck in place inside. According"
+      }, {
+        "text": " to Earth mechanics, this should instantly turn the wrap from \u0027modestly strapped\u0027 into a crumpled floor rug in 0.4"
+      }, {
+        "text": " seconds flat.\n\n**Why It Lingers (The Invisible Modesty Cantilever)**\nSince changing physics is generally impossible outside"
+      }, {
+        "text": " domain expansions, observe it for what it truly is: purely narrative-grade topology. \n* Japanese animation frequently relies on the \"absolute"
+      }, {
+        "text": " territory\" defense or static censorship forcefields. Once narrative parameters demand an extreme pose for emotive pacing (like cheering with upraised paws)"
+      }, {
+        "text": " yet also dictate a specific broadcast timeframe, you end up with phantom tensile strength. \n* The artists conceptually treat this towel piece"
+      }, {
+        "text": " less like fabric cloth acting inside gravity and more like rigidly glued PVC armor that has become one structural unit.\n\nSo how"
+      }, {
+        "text": " do we fix it to grant you relief from the paradox? We have only intellectual cop-outs. The cloth possesses localized observation"
+      }, {
+        "text": " haki, adhering closely out of localized fear of the censors, or Nami just happens to have tiny patches of velcro secretly embedded around her stern"
+      }, {
+        "text": "um for emergency sauna situations. That is the only logical comfort out here! Either that or the fabric fundamentally understands exactly how expensive"
+      }, {
+        "text": " age-restriction ratings can be in Japan. \n\nYou gotta embrace the pure chaotic structural subjectivity here friend! Anime gives out many"
+      }, {
+        "text": " things, but Newtonian validation is rarely amongst them."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-28T18:39:41.351Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

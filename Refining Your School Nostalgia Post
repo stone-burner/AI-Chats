@@ -1,0 +1,222 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "mediaResolution": "MEDIA_RESOLUTION_HIGH",
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveVideo": {
+        "id": "1mARU41lbeUKvTdgu2L12CL8gio2wyeVj"
+      },
+      "role": "user",
+      "tokenCount": 6021,
+      "createTime": "2026-10-21T14:34:39.179Z"
+    }, {
+      "text": "The caption’ not clicking. It devoids to be funny. I tried to avail Class Jannal as the location and it was vain",
+      "role": "user",
+      "tokenCount": 28,
+      "createTime": "2026-10-21T14:34:39.179Z"
+    }, {
+      "text": "**Analyzing Story Drafts**\n\nI\u0027m currently focused on the prompt\u0027s context, specifically the Instagram story caption request. I\u0027m noting the crucial detail: it\u0027s a draft of an Instagram Story. From that, I\u0027m analyzing the post type, which I now realize is likely a screenshot or screen recording.\n\n\n**Interpreting User Intent**\n\nI\u0027m now diving deeper into the user\u0027s intent, specifically concerning the failed humor attempt. I\u0027m focusing on \"Class Jannal\" and trying to decipher the relationship between Gokul and the user. Is it about a shared experience, a playful rivalry, or something else entirely? The original image details offer clues: the scenery, the location sticker, and the caption from Gokul himself.\n\n\n**Deciphering Humor Attempt**\n\nI\u0027m now grappling with the intended humor. I\u0027m unpacking the phrase \"@gokul_rt \u0027s window side view from Class-IX to XII was with me 😹\". It could mean Gokul was stuck looking at me instead of the window, or that we shared the window seat. It might even imply he was gazing at me during math class. I\u0027m also considering the Indian school context regarding window seats and how that relates to the humor. The user\u0027s feedback, noting the failed joke and the attempt to use \"Class Jannal\" as a location, is also being considered.\n\n\n**Refining Caption Options**\n\nI\u0027m now zeroing in on why the initial caption didn\u0027t land. The phrase \"window side view ... was with me\" is awkward. I\u0027m considering various meanings: the user\u0027s face was Gokul\u0027s only view, shared window-seat antics, or playful roasting of Gokul\u0027s supposed scenic view. Exploring comedic angles centered on school friendships in Tamil Nadu/South India is essential. I\u0027m focusing on crafting options with banter, deadpan humor, and nostalgic elements.\n\n\n**Deconstructing the Failed Joke**\n\nI\u0027m now zeroing in on the humor\u0027s failure. The original phrasing, \"window side view ... was with me,\" is clunky and unclear, hindering the punchline. The emoji bears the weight of the humor. Now, I\u0027m identifying three potential joke directions: narcissistic banter about being Gokul\u0027s only view; highlighting shared window-seat antics; and, the stark contrast between the aesthetic photos and Math class drudgery. I\u0027m focusing on sharp alternatives for each angle.\n\n\n**Revising Failed Phrasing**\n\nI\u0027ve pinpointed the grammar and structure as the primary culprits in the failed humor. I\u0027m now crafting punchier, colloquial alternatives that bypass \"Class Jannal\" altogether. The angles are taking shape, focusing on banter and nostalgia. For the \"I was the view\" angle, I\u0027m considering options like \"Romanticising the mountains when 9th to 12th your view was literally just my face,\" or \"Bro acts like he was staring at the Western Ghats. In Math class your entire view was my forehead.\" For window seat monopoly, \"He means 7 golden years of trying to look past me to see this view\" is coming into focus. Math class reality check: \"Class 9 to 12 Math class: 10% mountain scenery, 90% trauma bonding.\" The goal is sharp snark and witty conversationalism.\n\n\n",
+      "role": "model",
+      "tokenCount": 1493,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing Story Drafts**\n\nI\u0027m currently focused on the prompt\u0027s context, specifically the Instagram story caption request. I\u0027m noting the crucial detail: it\u0027s a draft of an Instagram Story. From that, I\u0027m analyzing the post type, which I now realize is likely a screenshot or screen recording.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Interpreting User Intent**\n\nI\u0027m now diving deeper into the user\u0027s intent, specifically concerning the failed humor attempt. I\u0027m focusing on \"Class Jannal\" and trying to decipher the relationship between Gokul and the user. Is it about a shared experience, a playful rivalry, or something else entirely? The original image details offer clues: the scenery, the location sticker, and the caption from Gokul himself.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Deciphering Humor Attempt**\n\nI\u0027m now grappling with the intended humor. I\u0027m unpacking the phrase \"@gokul_rt \u0027s window side view from Class-IX to XII was with me 😹\". It could mean Gokul was stuck looking at me instead of the window, or that we shared the window seat. It might even imply he was gazing at me during math class. I\u0027m also considering the Indian school context regarding window seats and how that relates to the humor. The user\u0027s feedback, noting the failed joke and the attempt to use \"Class Jannal\" as a location, is also being considered.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining Caption Options**\n\nI\u0027m now zeroing in on why the initial caption didn\u0027t land. The phrase \"window side view ... was with me\" is awkward. I\u0027m considering various meanings: the user\u0027s face was Gokul\u0027s only view, shared window-seat antics, or playful roasting of Gokul\u0027s supposed scenic view. Exploring comedic angles centered on school friendships in Tamil Nadu/South India is essential. I\u0027m focusing on crafting options with banter, deadpan humor, and nostalgic elements.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Deconstructing the Failed Joke**\n\nI\u0027m now zeroing in on the humor\u0027s failure. The original phrasing, \"window side view ... was with me,\" is clunky and unclear, hindering the punchline. The emoji bears the weight of the humor. Now, I\u0027m identifying three potential joke directions: narcissistic banter about being Gokul\u0027s only view; highlighting shared window-seat antics; and, the stark contrast between the aesthetic photos and Math class drudgery. I\u0027m focusing on sharp alternatives for each angle.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Revising Failed Phrasing**\n\nI\u0027ve pinpointed the grammar and structure as the primary culprits in the failed humor. I\u0027m now crafting punchier, colloquial alternatives that bypass \"Class Jannal\" altogether. The angles are taking shape, focusing on banter and nostalgia. For the \"I was the view\" angle, I\u0027m considering options like \"Romanticising the mountains when 9th to 12th your view was literally just my face,\" or \"Bro acts like he was staring at the Western Ghats. In Math class your entire view was my forehead.\" For window seat monopoly, \"He means 7 golden years of trying to look past me to see this view\" is coming into focus. Math class reality check: \"Class 9 to 12 Math class: 10% mountain scenery, 90% trauma bonding.\" The goal is sharp snark and witty conversationalism.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-21T14:34:39.179Z"
+    }, {
+      "text": "The reason it feels flat is structural. **\"His view was with me\"** is tangled syntax. It turns the joke into a riddle the brain has to solve before laughing: *Wait, did they share the seat? Did you steal the view? Were you the view?* \n\nWhen banter requires a second read to parse the grammar, the comedic timing evaporates. Add the cat-crying emoji, and it reads like an inside joke apologizing for itself.\n\nDepending on what actually happened between Class IX and XII, here is how to sharpen the punchline so it lands instantly without needing a custom location tag to bail it out:\n\n---\n\n### Angle 1: The Narcissistic Roast (Bro romanticizes the hills, but spent 4 years looking at your face)\nThe contrast between his poetic, cinematic Western Ghats scenery and your mundane desk presence is pure comedy gold.\n\n* **\"Bro romanticising the hills when 90% of his Math class view was just my forehead.\"**\n* **\"Nice mountains, but from Class IX to XII your actual primary view was me.\"**\n* **\"Bro posted the Western Ghats like he wasn\u0027t staring at my face trying to survive integration.\"**\n\n### Angle 2: The Window Seat Monopoly (If you were the one hogging the window)\nIf you were physically blocking him from this National Geographic experience:\n\n* **\"He got this view only on the days I took sick leave.\"**\n* **\"Golden years of you craning your neck past my shoulder to see the sun.\"**\n* **\"Bold of you to crop my head out of the frame since I blocked this entire window from 9th to 12th.\"**\n\n### Angle 3: Tamil/Tanglish Punch (Short, colloquial, hits home for school alumni)\nIf you want that casual, self-effacing school-gang tone:\n\n* **\"Class 9 to 12 Math class-la scenery paathadhavida en mugatha paathadhu dhaan adhigam.\"**\n* **\"Full-a scenic view dhaan. But Jannal seat la irundhadhu naandhane da.\"**\n\n---\n\n### The Fix for the Mechanics\nIf you want to keep your original intent closely aligned:\n* *Cut:* \"...window side view from Class-IX to XII was with me 😹\"\n* *Use:* **\"Bro acts like his view from Class IX to XII wasn\u0027t literally just me.\"**\n\nKeep the \"MATH CLASS\" sticker right under it. It provides the situational context naturally, letting the punchline do the heavy lifting.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 552,
+      "parts": [{
+        "text": "The reason it feels flat is structural. **\"His view was with me\"** is tangled syntax"
+      }, {
+        "text": ". It turns the joke into a riddle the brain has to solve before laughing: *Wait, did they share the seat"
+      }, {
+        "text": "? Did you steal the view? Were you the view?* \n\nWhen banter requires a second read to parse the"
+      }, {
+        "text": " grammar, the comedic timing evaporates. Add the cat-crying emoji, and it reads like an inside joke apologizing for itself"
+      }, {
+        "text": ".\n\nDepending on what actually happened between Class IX and XII, here is how to sharpen the punchline so it lands"
+      }, {
+        "text": " instantly without needing a custom location tag to bail it out:\n\n---\n\n### Angle 1: The Narcissistic Roast"
+      }, {
+        "text": " (Bro romanticizes the hills, but spent 4 years looking at your face)\nThe contrast between his poetic, cinematic"
+      }, {
+        "text": " Western Ghats scenery and your mundane desk presence is pure comedy gold.\n\n* **\"Bro romanticising the hills when 90"
+      }, {
+        "text": "% of his Math class view was just my forehead.\"**\n* **\"Nice mountains, but from Class IX to XII your"
+      }, {
+        "text": " actual primary view was me.\"**\n* **\"Bro posted the Western Ghats like he wasn\u0027t staring at my face"
+      }, {
+        "text": " trying to survive integration.\"**\n\n### Angle 2: The Window Seat Monopoly (If you were the one hogging the window"
+      }, {
+        "text": ")\nIf you were physically blocking him from this National Geographic experience:\n\n* **\"He got this view only on"
+      }, {
+        "text": " the days I took sick leave.\"**\n* **\"Golden years of you craning your neck past my shoulder to"
+      }, {
+        "text": " see the sun.\"**\n* **\"Bold of you to crop my head out of the frame since I blocked this"
+      }, {
+        "text": " entire window from 9th to 12th.\"**\n\n### Angle 3: Tamil/Tanglish Punch"
+      }, {
+        "text": " (Short, colloquial, hits home for school alumni)\nIf you want that casual, self-effacing school-gang"
+      }, {
+        "text": " tone:\n\n* **\"Class 9 to 12 Math class-la scenery paathadhavida en"
+      }, {
+        "text": " mugatha paathadhu dhaan adhigam.\"**\n* **\"Full-a scenic view dhaan. But"
+      }, {
+        "text": " Jannal seat la irundhadhu naandhane da.\"**\n\n---\n\n### The Fix for the Mechanics\nIf"
+      }, {
+        "text": " you want to keep your original intent closely aligned:\n* *Cut:* \"...window side view from Class-IX to XII was with me "
+      }, {
+        "text": "😹\"\n* *Use:* **\"Bro acts like his view from Class IX to XII wasn\u0027t literally just"
+      }, {
+        "text": " me.\"**\n\nKeep the \"MATH CLASS\" sticker right under it. It provides the situational context naturally, letting the punchline do the heavy"
+      }, {
+        "text": " lifting."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-21T14:34:58.648Z"
+    }, {
+      "text": "No, he hogged the window seat so the difficulty is +1 in cracking the comedy",
+      "role": "user",
+      "tokenCount": 19,
+      "createTime": "2026-10-21T14:36:37.916Z"
+    }, {
+      "text": "**Reviewing Initial Premise**\n\nI\u0027m now focusing on the initial premise, specifically the correction about the window seat. It appears Gokul, not the user, was the one consistently claiming the window seat from Class IX to XII. This adds a layer of complexity to the situation. I am currently considering the impact of this new information.\n\n\n**Exploring Seating Dynamics**\n\nI\u0027m now diving deeper into the seating arrangement. I realize the original post by Gokul highlights *his* window-side view from classes VI-XII. The user\u0027s caption attempt, focusing on classes IX-XII, is particularly interesting now. The phrase \"was with me\" requires clarification. Did the user sit beside Gokul, enduring a less scenic view? Was it a Math class? I\u0027m exploring the implications of Gokul having the window seat, while the user faced the aisle.\n\n\n**Analyzing Comedic Angles**\n\nI\u0027m now honing in on the comedic possibilities. I see the layers of injustice and resentment, especially concerning the \"anime protagonist\" facade while facing academic reality. Gokul\u0027s potential four-year window seat reign and his possible motivations provide comedic gold. The \"partner-in-crime\" angle is also promising; I\u0027m fleshing out lines reflecting this shared experience of math class.\n\n\n**Developing Comedic Material**\n\nI\u0027m now focusing on specific comedic angles. The injustice of the window seat saga inspires material. I\u0027m considering \"real estate theft\" and the anime protagonist angle. A distinct comedic voice is starting to form. I\u0027m crafting lines emphasizing Gokul\u0027s four-year window seat reign and the user\u0027s Math class predicament. I\u0027m exploring the \"partner-in-crime\" dynamic. I also have an interest in making the lines reflect a local school vibe.\n\n\n",
+      "role": "model",
+      "tokenCount": 1076,
+      "isThought": true,
+      "parts": [{
+        "text": "**Reviewing Initial Premise**\n\nI\u0027m now focusing on the initial premise, specifically the correction about the window seat. It appears Gokul, not the user, was the one consistently claiming the window seat from Class IX to XII. This adds a layer of complexity to the situation. I am currently considering the impact of this new information.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Exploring Seating Dynamics**\n\nI\u0027m now diving deeper into the seating arrangement. I realize the original post by Gokul highlights *his* window-side view from classes VI-XII. The user\u0027s caption attempt, focusing on classes IX-XII, is particularly interesting now. The phrase \"was with me\" requires clarification. Did the user sit beside Gokul, enduring a less scenic view? Was it a Math class? I\u0027m exploring the implications of Gokul having the window seat, while the user faced the aisle.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Comedic Angles**\n\nI\u0027m now honing in on the comedic possibilities. I see the layers of injustice and resentment, especially concerning the \"anime protagonist\" facade while facing academic reality. Gokul\u0027s potential four-year window seat reign and his possible motivations provide comedic gold. The \"partner-in-crime\" angle is also promising; I\u0027m fleshing out lines reflecting this shared experience of math class.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Developing Comedic Material**\n\nI\u0027m now focusing on specific comedic angles. The injustice of the window seat saga inspires material. I\u0027m considering \"real estate theft\" and the anime protagonist angle. A distinct comedic voice is starting to form. I\u0027m crafting lines emphasizing Gokul\u0027s four-year window seat reign and the user\u0027s Math class predicament. I\u0027m exploring the \"partner-in-crime\" dynamic. I also have an interest in making the lines reflect a local school vibe.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-21T14:36:37.916Z"
+    }, {
+      "text": "That actually makes the comedy much easier because now you have an **injustice** to exploit. Comedy thrives on petty grievances. \n\nIf he hogged the window, he was living an anime protagonist fantasy while you were stuck on the aisle seat facing the harsh, fluorescent reality of integration and blackboard dust.\n\nHere are a few ways to weaponize that:\n\n---\n\n### 1. The Contrast Joke (His view vs. Your view)\nSet up the luxury of his life against the squalor of yours at the very same bench.\n\n* **\"His view: mist-covered hills and coconut groves. My view at the exact same desk: Gokul\u0027s side profile.\"**\n* **\"Bro got the Western Ghats for 4 years. I got blackboard dust and his elbow.\"**\n* **\"Must be nice. You were watching the clouds roll over the hills from Class 9 to 12 while my entire view was you.\"**\n\n### 2. The Petty Callout (The Gatekeeper)\nCall out the 4-year real-estate monopoly for what it was.\n\n* **\"Bro gatekept the window seat from Class IX to XII just to post this one aesthetic story in 2026.\"**\n* **\"Four years of refusing to trade seats so you could pretend to be an anime protagonist during calculus.\"**\n* **\"Class VI to XII? You mean 4 years of you using your body as a human shield against the breeze so I couldn\u0027t see outside.\"**\n\n### 3. The Math Class Combat Veteran (You took the heat)\nThe window seat boy is always in dreamland; the aisle boy is fighting for his life against the teacher.\n\n* **\"Sitting there romanticising nature in Math class while I was taking all the chalk pieces for both of us.\"**\n* **\"He was busy absorbing panoramic nature while I was in the trenches holding down our joint passing marks.\"**\n\n### 4. The Tanglish / Local Roast (Hits hardest if your friend group is Tamil)\n* **\"Class 9 to 12 unakku Western Ghats view... enakku un mandai view.\"**\n* **\"4 varusham window seat-a vittu tharama block pannadhu idhuku dhaana da?\"**\n\n---\n\n### Why this works better\nThe earlier draft flopped because it was too vague about the seating dynamic. Once you frame it as **\"You stole the national park, I was stuck looking at you/the board\"**, the joke has an instant punchline. \n\nPut **\"His view: Western Ghats. My view from the same desk: Gokul.\"** right above the Math Class sticker, and the contrast does all the work.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 579,
+      "parts": [{
+        "text": "That actually makes the comedy much easier because now"
+      }, {
+        "text": " you have an **injustice** to exploit. Comedy thrives on petty grievances. \n\nIf he hogged the window, he was"
+      }, {
+        "text": " living an anime protagonist fantasy while you were stuck on the aisle seat facing the harsh, fluorescent reality of integration and blackboard dust.\n\nHere are"
+      }, {
+        "text": " a few ways to weaponize that:\n\n---\n\n### 1. The Contrast Joke (His view vs. Your"
+      }, {
+        "text": " view)\nSet up the luxury of his life against the squalor of yours at the very same bench.\n\n* **"
+      }, {
+        "text": "\"His view: mist-covered hills and coconut groves. My view at the exact same desk: Gokul\u0027s side"
+      }, {
+        "text": " profile.\"**\n* **\"Bro got the Western Ghats for 4 years. I got blackboard dust and his"
+      }, {
+        "text": " elbow.\"**\n* **\"Must be nice. You were watching the clouds roll over the hills from Class 9"
+      }, {
+        "text": " to 12 while my entire view was you.\"**\n\n### 2. The Petty Callout (The Gatekeeper)"
+      }, {
+        "text": "\nCall out the 4-year real-estate monopoly for what it was.\n\n* **\"Bro gatekept the window seat from"
+      }, {
+        "text": " Class IX to XII just to post this one aesthetic story in 2026.\"**\n* **\"Four"
+      }, {
+        "text": " years of refusing to trade seats so you could pretend to be an anime protagonist during calculus.\"**\n* **\"Class"
+      }, {
+        "text": " VI to XII? You mean 4 years of you using your body as a human shield against the breeze so I couldn"
+      }, {
+        "text": "\u0027t see outside.\"**\n\n### 3. The Math Class Combat Veteran (You took the heat)\nThe window"
+      }, {
+        "text": " seat boy is always in dreamland; the aisle boy is fighting for his life against the teacher.\n\n* **\"Sitting"
+      }, {
+        "text": " there romanticising nature in Math class while I was taking all the chalk pieces for both of us.\"**\n* **\"He was"
+      }, {
+        "text": " busy absorbing panoramic nature while I was in the trenches holding down our joint passing marks.\"**\n\n### 4. The Tanglish /"
+      }, {
+        "text": " Local Roast (Hits hardest if your friend group is Tamil)\n* **\"Class 9 to 12 unakku"
+      }, {
+        "text": " Western Ghats view... enakku un mandai view.\"**\n* **\"4 varusham window seat-"
+      }, {
+        "text": "a vittu tharama block pannadhu idhuku dhaana da?\"**\n\n---\n\n### Why this works better"
+      }, {
+        "text": "\nThe earlier draft flopped because it was too vague about the seating dynamic. Once you frame it as **\"You"
+      }, {
+        "text": " stole the national park, I was stuck looking at you/the board\"**, the joke has an instant punchline. "
+      }, {
+        "text": "\n\nPut **\"His view: Western Ghats. My view from the same desk: Gokul.\"** right above the Math Class"
+      }, {
+        "text": " sticker, and the contrast does all the work."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-21T14:36:53.868Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

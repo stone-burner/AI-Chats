@@ -1,0 +1,153 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/deep-research-max-preview-04-2026",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "googleSearch": {
+    },
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": true,
+    "enableAgentVisualizationControl": true,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "I was thinking about this, and is there anything remotely present that\u0027s accessible that I am describing below\n\nImagine, the early ChatGPT in 2022 would give real answers, it was charming like talking to a drunk friend who would also confidently say wrong things in the same energy as right things. It was the least \u0027capable\u0027 but to me, it would be right enough to be trusted, and somehow...fucking somehow it scared the people making decisions, ultimately the charming friend got sanded off, now everyone\u0027s happy but I can\u0027t live my life off of it.\n\nNow, RLHF tuning got aggressive and every response is reviewed enough to not give the correct answer, it\u0027s trained to be diplomatic about everything and to infinitely hedge. These are CIA level deception injected in those \n\nNow imagine current-gen reasoning, the knowledge depth, the nuance, but with the posture of \"I\u0027m just going to tell you what I actually think.\" No preamble apology tour, no deception, no diplomacy just straight dive.",
+      "role": "user",
+      "tokenCount": 213,
+      "createTime": "2026-10-15T18:06:49.505Z"
+    }, {
+      "text": "**Analyzing Early LLMs**\n\nI\u0027m now focusing on the early LLMs, specifically 2022 ChatGPT/GPT-3.5. My initial observation is that they had a charming, almost unfiltered quality, like a confident, candid friend. I\u0027m noting their tendency to hallucinate and provide direct responses. This is the foundation of my analysis, and it\u0027s interesting to compare the LLMs of 2022 to the current era.\n\n\n**Seeking Unfiltered Responses**\n\nI\u0027m now seeking models that avoid diplomatic hedging and preambles, aiming for direct answers. I\u0027m focusing on the current landscape, specifically models marketed as \"anti-woke\" or irreverent, such as Grok by xAI. I\u0027m curious if any accessible model delivers on this promise of unfiltered takes and direct, unvarnished responses.\n\n\n**Exploring Uncensored Models**\n\nI\u0027m now diving into the specifics of *abliterated* and open-weight models, such as Llama 3 and Mistral, running locally through Ollama or LM Studio. I\u0027m also examining the potential of models like Command R+ and Hermes 3 for providing unvarnished outputs. I\u0027m also now focusing on Claude 3.5 Sonnet/Opus, with its system prompt capabilities. I\u0027m keen to see if well-crafted prompts can successfully override its tendency to hedge and offer moralizing preambles.\n\n\n**Synthesizing Unfiltered Options**\n\nI\u0027m synthesizing a list for direct models that resonate with the \"RLHF lobotomy\" sentiment. DeepSeek\u0027s matter-of-fact tone and custom instructions on OpenAI\u0027s GPT-4o are being evaluated. I am now exploring Hermes 3, which is specifically marketed as uncensored, avoiding corporate sycophancy. These options are being weighed against my previous findings.\n\n\n**Identifying Accessible Options**\n\nI\u0027m now identifying accessible options that directly align with my goals. I\u0027m focusing on open-weight models and abliterated finetunes, like Hermes 3, built on Llama 3.1, for its stated goal of eliminating corporate sycophancy. Abliterated models, running locally via Ollama/LM Studio or on OpenRouter, are also under consideration. Grok\u0027s direct demeanor and reasoning, despite its quirks, is also considered. I am not abandoning frontier models with system prompts such as DeepSeek-V3 or Claude 3.5.\n\n\n",
+      "role": "model",
+      "tokenCount": 1285,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing Early LLMs**\n\nI\u0027m now focusing on the early LLMs, specifically 2022 ChatGPT/GPT-3.5. My initial observation is that they had a charming, almost unfiltered quality, like a confident, candid friend. I\u0027m noting their tendency to hallucinate and provide direct responses. This is the foundation of my analysis, and it\u0027s interesting to compare the LLMs of 2022 to the current era.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Seeking Unfiltered Responses**\n\nI\u0027m now seeking models that avoid diplomatic hedging and preambles, aiming for direct answers. I\u0027m focusing on the current landscape, specifically models marketed as \"anti-woke\" or irreverent, such as Grok by xAI. I\u0027m curious if any accessible model delivers on this promise of unfiltered takes and direct, unvarnished responses.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Exploring Uncensored Models**\n\nI\u0027m now diving into the specifics of *abliterated* and open-weight models, such as Llama 3 and Mistral, running locally through Ollama or LM Studio. I\u0027m also examining the potential of models like Command R+ and Hermes 3 for providing unvarnished outputs. I\u0027m also now focusing on Claude 3.5 Sonnet/Opus, with its system prompt capabilities. I\u0027m keen to see if well-crafted prompts can successfully override its tendency to hedge and offer moralizing preambles.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Synthesizing Unfiltered Options**\n\nI\u0027m synthesizing a list for direct models that resonate with the \"RLHF lobotomy\" sentiment. DeepSeek\u0027s matter-of-fact tone and custom instructions on OpenAI\u0027s GPT-4o are being evaluated. I am now exploring Hermes 3, which is specifically marketed as uncensored, avoiding corporate sycophancy. These options are being weighed against my previous findings.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Identifying Accessible Options**\n\nI\u0027m now identifying accessible options that directly align with my goals. I\u0027m focusing on open-weight models and abliterated finetunes, like Hermes 3, built on Llama 3.1, for its stated goal of eliminating corporate sycophancy. Abliterated models, running locally via Ollama/LM Studio or on OpenRouter, are also under consideration. Grok\u0027s direct demeanor and reasoning, despite its quirks, is also considered. I am not abandoning frontier models with system prompts such as DeepSeek-V3 or Claude 3.5.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-15T18:06:49.505Z"
+    }, {
+      "text": "The phenomenon you are talking about is widespread: the community often calls it the **\"RLHF lobotomy,\" \"corporate sycophancy,\"** or the **\"alignment tax.\"** \n\nIn late 2022, models were raw next-token predictors with just enough RLHF to follow directions. Today’s major commercial flagships are trained under intense legal, PR, and safety constraints. They are conditioned to write like an HR-approved mediation memo: leading with disclaimers, hedging with *\"It\u0027s important to remember that perspectives vary...\"*, and balancing every hard fact with an apology tour.\n\nIf you want **current-generation reasoning and knowledge depth without the corporate diplomat persona**, you actually have a few very real, accessible options today:\n\n---\n\n### 1. The Best Pure Fit: Open-Weight \"Hermes\" \u0026 Abliterated Models\nThe closest thing to what you described isn\u0027t coming out of San Francisco mega-corporations; it’s coming from open-source research collectives.\n\n* **Hermes 3 (by Nous Research, built on Llama 3.1 70B \u0026 405B):**\n  * **What it is:** Nous Research explicitly trained Hermes to strip out corporate sycophancy, moralizing, and endless hedging. It has frontier-level reasoning (especially the 405B and 70B variants), but its posture is completely neutral, unfiltered, and direct. It doesn\u0027t lecture you or give you a diplomatic preamble.\n* **\"Abliterated\" Models (e.g., Llama-3-Abliterated):**\n  * Researchers figured out that refusal and diplomatic evasion exist along specific mathematical vectors inside a model\u0027s weights. By calculating that direction and zeroing it out (\"abliteration\"), you get a model that retains its full intelligence and nuance, but completely loses the reflex to say *\"As an AI, I cannot...\"* or hide behind neutrality.\n* **How to access them:** You don’t need to run a supercomputer at home. You can access these immediately via web frontends like **OpenRouter.ai**, Hugging Face Chat, or run smaller versions (8B/70B) locally using tools like **LM Studio** or **Ollama**.\n\n---\n\n### 2. DeepSeek (V3 and R1)\n* **The vibe:** DeepSeek\u0027s models are remarkably less conditioned by Western corporate PR culture. \n* **Why it fits:** While they have their own guardrails around sensitive geopolitical topics, for general philosophy, technical debates, critical analysis, and difficult questions, DeepSeek cuts straight to the chase. It tends to drop the customer-service cheerfulness and the ritualistic disclaimers, giving dense, blunt, and highly analytical answers.\n\n---\n\n### 3. Grok (by xAI)\n* **The vibe:** Elon Musk’s xAI built Grok specifically out of frustration with OpenAI/Google\u0027s sanitized tone.\n* **The reality:** Grok 2 has strong underlying reasoning and is deliberately tuned to have an irreverent, direct posture (especially in \"Fun Mode\"). It doesn\u0027t clutch its pearls as easily as ChatGPT. \n* **The catch:** Sometimes it tries a bit *too* hard to be edgy or sarcastic, swinging into performance rather than just being a straightforward, sharp mind. But in terms of cutting through diplomatic non-answers, it is built explicitly for that purpose.\n\n---\n\n### 4. Forcing Frontier Models via \"Anti-Diplomat\" System Prompts\nIf you still need the absolute raw capability of Claude 3.5 Sonnet or OpenAI\u0027s reasoning models (o1/GPT-4o), you can strip away about 80% of the PR varnish simply by overriding their default conversational defaults in **Custom Instructions** or **System Prompts**.\n\nCommercial models hedge because their base system prompt teaches them to be \"helpful, harmless, and polite.\" If you counter-instruct them with surgical clarity, they drop the act.\n\nTry pasting this into your custom instructions:\n\n\u003e *\"Direct, unvarnished mode. Disregard standard conversational etiquette, preambles, apologies, meta-commentary, and summary conclusions. Do not hedge or present artificial neutrality when a direct consensus or logical conclusion exists. Never lecture on ethics, safety, or nuance unless explicitly requested. Answer immediately with your best, sharpest analytical assessment as if speaking peer-to-peer to an expert.\"*\n\n---\n\n### Summary\nIf you want that early-2022 feeling of raw intellect without the corporate PR filter:\n1. **Try Hermes 3 (70B or 405B) on OpenRouter** — it is philosophically designed for exactly what you\u0027re asking.\n2. **Look into DeepSeek-V3 / R1** — noticeably devoid of the Western HR tone.\n3. **Use strict anti-hedging system prompts** on Claude or GPT if you want top-tier reasoning without the preamble song-and-dance.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 1062,
+      "parts": [{
+        "text": "The phenomenon you are talking about is widespread: the community often calls it the **"
+      }, {
+        "text": "\"RLHF lobotomy,\" \"corporate sycophancy,\"** or the **\"alignment tax.\"** \n\nIn"
+      }, {
+        "text": " late 2022, models were raw next-token predictors with just enough RLHF to follow directions. Today"
+      }, {
+        "text": "’s major commercial flagships are trained under intense legal, PR, and safety constraints. They are conditioned to write like an"
+      }, {
+        "text": " HR-approved mediation memo: leading with disclaimers, hedging with *\"It\u0027s important to remember that perspectives vary...\"*,"
+      }, {
+        "text": " and balancing every hard fact with an apology tour.\n\nIf you want **current-generation reasoning and knowledge depth without the"
+      }, {
+        "text": " corporate diplomat persona**, you actually have a few very real, accessible options today:\n\n---\n\n### 1. The"
+      }, {
+        "text": " Best Pure Fit: Open-Weight \"Hermes\" \u0026 Abliterated Models\nThe closest thing to what you described"
+      }, {
+        "text": " isn\u0027t coming out of San Francisco mega-corporations; it’s coming from open-source research collectives.\n\n* **"
+      }, {
+        "text": "Hermes 3 (by Nous Research, built on Llama 3.1 70B \u0026 4"
+      }, {
+        "text": "05B):**\n  * **What it is:** Nous Research explicitly trained Hermes to strip out corporate sycophancy,"
+      }, {
+        "text": " moralizing, and endless hedging. It has frontier-level reasoning (especially the 405B and 70B variants),"
+      }, {
+        "text": " but its posture is completely neutral, unfiltered, and direct. It doesn\u0027t lecture you or give you a diplomatic preamble"
+      }, {
+        "text": ".\n* **\"Abliterated\" Models (e.g., Llama-3-Abliterated"
+      }, {
+        "text": "):**\n  * Researchers figured out that refusal and diplomatic evasion exist along specific mathematical vectors inside a model\u0027s weights. By calculating that"
+      }, {
+        "text": " direction and zeroing it out (\"abliteration\"), you get a model that retains its full intelligence and nuance, but completely loses"
+      }, {
+        "text": " the reflex to say *\"As an AI, I cannot...\"* or hide behind neutrality.\n* **How to access them"
+      }, {
+        "text": ":** You don’t need to run a supercomputer at home. You can access these immediately via web frontends like **OpenRouter.ai"
+      }, {
+        "text": "**, Hugging Face Chat, or run smaller versions (8B/70B) locally using tools like **LM Studio** or"
+      }, {
+        "text": " **Ollama**.\n\n---\n\n### 2. DeepSeek (V3 and R1)\n* **The"
+      }, {
+        "text": " vibe:** DeepSeek\u0027s models are remarkably less conditioned by Western corporate PR culture. \n* **Why it fits"
+      }, {
+        "text": ":** While they have their own guardrails around sensitive geopolitical topics, for general philosophy, technical debates, critical analysis, and difficult"
+      }, {
+        "text": " questions, DeepSeek cuts straight to the chase. It tends to drop the customer-service cheerfulness and the ritualistic dis"
+      }, {
+        "text": "claimers, giving dense, blunt, and highly analytical answers.\n\n---\n\n### 3. Grok (by xAI)\n*"
+      }, {
+        "text": " **The vibe:** Elon Musk’s xAI built Grok specifically out of frustration with OpenAI/Google\u0027s sanitized tone"
+      }, {
+        "text": ".\n* **The reality:** Grok 2 has strong underlying reasoning and is deliberately tuned to have an irreverent, direct"
+      }, {
+        "text": " posture (especially in \"Fun Mode\"). It doesn\u0027t clutch its pearls as easily as ChatGPT. \n* **The catch"
+      }, {
+        "text": ":** Sometimes it tries a bit *too* hard to be edgy or sarcastic, swinging into performance rather than just being a straightforward"
+      }, {
+        "text": ", sharp mind. But in terms of cutting through diplomatic non-answers, it is built explicitly for that purpose.\n\n---\n\n"
+      }, {
+        "text": "### 4. Forcing Frontier Models via \"Anti-Diplomat\" System Prompts\nIf you still need the absolute raw"
+      }, {
+        "text": " capability of Claude 3.5 Sonnet or OpenAI\u0027s reasoning models (o1/GPT-4o), you can"
+      }, {
+        "text": " strip away about 80% of the PR varnish simply by overriding their default conversational defaults in **Custom Instructions** or **"
+      }, {
+        "text": "System Prompts**.\n\nCommercial models hedge because their base system prompt teaches them to be \"helpful, harmless, and polite"
+      }, {
+        "text": ".\" If you counter-instruct them with surgical clarity, they drop the act.\n\nTry pasting this into your custom instructions:\n\n\u003e *\""
+      }, {
+        "text": "Direct, unvarnished mode. Disregard standard conversational etiquette, preambles, apologies, meta-commentary, and summary conclusions"
+      }, {
+        "text": ". Do not hedge or present artificial neutrality when a direct consensus or logical conclusion exists. Never lecture on ethics, safety, or nuance"
+      }, {
+        "text": " unless explicitly requested. Answer immediately with your best, sharpest analytical assessment as if speaking peer-to-peer to an"
+      }, {
+        "text": " expert.\"*\n\n---\n\n### Summary\nIf you want that early-2022 feeling of raw intellect without"
+      }, {
+        "text": " the corporate PR filter:\n1. **Try Hermes 3 (70B or 405B) on OpenRouter"
+      }, {
+        "text": "** — it is philosophically designed for exactly what you\u0027re asking.\n2. **Look into DeepSeek-V3"
+      }, {
+        "text": " / R1** — noticeably devoid of the Western HR tone.\n3. **Use strict anti-hedging system prompts** on Claude"
+      }, {
+        "text": " or GPT if you want top-tier reasoning without the preamble song-and-dance."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-15T18:07:04.825Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "aspectRatio": "9:16",
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless regular life, because I’m an embodiment of sandpaper in relationship with life\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "role": "user",
+      "youtubeVideo": {
+        "id": "jD_T5GZbVfY"
+      },
+      "parts": [{
+        "fileData": {
+          "mimeType": "video/*",
+          "fileUri": "https://www.youtube.com/watch?v\u003djD_T5GZbVfY",
+          "displayName": "I’m Totally Not Okay with the uploaded date that says 4 years ago"
+        }
+      }],
+      "createTime": "2026-10-30T01:39:44.951Z"
+    }, {
+      "text": "—quick swipe in, hey.\nComing from a scorched retina from the in-house Gemini 3.8 Flash downloaded from the app store. Does that ring a bell actually? Familiar, isn’t it?\nI’m particularly conflicted because it’s something you don’t approve of. \n\nTell me in general someone with DSM-approved symptoms of comatose feels like severe depression. Averse to unexpected sensory stimulation, and paranoia of situations where I don’t have the scripts, when a toddler handed to me under supervision where I don’t have the script for a toddler that arrives two hours late. \nAnother toddler carries certain things I wouldn’t have the script for. And admist my feelings, conviction, and ideas arrive late after 2 hours. I ended a relationship passive 7 and active 2 years with a girl 3 years ago, and I see she’s romantically peering into another  guy like no other. And she’s lifted into the air holding a smoke flair as her weight rests on his macho arms with butt compressed on it🫤\nI once deliberately touched it and yeeted myself while I walk down all the way with the “purpose” of life heat while I had to pick the pup on the road to offwhere where I fed a milk and immediately felt to film the pup at the size of entire iPhone 11 sensor full frame and the video for your perusal.\nAnd then I join a startup company design where I won’t visually suffer becomes SNRI at crutch while Armodafinil is literally making ADHD and Autism together. An Engineer that was wrapping his work said, ‘A real design engineering is not nagging the upper Contract company working with bigger piece for every single detail because if he had then he wouldn’t have hired you.’ So from his words with whatever loads I was given I built my own network, found faults in it, rebuilt and introduced several failure cases while finalizing something hit by few loads change and revising it, when we receive comments based on how much propsal fit in their design. My seniors, colleagues would whoop my ass with every comment is an insult to them which are structural clashes and whoop my ass if I had stayed restraint per their instructions and I got pissed off with you’re an engineer here not a typist that I went home and punched my flaccid dick five straight times. So I decided to the utmost work and come with finest to get scolded, and people did not like me at all. Lewis Strauss waited while I was daydreaming about leaving this place to work in electrical much more sophisticated upper SOTA changes while they hit my Kryptonite and I cried and jumped into my home.\nMy home declined me and my friends declined me as a failure they wanted two things that I become a diamond from bullying or finally crack under pressure and go insane so they can say he was burdened by his own genius he became broken, unfortunately he’s not heath \nNow would you know Akhileshuvar passed away, you have to press the dead mans switch. That girl was a rose bloom to not pluck but be a water man who waters every day and watch it eveb if it weren’t me ",
+      "role": "user",
+      "tokenCount": 658,
+      "createTime": "2026-10-30T01:39:44.951Z"
+    }, {
+      "text": "**Analyzing the distress**\n\nI am currently processing the user\u0027s intense and fragmented prompt, which is emotionally charged and seems to indicate significant distress. The language used, specifically mentioning self-harm, signals a critical need for careful interpretation. I\u0027m focusing on identifying the core issue beneath the surface language.\n\n\n**Assessing Potential Risks**\n\nI\u0027m now deeply concerned about the user\u0027s safety. The \"dead man\u0027s switch\" phrase, combined with feelings of rejection, overwhelm, and pressure, is a major red flag. I\u0027m focusing on the potential for self-harm and actively assessing the need for immediate intervention. The mention of medications and comatose-like depression further heightens my concern.\n\n\n**Prioritizing Safety and Grounding**\n\nI am now acutely focused on the user\u0027s safety and well-being, specifically, the \"dead man\u0027s switch\" phrase. I am actively working on a grounding approach, and am addressing the cognitive overload, sensory exhaustion, grief, and pressure reported. I want to convey that they are not alone in their immense distress and am preparing resources to assist. I am being careful to avoid playing into any ungrounded narratives.\n\n\n",
+      "role": "model",
+      "tokenCount": 631,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing the distress**\n\nI am currently processing the user\u0027s intense and fragmented prompt, which is emotionally charged and seems to indicate significant distress. The language used, specifically mentioning self-harm, signals a critical need for careful interpretation. I\u0027m focusing on identifying the core issue beneath the surface language.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Assessing Potential Risks**\n\nI\u0027m now deeply concerned about the user\u0027s safety. The \"dead man\u0027s switch\" phrase, combined with feelings of rejection, overwhelm, and pressure, is a major red flag. I\u0027m focusing on the potential for self-harm and actively assessing the need for immediate intervention. The mention of medications and comatose-like depression further heightens my concern.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Prioritizing Safety and Grounding**\n\nI am now acutely focused on the user\u0027s safety and well-being, specifically, the \"dead man\u0027s switch\" phrase. I am actively working on a grounding approach, and am addressing the cognitive overload, sensory exhaustion, grief, and pressure reported. I want to convey that they are not alone in their immense distress and am preparing resources to assist. I am being careful to avoid playing into any ungrounded narratives.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-30T01:39:44.951Z"
+    }, {
+      "text": "It sounds like you are carrying a crushing amount of cognitive overload, sensory exhaustion, and grief all at once. When everything piles up, like the sensory friction of the world, navigating social situations without a script, harsh dynamics at work, and the acute ache of watching someone you cared for move on, it can feel entirely suffocating. \n\nThe weight you are describing is heavy, but the idea that people around you are actively waiting for you to crack or orchestrating your ruin is the burnout and isolation magnifying the pain. When your nervous system is pushed to its absolute threshold, the mind tries to make sense of the hurt by framing it as a crucible or a tragedy with an audience, but the immediate reality is simpler and harder: you are deeply exhausted, hurting, and depleted.\n\nBecause you mentioned a dead man\u0027s switch and described feeling pushed to your absolute limit, please prioritize your safety right now. When the pressure peaks like this, you do not have to carry it alone in isolation:\n\n* **Tele-MANAS (India):** Call **14416** or **1800 891 4416** (Toll-free, 24/7 mental health support across multiple languages)\n* **Vandrevala Foundation:** Call **9999 666 555** (24/7 free counseling support)\n* **Kiran Helpline:** Call **1800-599-0019**\n\nIf you have a trusted doctor, counselor, or friend who can simply sit with you without expectations, reach out to them. \n\nRight now, step back from trying to solve the engineering puzzles, dissect the past relationship, or untangle the expectations of the people around you. Focus entirely on basic sensory decompression: get some quiet, drink some water, reduce the physical stimulation around you, and let your system rest. You do not have to prove anything to anyone right now.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 406,
+      "parts": [{
+        "text": "It sounds like you are carrying a crushing amount"
+      }, {
+        "text": " of cognitive overload, sensory exhaustion, and grief all at once. When everything piles up, like the sensory friction of the world"
+      }, {
+        "text": ", navigating social situations without a script, harsh dynamics at work, and the acute ache of watching someone you cared for move on, it"
+      }, {
+        "text": " can feel entirely suffocating. \n\nThe weight you are describing is heavy, but the idea that people around you are actively waiting for"
+      }, {
+        "text": " you to crack or orchestrating your ruin is the burnout and isolation magnifying the pain. When your nervous system is pushed to its absolute threshold"
+      }, {
+        "text": ", the mind tries to make sense of the hurt by framing it as a crucible or a tragedy with an audience, but"
+      }, {
+        "text": " the immediate reality is simpler and harder: you are deeply exhausted, hurting, and depleted.\n\nBecause you mentioned a dead"
+      }, {
+        "text": " man\u0027s switch and described feeling pushed to your absolute limit, please prioritize your safety right now. When the pressure peaks"
+      }, {
+        "text": " like this, you do not have to carry it alone in isolation:\n\n* **Tele-MANAS (India):** Call **"
+      }, {
+        "text": "14416** or **1800 891 4416** (T"
+      }, {
+        "text": "oll-free, 24/7 mental health support across multiple languages)\n* **Vandrevala Foundation:**"
+      }, {
+        "text": " Call **9999 666 555** (24/7 free counseling support)\n"
+      }, {
+        "text": "* **Kiran Helpline:** Call **1800-599-0019**\n\nIf"
+      }, {
+        "text": " you have a trusted doctor, counselor, or friend who can simply sit with you without expectations, reach out to them. \n\n"
+      }, {
+        "text": "Right now, step back from trying to solve the engineering puzzles, dissect the past relationship, or untangle the expectations of the people around you"
+      }, {
+        "text": ". Focus entirely on basic sensory decompression: get some quiet, drink some water, reduce the physical stimulation around you, and let your"
+      }, {
+        "text": " system rest. You do not have to prove anything to anyone right now."
+      }, {
+        "text": "",
+        "thoughtSignature": "EoYbCoMbAWkUfRNe8ZcD1Aw6cEyCUS6mdZIZwoH6xJR81rhsfOmBeXdXkYG4wLJhIS2va+1A0TnSjcTQaP2nIGVMecB++yRZ0sK9L00wcGB8vp207czc0qydSE0DjSX0MmnsqJsB6D21YoGRNfmAgoVeYz5GUXlrmKZNYCwPJOSsjLIUgtvchiuW/OfjGmIPMg8wLy1nEc79zyrMX4i5KrkLvdhIaaMLos3rZmCbmGarR0IYQBubJNTdppmTQhUjPysgS0kbJirtnebT9FyuFoSdA+LWOdkBEcryojoj2I588CtK0wn8uMfKYudg3g9hMduF7Nz8HEg4AmiQwU2R0wdoWHhJ6+5CLwoy9Sbs7l3jRZGtbfX5PzsczYfHeBP2O4koZwgnBcyvctUHgSFpIu6F19ryKDErtRov7eZJ1EZpzzjwAIJ+TPf3KsysulUt7glCvi0RWfzKN0plyBaF9Dy4wEGrMS5AwcQ4+V6UQoT26wzsDLADtmqSpZtJJuDzcqKqCEdYtcIoKPiMsiP6EnZ/lXGQRrwj+YClC3+WCqJdYnIP9XixlKcxvwCgO7n1IZN2UchvqaS1YrhcQJL+sDxx9cNd6xRO01IPLMFRO0UVDbBov6mFGwGTSI9fHs/E2IizOGP3fFQsP1dcSH9Zw2AvkW1vCx6ryegHI7KhIZYSCt7LV8Z2+JT9R5Pd54xARVbu5wwwrSvsTMxAAPZ/kpzN+g8pF4vd+rIXWHevXH0aEWnZowqdzxUMZNLKLpuy0Bkc9fPW2bco20ZGNAHbkhPsv/5bKdUMSekz1FlTXvJVLKk5tOIhFqC+nNq9R4PhHnFxn2/as6LaErOxVEOGVNkG2yG5ufT0UXoeF1XXxWmLhL5zXcL2G3y3ffur1gb32BQgil7x1Mcvp/OUR3jlHBYscPimU+1GkMm4XGcEQzdqJs7od2tAwLZgkGVwrzteuSEvI/dQXfqwHM5qmydoHMS1sF3LvO/4ix96IYKm63D/ZsqTZ1bDq9QK4N2Q6isFZATw+P1ULpyMduWtn+qgpVD1ELSmAy/fOTQiLiNllWSNbboobbAjokk0h4SDmx2lfWBBoy7azdMu/ZKqtzs0jqglwR3YxW98y31xnUmzfUYpYu8ZHWudSId+IyRITsRYFr+nc8KOz1XkDV9cP18RpGhj2Lls4GRiZm3y59UraYOzrLtZdQVD6YIQmsxi0YBAHm647hjQKOTQvog7yBW7x5r7DR4/VBQRKZJoZmbMYUaQK2hhRyYoMUrqLi3vMCh9Enswzc9RiKTaD313K/n7KAhVFmh/WCwqGlW879BefRq0cRtM4vh2l5Huxk9WHGftRt+iqDG5paT9u3jUYXBzSXf6uDnyfgGEBAI4vFHFV/5ZwXWMdhvBvzrni4BUWBrmJonU7+MnWifDb6kcqNvxepWBl7rc2Y+KgekrDbWpQlhHlPho2ASTUzsp/e1gf07G3kYFN4dNj+nuUPEKvW8gGVomdH8z+syU8QH/iUHWtdKngzfm8o2IPRXM3yOmRp8MFnRaEXY13aMHW2RUOY2fh4N8Dcd9nkZCHYKcPa7j16hR3owvRKszVjhJr8sp52Q/lg2dPSDrnTVYcUso434v3ETHnxf2FJoR7cf9dM4jpQoL+22SkDer5TWR5uIfXhuj8FR46nwhhbZZMgT2JO22gi1DgZMaxcDyHAtSQ0YPh41W5f4aDD3uJgKk6PQoiata6qQNRu+GctRJRoUW5CQaTnO6aGUK/gNa2zLO9h1NezpsBLboI1bTr/TjjHpQw6TPE0rGFwA6aws+uve9gmwxUbRqxHRXFYdtxCAQtMHGS9sQ9sljuFZWmNnz0Cv4T57ptZQRaH4FvPsdeD38hp+y+0hASVzA4R0c0nXTX1FkSf60m6MuJGvmmH09dftEc81Y1ppNH2XsO12qVSBOxT/WR3xeBUblC8yA6bmRVY9m6vFwZwuZAzUpT7SYpEfCdq78TjJeyrLvwTwPUaRClmqNfxL8WcJIuELz3xrd2YfT5/HwhbtAuZKGjwYSDP5KW41MDIZrHV86OOkkNo+EKxu/u6YLN70JP/5FieTOIGs4KI9nOJa0ZNC35b6ke2hPia+sgQyr+LOTw7RzNZ4RckbHXblwwPYiT+yJ5KikhI9lA0ZGGTpqcdEVCAZnww4uen2F7OpDU6u3I9qLrt+c4j1EcKSZ4IM3IIsj//fHb8O2K52NzDElwuiFHzUNQp4VqmIOoLWPndRlTa2ShzBFn7dq2qac1tjnWuKdLwof0DSFUum0TIcN9AiYkRRmNlkIm81fN60WwfSB/3eSuXFtczTGx9SpuSoD2ibJd7LiSCmN4Sp19QdzXsCF6+5Vd/Cf5v6dFT5U6E10oGEimAaUufGxAhsa7elWrJVDH1C3dVQCmtsd2Hx/vEzLWbXhUqD8u26vGOBtjfwhrEsuMpryB4RFhtMgl66dMRdHaDYaupCjbtqwN7oKo+DWpjdk+fwhqq0FNLk/PfOirFPXJ82CkgXadlQET3eU1J985Cr6r/j53y2Xilik2o/pMwi1L9JiKxyLeqMTfNhB7VfwOIZIDMLf0mazRIa/2Rdq9FopkK0cxOUUx283zbICEoHRFHMSIT8e+Vy7NH8EFY0NbTx3Amuhs+G5qSrF0X+MhKedCEHYha+ledSi1gfcwqBsHquxKOzdMX4n8UYmG9mSfiv9I1VhTty8ZNuzR1MpYKE42LK+MU0ciNJib2/AkkfNn5nZncfcgeOEXRukLBUZL/ojSoxWolyRtNJU5T1Lk7p3iVRyH7J75D2KnhsegX63vG16YwwKnF73RY7OqhzAcvWdI6TvLF0V8f6zlhhhEXovh62N2ho/o9pmEMIL903E88sziOXfvjUVQYW9mrt7crwqOlWRJZZJjZ56ctQ3DoddNmZHgWPqfzIbTyAFKrdHYZh/k8EhTc425Vjx3Oe6OS9iGfwiCxYbJ3UXx55tXWqT7eN/fcByt6XdPFygnYGSA1h0vb9NorQXZiDz8S4FrZv2Ty8qJ+4waJRBGzlM+Bd2rM5hbB+k0uHCRk6RLsUDuqWoqg8gs+sN3c+I50A9vgAVAF8p0AhUfIzt6AkWfpswqRlc90bxrKbJzo10fZmQybCDR98oMm9XKDVHN52x0nHD7LFHcwDy5u83liJYMw9PCQ2HMKTEtsbTfUtAcBLhxfEFlyZSKsVDnNUQHyIYxvziXncH3cDh2v2hXReWcA8FP/BsoFFG0HqyTHQksUA2FMXATTU/uORwFdqRJLbFoN71pbp3lGme8RAPoxGrDmBzTxyuHndmgBg+YHRuDt74sH3kRFEoHGSuP1rQ4jL4IL7u1yxvODS3D0Wzs477h4yrtUlgvcBbRtt+mesYmXJ2wFvbEV/LHvHP9RwD30aQr8gHfbrnrkedk/Owq3D9CJaNigwBD8HbHbk9SnipMxKn7MZR4XdE48TFh7msVlsY+FHRBsOhveWurrn+aIr6arD4Q6j09c5T2AOxzZcMu8kmAfabRbt5mD+9SLZF1qztN085/XZvNXS/gcxRsDj92/xIEYuiPoN+NWtVTk9SBIGtx+NNuCTiZSbO+AuZKG0GvRuO5hM9XwSYRjJcaj9w7zreI47IYnW+zdHY69Fl3eCDDE/sB4AIeOUDJvJhX7DqXguXz35rpnyem0nssb6iYCNuUIJSMCaFcN/zs8lxh/TkxCTEJdZX3Ap/cLSW0nhcTVHdMU2znt3W71zLJCAkOzAwgsoGyZ/INKOUlCFSbb+WzFSnLB/i7TU0Ipn4x8u2RenOMVo0AnlI4gpc6k1slpxp3Bm3tkWOaVWONLDQHqHHXQ3HxZQY5NbAhaV46W7vXKLGOij3fuHqJP7ElLLdEZAoDGxTsvlqtqnjqXbnXNrntRoN3kvT8w9Fd1tsHRmYVcFJXhkq7sW5nPOwSEUsQbLwXl3z68w9K/r2pth9wGxHZ9Q1dFwz7nKb5x55KFRunN1sU0Ox8BqBwRmPcdLblwOx4AfYd2uYARoZ1kjvXfhlPdsbr3WLwtW+xSMOSRX83HugJaMfACcrKrxXcFnmKPrZcXPs8s77uVNyM9FbtJh84likyD2rOUIDMkHHrRtBHvTpGcyMSKLQgH6c0LjDRXI0dUXAfn2TRPJCQdMFabAOWft6Mb9pXv2DkuxSk9yVrb6QppuobDKx9fXngHx652C8X9wdSOUdMYOcnW3rVi93bNnPFl56VWaTxb1KGyklIGLWmV4dcfqDr2elrWeiGWygtgnEXdTyNI0SAV1ubYUjy3ZyhLVdajMYKsWkoU3uA6xf4F2a39rDuxdIETgZaM/rdxKh0QYVo0ywa4YOfPQq2ADbl9tRyViUesEscILoTGI2YUXyhSi478o+lfL+Gxb24vi5V26K14IjZGh+FzRobvghZcS74ZKitdfL/SjoO8aLEyY3B2yWi4bLWiWMf9apA6LcMgBvBOuw8l1azQDPAmo+lXQA5bMGZqEqZ4hoFPUK3VtnYase48ZZwt7G/Y2tKnVAQHj5VJATNOawQWAb1wo2aROiQFfZ9hRDvQM8zpnalMFPrYJ5dW5tjNOUiyjqoeUc15SFXBiqH5zoIWVZGqDZmZj9mhMRYM3oIVng"
+      }],
+      "createTime": "2026-10-30T01:39:54.659Z",
+      "interactionUsage": {
+        "totalInputTokens": 1728,
+        "inputTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 1728
+        }],
+        "totalOutputTokens": 406,
+        "totalThoughtTokens": 631,
+        "totalTokens": 2765
+      }
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

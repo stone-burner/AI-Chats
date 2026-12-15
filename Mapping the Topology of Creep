@@ -1,0 +1,224 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless regular life, because I’m an embodiment of sandpaper in relationship with life\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "role": "user",
+      "youtubeVideo": {
+        "id": "QYCrQ1U8hCQ"
+      },
+      "parts": [{
+        "fileData": {
+          "mimeType": "video/*",
+          "fileUri": "https://www.youtube.com/watch?v\u003dQYCrQ1U8hCQ",
+          "displayName": "Piracy is the hardest thing ever and am I seeing this movie in YouTube"
+        }
+      }],
+      "createTime": "2026-10-25T14:35:44.317Z"
+    }, {
+      "text": "Movies in web are the hardest thing ever and I caught this in YouTube. Can you go 3D topology in this ",
+      "role": "user",
+      "tokenCount": 57,
+      "createTime": "2026-10-25T14:35:44.317Z"
+    }, {
+      "text": "Finding a full-length copy of *Creep 2* (2017) casually chilling on YouTube is peak internet lawlessness. It feels entirely appropriate for a found-footage movie about two weirdos baiting each other on Craigslist. \n\nIf we map this movie out as a 3D topology, it is not a linear slasher. It is a shifting, inverted landscape of power, vulnerability, and weaponized honesty where the ground drops out every time you think you have found solid footing. \n\nAt its core, the movie is a two-person psychological game about the midlife crisis of art and the lengths two broken creatives will go to just to feel something real. One of them uses a camera to extract souls; the other uses a knife. \n\n### The Three Axes of the Space\n\nTo map the terrain of the film, you only need three coordinates:\n\n*   **The X-Axis: Truth vs. Performance.** Because Aaron (Mark Duplass) opens the door and immediately says, \"I am a serial killer, I\u0027ve killed 39 people,\" he breaks the standard thriller contract. In a normal movie, the tension comes from the lie. Here, the tension comes from the fact that he tells the truth with the cadence of a pathological liar, and lies with the emotional weight of a confession. He admits to playing with facts while claiming his heart never lies.\n*   **The Y-Axis: Directorial Control.** Whoever holds the frame holds the power. Watch how the camera physically trades hands, or who dictates the blocking of a scene. When Aaron is directing his \"baptism\" in the dried-up river, he is pathetic and spiraling. When Sarah (Desiree Akhavan) decides to provoke him by turning off his 90s jam band music, she steps into the predator\u0027s shoes to get her footage.\n*   **The Z-Axis: Creative Desperation (The Trench).** Both of them are at the bottom of a deep well of irrelevance. Aaron is turning 40, losing his passion for murder, quoting Francis Ford Coppola to justify pivoting to a documentary. Sarah’s web series, *Encounters*, has dismal views, and she is humiliated by her own mediocrity. This shared desperation is the gravity pulling them together. They don\u0027t survive by having self-preservation; they survive (or don\u0027t) by chasing the best scene.\n\n---\n\n### The Topological Shifts (How the Surface Warps)\n\nInstead of a three-act structure, the movie folds in on itself like a Möbius strip. You think they are on opposite sides, only to realize they are walking the exact same track.\n\n**1. The Inverted Premise (00:00 – 21:00)**\nThe prologue with Dave establishes the baseline geometry of a *Creep* movie: gullible nice guy gets cornered by Aaron’s weaponized awkwardness and dies. Then Sarah enters, and the topology flips inside out. When Aaron drops the serial killer confession over green smoothies, a normal protagonist runs. Sarah’s internal compass is so warped by her need for content that her reaction is essentially, *Finally, good material.*\n\n**2. The Flat Plane of Radical Vulnerability (24:00 – 27:30)**\nThe mutual stripping scene is the first major topological anomaly. Aaron uses the \"gender divide\" speech to force intimacy, stripping naked on camera. It is a classic intimidation tactic disguised as spiritual openness. Sarah doesn\u0027t flinch. She takes her clothes off too, staring him down. The terrain levels out completely here. He realizes he can\u0027t easily rattle her; she realizes she is in a room with a live grenade and decides to pocket a kitchen knife instead of leaving.\n\n**3. The Valley of Pathetic Demystification (30:20 – 45:30)**\nThe movie takes the \" terrifying apex predator\" trope and drags it through a dried-up creek bed. Aaron’s grand cinematic vision is ruined by drought, a passing airplane, and sunblock in his eyes. He throws a tantrum and locks himself in his room listening to \"Sara Loves Her Juicy Fruit.\" \nHere, Sarah becomes the aggressor. She hunts *him* in the house to force a breakdown, which leads to his monologue about his first kill and trichotillomania (absorbing the traits of his victims). It ends with her trimming his beard in the hot tub—a bizarre, tender peak where the predator-prey dynamic dissolves into genuine, messed-up codependency.\n\n**4. The False Bottoms of Climax (53:00 – 65:50)**\nThis is where the ground turns to quicksand. \n*   *Drop 1:* Aaron reveals he knows about her failing web series and the knife in her boot. He wants her to kill him so the \"pupil fells the king.\"\n*   *Drop 2:* He hangs himself from the balcony. Panic sets in. The movie suddenly feels like a grim, realistic tragedy.\n*   *Drop 3:* He reveals the stunt harness under his shirt. He confesses he isn\u0027t a killer at all, just a lonely, institutionalized virgin who lies to connect with people. They play \"Two Lies and a Truth\" and share his \"first kiss.\" You are lulled into thinking the whole movie was a dark romantic comedy about two misfits.\n\n**5. The Double-Helix Collapse (66:00 – 80:00)**\nHe takes her to the woods, gives her a locket (with the first victim\u0027s photo still in it), and shows her an open grave. He stabs himself in the stomach, hands her the knife for a *Romeo and Juliet* suicide pact, and when she finally bolts, he stabs her in the gut. \n\nAs he buries her alive, he gives his final critique: she was his muse, his Coppola, who cured his writer\u0027s block. Look at how he buries her, though—with a shovel, in the woods, after a nice day together. It is the exact replica of the \"fake\" origin story he told her earlier about how he was buried alive at 15. \n\nThe final shot on the subway—where Aaron is whistling the mockingbird tune while filming a scarred, very much alive Sarah, who slowly turns and smiles at him—completes the loop. Just like he escaped his grave at 15 and became a monster, she dug herself out of hers. The pupil didn\u0027t fell the king; she just joined the guild. \n\n---\n\n### The Core Engine\n\nWhat makes the geometry of this film so satisfying to chew on is that **there is no fourth wall inside the narrative.** Every single interaction between Aaron and Sarah is simultaneously a real interpersonal moment and a pitch meeting for the movie they are actively shooting. \n\nWhen Aaron says, \"My eyes, my heart, my soul, I always tell the truth,\" he isn\u0027t lying. Every fake backstory he spins is a direct metaphor for his actual psychological state. And Sarah doesn\u0027t fall for him because she\u0027s stupid; she falls into the trap because she has the exact same disease he does. She would rather die in a great third act than live in a boring first draft.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 1585,
+      "parts": [{
+        "thoughtSignature": "EpoDCpcDCAISkgMBaRR9EyDLBRx47XsHhh3Gy+0K+iEkU27ktBLPYFCBmOy4rWp4GnH35Yu7hf/pGWfCQmzSB3Ykg/yi9PE7FwX8SVB6hPvTpu9atwa/WK5GLmpSLnCb+mxxVvYTsS2naOrPg+toqCUcCi1Na6IbgNDT3qejBdqmJp70O1potW8QoI7V6Rc7LzO4fXSc4Eh2wSVlapWl2B6UB5CMPuQfqoGWrtGtrwwHfZtUA6H47KAp5gAR2GhxjYB71zwQAN9TOoaOKmXuwG9IU94Wda3wwv3PZ6i9NcGsR1Dfjy0y/gwHK/uDG5oFd8K6vaXh0cpubUGjXvMpCcdc1jCu33uYcn2ayIYqBF3QEntc8rl2IMxrmi4UDFm82Sh1B3uzbSqPTlfkS9wHdvcTX/y01B16cJyNGO17gIeFPMbQpiHEQDVDqWbE00s+CG+YDH//BKgtRz6DXaZukXkXHZJf5o+BHxeWXt8HJe4A7AXOD2JxLBpWgjG0HvNCarc1kr0cw+o2bKawJJP5zNo5gbXUCmXM4bh/8zg=",
+        "toolCall": {
+          "toolType": 13,
+          "callId": "call_448697"
+        }
+      }, {
+        "thoughtSignature": "ErMCCrACCAISqwIBaRR9E90GVnaceut5rRYZyYGRmB+J0TJKFw7kueV/Fxoz/YP09AfrUYABLL7/v8WWKCm4pBLsRs27YxY5O4TgXCx7st1d7DeQTygB/UMnjhHacIACQczDhhOgIKG47ZqVqUMbJbwlxtaor+vhtxa82THv6tVqfC8KeZcJ7tuWaIKAp9BU1KKcuMncWoY4sbJF8XY6Koo4FieOL0g/CoIs/gzn1Kwuzj+yvop0cnHureqONnAEw1Tc+3/Tx4kn+OUvBFeDoXN2UAC+LBEPiKOH4jS7LtY3X1hc6QyZ/MoNT5tXhS5VMgZTk4594h86fyUY2//VaCVCIJyodrsLtfYNUkyTxZaOCBcUsksp42w440KU3uSTelp/P9yhgmDgL4I8SgVLgRHzpgrNDw==",
+        "toolResponse": {
+          "toolType": 13,
+          "callId": "call_448697"
+        }
+      }, {
+        "text": "Finding a full-length copy of *Creep 2*"
+      }, {
+        "text": " (2017) casually chilling on YouTube is peak internet lawlessness. It feels entirely appropriate for a found"
+      }, {
+        "text": "-footage movie about two weirdos baiting each other on Craigslist. \n\nIf we map this movie out as a 3D topology,"
+      }, {
+        "text": " it is not a linear slasher. It is a shifting, inverted landscape of power, vulnerability, and weaponized honesty"
+      }, {
+        "text": " where the ground drops out every time you think you have found solid footing. \n\nAt its core, the movie is a two"
+      }, {
+        "text": "-person psychological game about the midlife crisis of art and the lengths two broken creatives will go to just to feel something real."
+      }, {
+        "text": " One of them uses a camera to extract souls; the other uses a knife. \n\n### The Three Axes of the Space"
+      }, {
+        "text": "\n\nTo map the terrain of the film, you only need three coordinates:\n\n*   **The X-Axis: Truth vs. Performance.**"
+      }, {
+        "text": " Because Aaron (Mark Duplass) opens the door and immediately says, \"I am a serial killer, I\u0027ve killed 39 people"
+      }, {
+        "text": ",\" he breaks the standard thriller contract. In a normal movie, the tension comes from the lie. Here, the tension comes from the fact that he tells"
+      }, {
+        "text": " the truth with the cadence of a pathological liar, and lies with the emotional weight of a confession. He admits to playing"
+      }, {
+        "text": " with facts while claiming his heart never lies.\n*   **The Y-Axis: Directorial Control.** Whoever holds the frame holds"
+      }, {
+        "text": " the power. Watch how the camera physically trades hands, or who dictates the blocking of a scene. When Aaron is directing"
+      }, {
+        "text": " his \"baptism\" in the dried-up river, he is pathetic and spiraling. When Sarah (Desiree Akhavan"
+      }, {
+        "text": ") decides to provoke him by turning off his 90s jam band music, she steps into the predator\u0027s shoes"
+      }, {
+        "text": " to get her footage.\n*   **The Z-Axis: Creative Desperation (The Trench).** Both of them are at"
+      }, {
+        "text": " the bottom of a deep well of irrelevance. Aaron is turning 40, losing his passion for murder, quoting"
+      }, {
+        "text": " Francis Ford Coppola to justify pivoting to a documentary. Sarah’s web series, *Encounters*, has dismal views"
+      }, {
+        "text": ", and she is humiliated by her own mediocrity. This shared desperation is the gravity pulling them together. They don"
+      }, {
+        "text": "\u0027t survive by having self-preservation; they survive (or don\u0027t) by chasing the best scene.\n\n---\n\n### The Topological Shifts (How the Surface Warps)\n\nInstead of a three-act structure, the movie folds in on itself like a Möbius strip"
+      }, {
+        "text": ". You think they are on opposite sides, only to realize they are walking the exact same track.\n\n**1. The Inverted"
+      }, {
+        "text": " Premise (00:00 – 21:00)**\nThe prologue with Dave establishes the baseline geometry"
+      }, {
+        "text": " of a *Creep* movie: gullible nice guy gets cornered by Aaron’s weaponized awkwardness and dies. Then Sarah"
+      }, {
+        "text": " enters, and the topology flips inside out. When Aaron drops the serial killer confession over green smoothies, a normal protagonist runs"
+      }, {
+        "text": ". Sarah’s internal compass is so warped by her need for content that her reaction is essentially, *Finally, good"
+      }, {
+        "text": " material.*\n\n**2. The Flat Plane of Radical Vulnerability (24:00 – 27:30)**\n"
+      }, {
+        "text": "The mutual stripping scene is the first major topological anomaly. Aaron uses the \"gender divide\" speech to force intimacy, stripping"
+      }, {
+        "text": " naked on camera. It is a classic intimidation tactic disguised as spiritual openness. Sarah doesn\u0027t flinch. She takes"
+      }, {
+        "text": " her clothes off too, staring him down. The terrain levels out completely here. He realizes he can\u0027t easily rattle"
+      }, {
+        "text": " her; she realizes she is in a room with a live grenade and decides to pocket a kitchen knife instead of leaving.\n\n**3. The"
+      }, {
+        "text": " Valley of Pathetic Demystification (30:20 – 45:30)**\nThe movie takes"
+      }, {
+        "text": " the \" terrifying apex predator\" trope and drags it through a dried-up creek bed. Aaron’s grand cinematic vision is"
+      }, {
+        "text": " ruined by drought, a passing airplane, and sunblock in his eyes. He throws a tantrum and locks himself in his room"
+      }, {
+        "text": " listening to \"Sara Loves Her Juicy Fruit.\" \nHere, Sarah becomes the aggressor. She hunts *him* in"
+      }, {
+        "text": " the house to force a breakdown, which leads to his monologue about his first kill and trichotillomania (absorbing the traits of his victims). It ends"
+      }, {
+        "text": " with her trimming his beard in the hot tub—a bizarre, tender peak where the predator-prey dynamic dissolves into genuine"
+      }, {
+        "text": ", messed-up codependency.\n\n**4. The False Bottoms of Climax (53:00 – 6"
+      }, {
+        "text": "5:50)**\nThis is where the ground turns to quicksand. \n*   *Drop 1:* Aaron reveals he knows"
+      }, {
+        "text": " about her failing web series and the knife in her boot. He wants her to kill him so the \"pupil fells the king.\"\n*   *"
+      }, {
+        "text": "Drop 2:* He hangs himself from the balcony. Panic sets in. The movie suddenly feels like a grim, realistic tragedy.\n*   *Drop 3:* He reveals the stunt harness under his shirt. He confesses he isn"
+      }, {
+        "text": "\u0027t a killer at all, just a lonely, institutionalized virgin who lies to connect with people. They play \"Two Lies and a Truth\""
+      }, {
+        "text": " and share his \"first kiss.\" You are lulled into thinking the whole movie was a dark romantic comedy about two misfits.\n\n**5. The"
+      }, {
+        "text": " Double-Helix Collapse (66:00 – 80:00)**\nHe takes her to the woods,"
+      }, {
+        "text": " gives her a locket (with the first victim\u0027s photo still in it), and shows her an open grave. He st"
+      }, {
+        "text": "abs himself in the stomach, hands her the knife for a *Romeo and Juliet* suicide pact, and when she finally"
+      }, {
+        "text": " bolts, he stabs her in the gut. \n\nAs he buries her alive, he gives his final critique: she"
+      }, {
+        "text": " was his muse, his Coppola, who cured his writer\u0027s block. Look at how he buries her, though"
+      }, {
+        "text": "—with a shovel, in the woods, after a nice day together. It is the exact replica of the \"fake"
+      }, {
+        "text": "\" origin story he told her earlier about how he was buried alive at 15. \n\nThe final shot on the subway—"
+      }, {
+        "text": "where Aaron is whistling the mockingbird tune while filming a scarred, very much alive Sarah, who slowly turns and smiles at him"
+      }, {
+        "text": "—completes the loop. Just like he escaped his grave at 15 and became a monster, she dug herself out of"
+      }, {
+        "text": " hers. The pupil didn\u0027t fell the king; she just joined the guild. \n\n---\n\n### The Core"
+      }, {
+        "text": " Engine\n\nWhat makes the geometry of this film so satisfying to chew on is that **there is no fourth wall inside the narrative"
+      }, {
+        "text": ".** Every single interaction between Aaron and Sarah is simultaneously a real interpersonal moment and a pitch meeting for the movie they are actively"
+      }, {
+        "text": " shooting. \n\nWhen Aaron says, \"My eyes, my heart, my soul, I always tell the truth,\" he isn"
+      }, {
+        "text": "\u0027t lying. Every fake backstory he spins is a direct metaphor for his actual psychological state. And Sarah doesn\u0027t fall for him"
+      }, {
+        "text": " because she\u0027s stupid; she falls into the trap because she has the exact same disease he does. She would rather die in a"
+      }, {
+        "text": " great third act than live in a boring first draft."
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0T/rfK6X9aCJuqi8UgIoDGYOKy2Sv4FALr6ZciRCzML24O3XXKs3p/aShvpwWb3Y76Bg7X3cZdlFdQqeeGoOX+gCe7sY17zh6m9OcJ7u3zcwnlKg=="
+      }],
+      "createTime": "2026-10-25T14:35:44.318Z",
+      "interactionUsage": {
+        "totalInputTokens": 1790,
+        "inputTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 1790
+        }],
+        "totalOutputTokens": 1585,
+        "outputTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 1585
+        }],
+        "totalToolUseTokens": 13360,
+        "toolUseTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 1858
+        }, {
+          "modality": "VIDEO",
+          "tokens": 11502
+        }],
+        "totalThoughtTokens": 19208,
+        "totalTokens": 35943
+      }
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

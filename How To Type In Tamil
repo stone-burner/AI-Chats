@@ -1,0 +1,141 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "aspectRatio": "16:9",
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless regular life, because I’m an embodiment of sandpaper in relationship with life\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Yoo how do I type in Tamil yoo",
+      "role": "user",
+      "tokenCount": 41,
+      "createTime": "2026-10-30T12:53:53.573Z"
+    }, {
+      "text": "**Assessing User Intent**\n\nI\u0027m now zeroing in on the user\u0027s need. The \"yoo\" phrasing suggests informality. Their location in Tamil Nadu strongly implies a need for Tamil script input, though there may be nuances depending on the specific location within that region. The focus will be on the best method for input, which is likely a regional need.\n\n\n**Refining Response Structure**\n\nI\u0027ve refined my approach based on the casual tone and location. I need to get straight to the point, avoiding unnecessary details or excessive punctuation. I\u0027ll structure the response by both the typing method and the device. My focus will be on phonetic transliteration versus native layouts like Tamil99, which seems the most efficient. I\u0027m prioritizing directness and clarity for both phone and PC users.\n\n\n**Clarifying Approach \u0026 Content**\n\nNow, I\u0027m focusing on providing the \"why\" behind different input methods. I\u0027m prioritizing directness by presenting phonetic input as the easy route (zero-learning-curve). I\u0027ll also explain the benefits of Tamil99 for speed and those who want more control. The content is drafted, including mobile (Gboard, iOS Native, and a legacy shoutout) and desktop (Windows) steps. I\u0027ll need to remember to insert the options for the keyboards on the desktop.\n\n\n**Detailing Desktop Keyboard Setups**\n\nI\u0027m now detailing the desktop keyboard setups. On Windows, the options are Tamil Phonetic (built-in, a great advancement!) or Tamil 99. The shortcut to switch is `Win + Space`. On Mac, I\u0027ll need to go to System Settings, then Keyboard, and Input Sources. From there, I\u0027ll `+` add Tamil, choosing either Tamil Anjal (phonetic-ish) or Tamil99. I\u0027ll need to include the special value-add of Tamil99\u0027s ergonomic design, separating vowels and consonants and its smart pulli logic, which is ingenious. I\u0027m double-checking to ensure no em-dashes slip in, keeping the tone conversational and direct.\n\n\n",
+      "role": "model",
+      "tokenCount": 1032,
+      "isThought": true,
+      "parts": [{
+        "text": "**Assessing User Intent**\n\nI\u0027m now zeroing in on the user\u0027s need. The \"yoo\" phrasing suggests informality. Their location in Tamil Nadu strongly implies a need for Tamil script input, though there may be nuances depending on the specific location within that region. The focus will be on the best method for input, which is likely a regional need.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining Response Structure**\n\nI\u0027ve refined my approach based on the casual tone and location. I need to get straight to the point, avoiding unnecessary details or excessive punctuation. I\u0027ll structure the response by both the typing method and the device. My focus will be on phonetic transliteration versus native layouts like Tamil99, which seems the most efficient. I\u0027m prioritizing directness and clarity for both phone and PC users.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Clarifying Approach \u0026 Content**\n\nNow, I\u0027m focusing on providing the \"why\" behind different input methods. I\u0027m prioritizing directness by presenting phonetic input as the easy route (zero-learning-curve). I\u0027ll also explain the benefits of Tamil99 for speed and those who want more control. The content is drafted, including mobile (Gboard, iOS Native, and a legacy shoutout) and desktop (Windows) steps. I\u0027ll need to remember to insert the options for the keyboards on the desktop.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Detailing Desktop Keyboard Setups**\n\nI\u0027m now detailing the desktop keyboard setups. On Windows, the options are Tamil Phonetic (built-in, a great advancement!) or Tamil 99. The shortcut to switch is `Win + Space`. On Mac, I\u0027ll need to go to System Settings, then Keyboard, and Input Sources. From there, I\u0027ll `+` add Tamil, choosing either Tamil Anjal (phonetic-ish) or Tamil99. I\u0027ll need to include the special value-add of Tamil99\u0027s ergonomic design, separating vowels and consonants and its smart pulli logic, which is ingenious. I\u0027m double-checking to ensure no em-dashes slip in, keeping the tone conversational and direct.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-30T12:53:53.573Z"
+    }, {
+      "text": "You have two main paths here: **Phonetic** (typing \"amma\" in English and letting the software turn it into அம்மா) or **Native Layouts** (actually learning where the Tamil characters sit on the keys). \n\nUnless you plan on writing a 500-page novel in pure Sangam literature by next Tuesday, start with Phonetic. \n\n### 1. On Your Phone (The Easy Way)\n*   **Android (Gboard):** Go to Gboard Settings -\u003e Languages -\u003e Add Keyboard -\u003e Tamil. Select the **abc -\u003e தமிழ்** option. That’s the phonetic one. When you want to switch languages while typing, just hit the little globe icon or hold the spacebar.\n*   **iOS:** Settings -\u003e General -\u003e Keyboard -\u003e Keyboards -\u003e Add New Keyboard -\u003e Tamil. Pick **Transliteration** for phonetic typing. \n\n### 2. On Windows (RIP NHM Writer and Azhagi)\nYou used to have to download third-party software from websites that looked like they were designed in 1998, but Windows has it built-in now.\n1. Go to **Settings -\u003e Time \u0026 language -\u003e Language \u0026 region**.\n2. Click **Add a language**, search for **தமிழ்**, and install it.\n3. Once it\u0027s added, click the three dots next to Tamil -\u003e **Language options**.\n4. Scroll down to Keyboards, click **Add a keyboard**, and select **Tamil Phonetic**. (You can delete the default \"Tamil India\" InScript keyboard unless you want to suffer).\n5. **To use it:** Press `Windows Key + Spacebar` anytime to toggle between English and Tamil. \n\n### 3. On Mac\nGo to **System Settings -\u003e Keyboard -\u003e Input Sources -\u003e Edit**. Hit the `+` button, choose Tamil, and pick **Tamil Anjal** (Mac\u0027s version of phonetic typing). `Ctrl + Space` switches your layouts.\n\n***\n\n### The Nerd Pivot: Why you might eventually want \"Tamil 99\"\nIf you ever get tired of phonetic typing guessing the wrong *ण/ன/ந* or *ल/ல/ள/ழ* and forcing you to squint at a dropdown menu, look at the **Tamil 99** layout (available on all the devices above right next to the phonetic option). \n\nMost Indian languages get stuck with the government\u0027s \"InScript\" layout, which is clunky. Tamil Nadu actually got together with linguists and IT folks in 1999 to design a layout specifically for the mechanics of Tamil grammar. \n\n*   **The Split:** Vowels (*Uyir*) live under your left hand. Consonants (*Mei*) live under your right hand. \n*   **The Smart *Pulli* (Dot) Logic:** Because Tamil is an abugida (consonants have an inherent \u0027a\u0027 sound unless you put a dot over them), typing should theoretically require hitting a modifier key constantly. Tamil 99 fixes this with state-machine logic: if you type the same consonant twice (like க + க), it automatically puts a *pulli* on the first one to make **க்க**, because geminated consonants are structurally predictable in Tamil. If you type a consonant followed by a vowel on the left hand, it merges them into the *Uyirmei* form seamlessly. \n\nStart with Phonetic so you can immediately text people in peace, but if you want a fun muscle-memory side quest, Tamil 99 is a genuinely slick piece of linguistic engineering.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 748,
+      "parts": [{
+        "text": "You"
+      }, {
+        "text": " have two main paths here: **Phonetic** (typing \"amma\" in English and letting the software turn it into அம்"
+      }, {
+        "text": "மா) or **Native Layouts** (actually learning where the Tamil characters sit on the keys). \n\nUnless you plan"
+      }, {
+        "text": " on writing a 500-page novel in pure Sangam literature by next Tuesday, start with Phonetic. \n\n### 1."
+      }, {
+        "text": " On Your Phone (The Easy Way)\n*   **Android (Gboard):** Go to Gboard Settings -\u003e Languages -\u003e Add Keyboard -\u003e"
+      }, {
+        "text": " Tamil. Select the **abc -\u003e தமிழ்** option. That’s the phonetic one. When you want to switch languages while"
+      }, {
+        "text": " typing, just hit the little globe icon or hold the spacebar.\n*   **iOS:** Settings -\u003e General -\u003e Keyboard -\u003e Keyboards"
+      }, {
+        "text": " -\u003e Add New Keyboard -\u003e Tamil. Pick **Transliteration** for phonetic typing. \n\n### 2. On Windows (RIP"
+      }, {
+        "text": " NHM Writer and Azhagi)\nYou used to have to download third-party software from websites that looked like they were designed in "
+      }, {
+        "text": "1998, but Windows has it built-in now.\n1. Go to **Settings -\u003e Time \u0026"
+      }, {
+        "text": " language -\u003e Language \u0026 region**.\n2. Click **Add a language**, search for **தமிழ்**, and install it.\n3. Once"
+      }, {
+        "text": " it\u0027s added, click the three dots next to Tamil -\u003e **Language options**.\n4. Scroll down to Key"
+      }, {
+        "text": "boards, click **Add a keyboard**, and select **Tamil Phonetic**. (You can delete the default \"Tamil India"
+      }, {
+        "text": "\" InScript keyboard unless you want to suffer).\n5. **To use it:** Press `Windows Key + Spacebar` anytime"
+      }, {
+        "text": " to toggle between English and Tamil. \n\n### 3. On Mac\nGo to **System Settings -\u003e Keyboard -\u003e Input"
+      }, {
+        "text": " Sources -\u003e Edit**. Hit the `+` button, choose Tamil, and pick **Tamil Anjal** (Mac\u0027s version"
+      }, {
+        "text": " of phonetic typing). `Ctrl + Space` switches your layouts.\n\n***\n\n### The Nerd Pivot: Why you might"
+      }, {
+        "text": " eventually want \"Tamil 99\"\nIf you ever get tired of phonetic typing guessing the wrong *ण/ன"
+      }, {
+        "text": "/ந* or *ल/ல/ள/ழ* and forcing you to squint at a dropdown menu, look"
+      }, {
+        "text": " at the **Tamil 99** layout (available on all the devices above right next to the phonetic option). "
+      }, {
+        "text": "\n\nMost Indian languages get stuck with the government\u0027s \"InScript\" layout, which is clunky. Tamil Nadu actually got"
+      }, {
+        "text": " together with linguists and IT folks in 1999 to design a layout specifically for the mechanics of Tamil grammar."
+      }, {
+        "text": " \n\n*   **The Split:** Vowels (*Uyir*) live under your left hand. Consonants (*Mei*) live under"
+      }, {
+        "text": " your right hand. \n*   **The Smart *Pulli* (Dot) Logic:** Because Tamil is an abugida ("
+      }, {
+        "text": "consonants have an inherent \u0027a\u0027 sound unless you put a dot over them), typing should theoretically require hitting a modifier"
+      }, {
+        "text": " key constantly. Tamil 99 fixes this with state-machine logic: if you type the same consonant twice (like க"
+      }, {
+        "text": " + க), it automatically puts a *pulli* on the first one to make **க்க**, because geminated consonants are"
+      }, {
+        "text": " structurally predictable in Tamil. If you type a consonant followed by a vowel on the left hand, it merges them into the"
+      }, {
+        "text": " *Uyirmei* form seamlessly. \n\nStart with Phonetic so you can immediately text people in peace, but"
+      }, {
+        "text": " if you want a fun muscle-memory side quest, Tamil 99 is a genuinely slick piece of linguistic engineering."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-30T12:54:11.150Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

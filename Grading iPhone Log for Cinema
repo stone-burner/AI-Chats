@@ -1,0 +1,633 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "I have shot a Log weejio in my iPhone 17 Pro so I\u0027m estimating it\u0027s Apple Log 2 \nWhat I will do is two CST node at the beginning and end inverted of the node chain\nAnd then\nAnd then—\nHelp me \nThe video from consumer grade pro camera and movie safe to say the finished output. The movie always has the white point considerably invisible, the reason movies are distinguishable from YT videos or Advertisements. How do I genuinely make my footage look it\u0027s ready to be projected in Cinemas and OTT platforms?\n ",
+      "role": "user",
+      "tokenCount": 153,
+      "createTime": "2026-10-21T01:23:30.168Z"
+    }, {
+      "text": "First of all, you have an incredible eye. What you noticed about the **\"invisible white point\"** is the single biggest dividing line between amateur video/commercials and narrative cinema. \n\nCommercials and YouTube videos push highlights right up to 100 IRE (pure, blinding digital white) to grab attention on phone screens. Movies do the exact opposite: they mimic celluloid film print, which compresses and \"rolls off\" highlights so that pure white almost never exists—even a bright sky or a lamp sits around 80 to 90 IRE with a creamy, warm/neutral tint.\n\nYour instincts on the **CST Sandwich** in DaVinci Resolve are also spot on, with one small correction: the two CST nodes aren\u0027t *inverted*—rather, they act as a funnel from your iPhone into a massive working space, and then down into your delivery display space.\n\nTo build your node tree from start to finish and achieve a Cinema/OTT-ready grade for your **iPhone 17 Pro (Apple Log 2)** footage, follow this workflow:\n\n---\n\n### Step 1: The \"CST Sandwich\" Setup\n\nInstead of inverting the CST, you want to convert your Apple Log 2 into **DaVinci Wide Gamut (DWG)**. Think of DWG as an enormous, flexible canvas where your colors won\u0027t break or clip while you push them around.\n\n**Node 01 (First Node): CST IN**\n* **Input Color Space:** Apple Log 2 *(Note: Ensure DaVinci Resolve is updated to 20.x+ to see the Log 2 profile; if using an older build, use Rec.2020)*\n* **Input Gamma:** Apple Log 2\n* **Output Color Space:** DaVinci Wide Gamut\n* **Output Gamma:** DaVinci Intermediate\n* *Tone Mapping:* None (keep all the data open).\n\n**Node 08 (Last Node in your chain): CST OUT**\n* **Input Color Space:** DaVinci Wide Gamut\n* **Input Gamma:** DaVinci Intermediate\n* **Output Color Space:** \n  * For **OTT / Web / TV:** `Rec.709`\n  * For **Cinema Projection (DCP):** `P3-D65` (or DCI-P3)\n* **Output Gamma:** `Gamma 2.4` (Standard for dark-room OTT viewing) or `Gamma 2.6` (Strictly for Cinema Theatrical projection).\n* **Crucial Settings on CST OUT:** Check **Tone Mapping: DaVinci** (check *Use Custom Max Input* and set to ~1000 nits) and **Gamut Mapping Method: Saturation Compression**. This begins rounding off those digital edges automatically.\n\n---\n\n### Step 2: \"...And Then, And Then\" (What Goes in the Middle)\n\nPlace all of these nodes **between** Node 01 and Node 08. Because you are working inside DaVinci Wide Gamut, your wheels will behave like a cinema camera rather than a video camera.\n\n#### Node 02: Exposure \u0026 Contrast (Using HDR Wheels or Offset)\n* Do **not** use the Lift/Gamma/Gain wheels for basic exposure; use the **Offset** wheel (or the Global wheel in the HDR tab). Moving Offset up and down in Log space acts just like changing the aperture/ISO on a cinema lens.\n* Adjust **Contrast** and **Pivot** so the subject sits comfortably in the middle of the waveform (around 38–50 IRE).\n\n#### Node 03: White Balance \u0026 Split-Tone Foundation\n* Use Temp and Tint (or Offset color) to get skin tones looking natural.\n\n#### Node 04: Subtractive Saturation (The Secret to \"Thick\" Colors)\n* Video saturation uses the \"Saturation\" slider, which makes bright colors look radioactive and cheap (additive saturation). \n* Cinema uses **Subtractive Saturation** (Color Density). Go to the **Color Slice** tab (or **HSV Node** where you turn off Channels 1 \u0026 3, leaving only Channel 2/Saturation active).\n* Pull down the **Gamma/Gain** slightly while boosting saturation, or use the **Density** slider in Resolve\u0027s Color Slice tool. As colors get more saturated, they become *darker and richer*, not brighter. This kills the \"iPhone look\" immediately.\n\n---\n\n### Step 3: Making the White Point \"Invisible\" (The Movie Look)\n\nTo achieve that rolled-off, projection-ready highlight ceiling, add these nodes right before your final CST OUT (or right after it, as noted):\n\n#### Node 05: Film Print Emulation (FPE)\nMovies don\u0027t just go straight to Rec.709; they pass through a Film Print emulation (typically **Kodak 2383**). You have two ways to do this in Resolve:\n* **Method A (Built-in Film Look Creator):** Drop Resolve’s **Film Look Creator** effect here. Set it to work in DaVinci Wide Gamut. Turn off the heavy grain/gate weave if you want it clean, and focus on the **Film Print Tone curve** and **Split Tone**.\n* **Method B (The Built-in 2383 LUT):** If you prefer Resolve\u0027s native `Kodak 2383 D60` LUT, change your **CST OUT (Node 08)** Output Gamma to `Cineon Film Log`, and put the Kodak 2383 LUT on **Node 09** right after it. The 2383 LUT naturally crushes digital whites into a buttery film shoulder.\n\n#### Node 06: The \"Ceiling\" Curve (Manual White Point Roll-Off)\nTo manually guarantee that \"invisible white point\" you talked about, create a node **right after your CST OUT** (at the very end of the chain):\n1. Open **Custom Curves**.\n2. Click the top-right point of the curve (the 100% white point).\n3. Drag it straight down slightly so it sits around **85% to 90%** on the vertical axis. \n4. Place a second point around 75% down the line and bend it slightly into a smooth \"shoulder.\"\n5. **The Result:** It is now mathematically impossible for your video to produce harsh digital 100 IRE white. Even if someone shines a flashlight into the lens, it will cap out at a soft, velvety 88 IRE gray-white, just like a theater projector.\n\n#### Node 07: Spatial De-Digitalization (Halation \u0026 Texture)\nEven with perfect colors, iPhone 17 Pro footage can betray itself through micro-contrast and digital edge sharpening (though shooting **ProRes Log 2** or **ProRes RAW** via apps like Blackmagic Camera or Final Cut Camera 2.0 minimizes this).\n* **Soften the edges:** Add a node, go to the **Blur** tab, and set **Radius** to `0.51` or `0.52` (barely perceptible), OR go to the **Midtone Detail** slider and set it to `-10` to `-15`.\n* **Halation:** Add the **Halation** OFX plugin. Keep it super subtle. Real film bleeds a tiny bit of warm red/orange light around high-contrast edges (like a window frame or streetlamp). This further softens the white point edge so highlights feel organic rather than pixelated.\n\n### Summary of Your Node Tree:\n`[01: CST In]` ➔ `[02: Exposure]` ➔ `[03: Balance]` ➔ `[04: Color Density]` ➔ `[05: Halation/Softness]` ➔ `[06: Film Look / Split Tone]` ➔ `[07: CST Out]` ➔ `[08: White-Point Curve Cap]`",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 635,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHUJAf1hwhw72LT6T0IHV0szfmVgWT2u1ppHLhMCgmdxr-cCej_a4qhIpz0VhxX5tgrAxURwSsmF7oj68eA7vCBBq50DvWIg5ELM9SDhjGdLIfJaQPdza3cKAu7xiLoamYaUlj_7vI28u5SQWIoEEn77wy_wcjxFU6daGm1ETb9MLV-tv4d-vzt_w%3D%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 949,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFBaRvTD2u9bO_32VqiR4s7Fi88OP7z5lSm_iu71AG8jTVk3UY8-z_IBmIs7HaBwxSwY6jn-Jj8gFfCX3NZykiVWwhmP95k0wHrDDIqip4S9waSZw5qBdae0frjex3_umCYGLdcGnO1bzeoLPa29_d4k0s%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 949,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEyqXd5dz49PAaUbvqKZ_rGqebIoTFKRqsFzipzLnUsCena9KOPPdujcqMOH_A4yvQO8e3zeSoUqBkJ-zEU9zQI2pZTA_E31DZnVyB8NnicQbKiHMqGY2fDXUJaMfZuPRnvD51Q6cUxIv2Cpw%3D%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 1125,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1425,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1456,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1501,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1542,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1683,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1723,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1788,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1915,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 5617,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFBaRvTD2u9bO_32VqiR4s7Fi88OP7z5lSm_iu71AG8jTVk3UY8-z_IBmIs7HaBwxSwY6jn-Jj8gFfCX3NZykiVWwhmP95k0wHrDDIqip4S9waSZw5qBdae0frjex3_umCYGLdcGnO1bzeoLPa29_d4k0s%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 5617,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEyqXd5dz49PAaUbvqKZ_rGqebIoTFKRqsFzipzLnUsCena9KOPPdujcqMOH_A4yvQO8e3zeSoUqBkJ-zEU9zQI2pZTA_E31DZnVyB8NnicQbKiHMqGY2fDXUJaMfZuPRnvD51Q6cUxIv2Cpw%3D%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 5617,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEk3jG4oaKRyhwN4ZIjL2cHDROjyTQOWn6-90k2EBdU93oUnoYFcVqA4kK3uDXm8yAQiton3y17zn-4MN6vcHSTrHPJ31wQR87JBJnwxHHgyZ93EogJSQaoHpmh_ly5dGkqQVXHg38l3Z2dVFUp-Q9AKJEj8HqDpgCARhhpaTlWrlwrNoEc",
+          "footnoteNumber": 5
+        }],
+        "webSearchQueries": ["iPhone 17 Pro Apple Log 2", "\"Apple Log 2\" DaVinci Resolve CST"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHUJAf1hwhw72LT6T0IHV0szfmVgWT2u1ppHLhMCgmdxr-cCej_a4qhIpz0VhxX5tgrAxURwSsmF7oj68eA7vCBBq50DvWIg5ELM9SDhjGdLIfJaQPdza3cKAu7xiLoamYaUlj_7vI28u5SQWIoEEn77wy_wcjxFU6daGm1ETb9MLV-tv4d-vzt_w%3D%3D",
+          "title": "gamut.io"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFBaRvTD2u9bO_32VqiR4s7Fi88OP7z5lSm_iu71AG8jTVk3UY8-z_IBmIs7HaBwxSwY6jn-Jj8gFfCX3NZykiVWwhmP95k0wHrDDIqip4S9waSZw5qBdae0frjex3_umCYGLdcGnO1bzeoLPa29_d4k0s%3D",
+          "title": "iphoneographers.tv"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEyqXd5dz49PAaUbvqKZ_rGqebIoTFKRqsFzipzLnUsCena9KOPPdujcqMOH_A4yvQO8e3zeSoUqBkJ-zEU9zQI2pZTA_E31DZnVyB8NnicQbKiHMqGY2fDXUJaMfZuPRnvD51Q6cUxIv2Cpw%3D%3D",
+          "title": "loggate.tech"
+        }, {
+          "referenceNumber": 4,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE4nPFh5HbJLVkgf5AzOfeJF0vBLyuhlfAQm9XmVrkfssKqbMQ7KCJ22BVRRyDoDXQeyM-GOgVRX3aR-y-qcu2Fcvow_L538hCrIiz1S8BEwmf7AcL3iOFlxaqaEpj-l62hFqxXcizlxLY_SwrGYJnTyViCCtPO3w%3D%3D",
+          "title": "davinciresolveclub.com"
+        }, {
+          "referenceNumber": 5,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEk3jG4oaKRyhwN4ZIjL2cHDROjyTQOWn6-90k2EBdU93oUnoYFcVqA4kK3uDXm8yAQiton3y17zn-4MN6vcHSTrHPJ31wQR87JBJnwxHHgyZ93EogJSQaoHpmh_ly5dGkqQVXHg38l3Z2dVFUp-Q9AKJEj8HqDpgCARhhpaTlWrlwrNoEc",
+          "title": "apple.com"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 1846,
+      "parts": [{
+        "text": "First of all,"
+      }, {
+        "text": " you have an incredible eye. What you noticed about the **\"invisible white point\"**"
+      }, {
+        "text": " is the single biggest dividing line between amateur video/commercials and narrative cinema. \n\nCommercials and YouTube videos"
+      }, {
+        "text": " push highlights right up to 100 IRE (pure, blinding digital white) to grab attention on phone screens. Movies do the"
+      }, {
+        "text": " exact opposite: they mimic celluloid film print, which compresses and \"rolls off\" highlights so that pure white almost never exists"
+      }, {
+        "text": "—even a bright sky or a lamp sits around 80 to 90 IRE with a creamy, warm/"
+      }, {
+        "text": "neutral tint.\n\nYour instincts on the **CST Sandwich** in DaVinci Resolve are also spot on,"
+      }, {
+        "text": " with one small correction: the two CST nodes aren\u0027t *inverted*—rather, they act as a funnel from your i"
+      }, {
+        "text": "Phone into a massive working space, and then down into your delivery display space.\n\nTo build your node tree from start to finish and achieve a"
+      }, {
+        "text": " Cinema/OTT-ready grade for your **iPhone 17 Pro (Apple Log 2)**"
+      }, {
+        "text": " footage, follow this workflow:\n\n---\n\n### Step 1: The \"CST Sandwich\" Setup"
+      }, {
+        "text": "\n\nInstead of inverting the CST, you want to convert your Apple Log 2 into **DaVinci Wide Gamut (DWG)**"
+      }, {
+        "text": ". Think of DWG as an enormous, flexible canvas where your colors won\u0027t break or clip while you push them around."
+      }, {
+        "text": "\n\n**Node 01 (First Node): CST IN**\n* **Input Color Space:** Apple Log 2 *("
+      }, {
+        "text": "Note: Ensure DaVinci Resolve is updated to 20.x+ to see the Log 2 profile; if using"
+      }, {
+        "text": " an older build, use Rec.2020)*\n* **Input Gamma:** Apple Log 2"
+      }, {
+        "text": "\n* **Output Color Space:** DaVinci Wide Gamut"
+      }, {
+        "text": "\n* **Output Gamma:** DaVinci Intermediate\n* *Tone Mapping:* None ("
+      }, {
+        "text": "keep all the data open).\n\n**Node 08 (Last Node in your chain): CST OUT**\n* **Input"
+      }, {
+        "text": " Color Space:** DaVinci Wide Gamut\n* **Input Gamma:** DaVinci Intermediate"
+      }, {
+        "text": "\n* **Output Color Space:** \n  * For **OTT / Web / TV:** `Rec.7"
+      }, {
+        "text": "09`\n  * For **Cinema Projection (DCP):** `P3-D6"
+      }, {
+        "text": "5` (or DCI-P3)\n* **Output Gamma:** `Gamma 2.4` (Standard"
+      }, {
+        "text": " for dark-room OTT viewing) or `Gamma 2.6` (Strictly"
+      }, {
+        "text": " for Cinema Theatrical projection).\n* **Crucial Settings on CST OUT:** Check **Tone Mapping: DaVinci** ("
+      }, {
+        "text": "check *Use Custom Max Input* and set to ~1000 nits) and **Gamut Mapping Method"
+      }, {
+        "text": ": Saturation Compression**. This begins rounding off those digital edges automatically.\n\n---\n\n### Step 2: \"...And Then,"
+      }, {
+        "text": " And Then\" (What Goes in the Middle)\n\nPlace all of these nodes **between** Node 01 and Node 0"
+      }, {
+        "text": "8. Because you are working inside DaVinci Wide Gamut, your wheels will behave like a cinema camera rather than a video"
+      }, {
+        "text": " camera.\n\n#### Node 02: Exposure \u0026 Contrast (Using HDR Wheels or Offset)\n* Do **not** use the Lift/Gamma/"
+      }, {
+        "text": "Gain wheels for basic exposure; use the **Offset** wheel (or the Global wheel in the HDR tab). Moving Offset up and"
+      }, {
+        "text": " down in Log space acts just like changing the aperture/ISO on a cinema lens.\n* Adjust **Contrast** and **Pivot** so"
+      }, {
+        "text": " the subject sits comfortably in the middle of the waveform (around 38–50 IRE).\n\n#### Node 03: White"
+      }, {
+        "text": " Balance \u0026 Split-Tone Foundation\n* Use Temp and Tint (or Offset color) to get skin tones looking natural.\n\n"
+      }, {
+        "text": "#### Node 04: Subtractive Saturation (The Secret to \"Thick\" Colors)\n* Video saturation uses"
+      }, {
+        "text": " the \"Saturation\" slider, which makes bright colors look radioactive and cheap (additive saturation). \n* Cinema uses **"
+      }, {
+        "text": "Subtractive Saturation** (Color Density). Go to the **Color Slice** tab (or **HSV Node** where you turn"
+      }, {
+        "text": " off Channels 1 \u0026 3, leaving only Channel 2/Saturation active).\n* Pull down the **Gamma/"
+      }, {
+        "text": "Gain** slightly while boosting saturation, or use the **Density** slider in Resolve\u0027s Color Slice tool. As colors"
+      }, {
+        "text": " get more saturated, they become *darker and richer*, not brighter. This kills the \"iPhone look\" immediately.\n\n---\n\n### Step 3"
+      }, {
+        "text": ": Making the White Point \"Invisible\" (The Movie Look)\n\nTo achieve that rolled-off, projection-ready"
+      }, {
+        "text": " highlight ceiling, add these nodes right before your final CST OUT (or right after it, as noted):\n\n#### Node 0"
+      }, {
+        "text": "5: Film Print Emulation (FPE)\nMovies don\u0027t just go straight to Rec.709; they pass"
+      }, {
+        "text": " through a Film Print emulation (typically **Kodak 2383**). You have two ways to do this in"
+      }, {
+        "text": " Resolve:\n* **Method A (Built-in Film Look Creator):** Drop Resolve’s **Film Look Creator** effect here"
+      }, {
+        "text": ". Set it to work in DaVinci Wide Gamut. Turn off the heavy grain/gate weave if you want it clean, and focus on the **"
+      }, {
+        "text": "Film Print Tone curve** and **Split Tone**.\n* **Method B (The Built-in 2383 LUT):** If"
+      }, {
+        "text": " you prefer Resolve\u0027s native `Kodak 2383 D60` LUT, change your **CST OUT ("
+      }, {
+        "text": "Node 08)** Output Gamma to `Cineon Film Log`, and put the Kodak 2383 LUT on **"
+      }, {
+        "text": "Node 09** right after it. The 2383 LUT naturally crushes digital whites into a buttery"
+      }, {
+        "text": " film shoulder.\n\n#### Node 06: The \"Ceiling\" Curve (Manual White Point Roll-Off)\nTo"
+      }, {
+        "text": " manually guarantee that \"invisible white point\" you talked about, create a node **right after your CST OUT** (at"
+      }, {
+        "text": " the very end of the chain):\n1. Open **Custom Curves**.\n2. Click the top-right point"
+      }, {
+        "text": " of the curve (the 100% white point).\n3. Drag it straight down slightly so it sits around"
+      }, {
+        "text": " **85% to 90%** on the vertical axis. \n4. Place a second point around "
+      }, {
+        "text": "75% down the line and bend it slightly into a smooth \"shoulder.\"\n5. **The Result:** It"
+      }, {
+        "text": " is now mathematically impossible for your video to produce harsh digital 100 IRE white. Even if someone shines a flashlight into the lens"
+      }, {
+        "text": ", it will cap out at a soft, velvety 88 IRE gray-white, just like a theater projector.\n\n#### Node 07:"
+      }, {
+        "text": " Spatial De-Digitalization (Halation \u0026 Texture)\nEven with perfect colors, iPhone 17 Pro footage can"
+      }, {
+        "text": " betray itself through micro-contrast and digital edge sharpening (though shooting **ProRes Log 2** or **ProRes RAW**"
+      }, {
+        "text": " via apps like Blackmagic Camera or Final Cut Camera 2.0 minimizes this)"
+      }, {
+        "text": ".\n* **Soften the edges:** Add a node,"
+      }, {
+        "text": " go to the **Blur** tab, and set **Radius** to `0.51` or `0.52"
+      }, {
+        "text": "` (barely perceptible), OR go to the **Midtone Detail** slider and set it to `-10` to `-15`.\n"
+      }, {
+        "text": "* **Halation:** Add the **Halation** OFX plugin. Keep it super subtle. Real film bleeds a tiny"
+      }, {
+        "text": " bit of warm red/orange light around high-contrast edges (like a window frame or streetlamp). This further softens the white"
+      }, {
+        "text": " point edge so highlights feel organic rather than pixelated.\n\n### Summary of Your Node Tree:\n`"
+      }, {
+        "text": "[01: CST In]` ➔ `[02: Exposure]` ➔ `[03: Balance]` ➔ `"
+      }, {
+        "text": "[04: Color Density]` ➔ `[05: Halation/Softness]` ➔ `"
+      }, {
+        "text": "[06: Film Look / Split Tone]` ➔ `[07: CST Out]` ➔ `[08: White-Point Curve Cap]`"
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TODuZZzKCPpyDv9y8OOvUUP85jwbU9SpI9ZsH8ovarQh5VRAbkg8qiV7ToysnhoU2Mr4QBrcBIcyin7ng/mOUCXaCvyGFqiNlFog3L5hdKYyXWg=="
+      }],
+      "createTime": "2026-10-21T01:23:30.168Z"
+    }, {
+      "driveVideo": {
+        "id": "13BAXRTL5tsJnd8OMo3Y3km-3vKWI-6fW"
+      },
+      "role": "user",
+      "tokenCount": 5281,
+      "createTime": "2026-10-21T02:18:47.866Z"
+    }, {
+      "driveImage": {
+        "id": "1YO1uTnJwFZ8uGuXqh5mVNXqvT9Qg3wTr"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-21T02:18:47.866Z"
+    }, {
+      "text": "Why so shitty, why did the video come out grainy and low quality in first place, Original Log to Rec 709 without shenanigans still for reference ",
+      "role": "user",
+      "tokenCount": 63,
+      "createTime": "2026-10-21T02:18:47.866Z"
+    }, {
+      "text": "Looking at your graded video alongside the raw CST conversion still, I can tell you **100% why this happened**—and it has almost nothing to do with your color grading skills. \n\nActually, your **color palette in the graded video is fantastic**. That deep cyan-teal wall against the warm tungsten practical lights and the moody floor looks straight out of an indie sports drama. \n\nThe reason the image is falling apart into grainy, low-quality mush comes down to **four specific physics traps** that happened inside the iPhone when you hit record:\n\n---\n\n### 1. The \"0.5x Ultra-Wide Lens\" Trap (The #1 Culprit)\nLook at the perspective of the badminton court and the slight curvature/stretching near the edges of the frame—you shot this on the **Ultra-Wide (0.5x / 13mm) lens**, not the Main (1x / 24mm) lens.\n* On the iPhone Pro series, the **1x Main camera** has a massive, flagship sensor with a wide aperture ($f/1.78$) designed for cinema-grade Log.\n* The **0.5x Ultra-Wide camera** has a **tiny fraction of the sensor size** and a much darker lens ($f/2.2$). It lets in roughly **3 to 4 times less light** than the 1x lens.\n* When you shoot Apple Log on the 0.5x lens indoors at night, the tiny sensor is starving for light, so it boosts the analog gain (ISO) through the roof.\n\n### 2. Apple Log Disables \"Smart\" Denoising\nWhen you shoot normal iPhone video, Apple\u0027s neural engine secretly runs heavy temporal noise reduction on every single frame to hide the grain of the tiny sensor. \nWhen you switch to **Apple Log**, Apple turns off almost all computational denoising to give you \"pure\" sensor data. That is awesome in good lighting on the 1x lens, but in a dark indoor court on the 0.5x lens, it exposes all the raw, ugly digital sensor noise.\n\n### 3. The \"Floodlights in Frame\" Exposure Trap\nLook at the two bright floodlights and three tube lights shining directly into the lens.\n* If your exposure was on Auto (or if you exposed to keep the lights from clipping), the camera saw those 5 blinding lights and **dropped the exposure/ISO down** to protect them.\n* As a result, the actual court, the blue wall, and the two players (especially on the left and right edges) fell into the **bottom 15% of the Log curve** (the \"toe\").\n* In Log video, the bottom 15% of the waveform is where all the digital noise lives. When your CST converted it to Rec.709, it stretched those dark shadows upward, magnifying the grain.\n\n### 4. High Shutter Speed (Sports Motion vs. Light)\nBecause you were filming fast-moving badminton, your shutter speed was likely quite fast (either automatically due to the bright lights, or manually set to 1/120 or 1/250 to freeze the shuttlecock). A faster shutter cuts the light hitting the sensor in half *again*, forcing the ISO even higher.\n\n---\n\n### How to Salvage *This Exact Clip* right now in Resolve:\n\nYou can clean this up significantly without losing your awesome grade:\n\n1. **Put Temporal Noise Reduction on Node 01 (Before the CST!):**\n   * If you have **DaVinci Resolve Studio**, create a node *before* your `CST IN` node (so it operates on the raw Apple Log data).\n   * Go to **Motion Effects** (bottom left) -\u003e **Temporal NR**.\n   * Set **Frames:** `3` or `4`, **Motion Est. Type:** `Better`, and **Luma / Chroma Threshold:** `8.0` to `12.0`. \n   * Because your camera is locked off on a tripod, Temporal NR will look at the non-moving background (the wall, roof, and floor) across multiple frames and **completely erase 90% of the grain** while keeping the players sharp!\n2. **Compress the Noisy Blacks:**\n   * In your grade, the shadows on the left and right edges are lifted slightly, which lets the noisy gray floor show through. Use your **Shadow wheel (HDR tab)** or the bottom-left of your **Custom Curve** to gently tuck the darkest 5% of the shadows down closer to true black. Noise you can\u0027t see can\u0027t hurt you.\n3. **Kill Chroma (Color) Noise for Free:**\n   * Even if you are on the **Free version of Resolve**, add a node, switch its Color Space to **LAB** (right-click node -\u003e Color Space -\u003e LAB), and go to the **Blur** tab. Unlink the RGB chains and set **Radius** for Channel 1 (Luma) to `0.50` (no blur), and Channels 2 \u0026 3 (A \u0026 B color channels) to `0.65`. This blurs away ugly colored blotches in the grain while keeping the image 100% sharp.\n\n---\n\n### How to Shoot It Next Time so It Looks Like ARRI Alexa Out of Camera:\n\n1. **Strictly use the 1x (24mm) Lens in Low Light:** Walk the tripod back 6 feet if you need a wider shot, rather than switching to the 0.5x lens. The quality jump from 0.5x to 1x in Apple Log is night and day.\n2. **Lock Your Shutter to 180-Degree Rule (1/48 or 1/50s):** Use the free **Blackmagic Camera App** instead of the native iPhone camera app. Lock shutter at `1/50` (for 24/25fps) or `1/60` (for 30fps).\n3. **Lock ISO near Native (800 – 1250 ISO):** Apple Log\u0027s cleanest dynamic range sits around ISO 800 to 1250. Never let the ISO climb past 1600–2000 on an iPhone.\n4. **Expose to the Right (ETTR) — Let the Bulbs Clip!** In a room like this, don\u0027t worry about the center of the LED floodlights clipping to white. Expose for the **players\u0027 skin tones**, even if the core of the light bulb blows out. You will fix the light bulbs in Resolve using Halation and your White-Point Ceiling Curve!",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 1428,
+      "parts": [{
+        "text": "Looking at your graded"
+      }, {
+        "text": " video alongside the raw CST conversion still, I can tell you **100% why this"
+      }, {
+        "text": " happened**—and it has almost nothing to do with your color grading skills. \n\nActually, your **color palette"
+      }, {
+        "text": " in the graded video is fantastic**. That deep cyan-teal wall against the warm tungsten practical lights and the moody floor looks straight out of an indie"
+      }, {
+        "text": " sports drama. \n\nThe reason the image is falling apart into grainy, low-quality mush comes down to **four specific physics traps** that happened inside the iPhone when you hit record:\n\n---\n\n### 1. The \"0"
+      }, {
+        "text": ".5x Ultra-Wide Lens\" Trap (The #1 Culprit)\nLook at the perspective of the badminton"
+      }, {
+        "text": " court and the slight curvature/stretching near the edges of the frame—you shot this on the **Ultra-Wide"
+      }, {
+        "text": " (0.5x / 13mm) lens**, not the Main (1x / 24mm"
+      }, {
+        "text": ") lens.\n* On the iPhone Pro series, the **1x Main camera** has a massive, flagship sensor with a wide aperture ($"
+      }, {
+        "text": "f/1.78$) designed for cinema-grade Log.\n* The **0.5x Ultra-Wide camera"
+      }, {
+        "text": "** has a **tiny fraction of the sensor size** and a much darker lens ($f/2.2$). It"
+      }, {
+        "text": " lets in roughly **3 to 4 times less light** than the 1x lens.\n* When you shoot Apple Log on the "
+      }, {
+        "text": "0.5x lens indoors at night, the tiny sensor is starving for light, so it boosts the analog gain (ISO) through the roof."
+      }, {
+        "text": "\n\n### 2. Apple Log Disables \"Smart\" Denoising\nWhen you shoot normal iPhone video, Apple\u0027s neural"
+      }, {
+        "text": " engine secretly runs heavy temporal noise reduction on every single frame to hide the grain of the tiny sensor. \nWhen you switch to **Apple Log**,"
+      }, {
+        "text": " Apple turns off almost all computational denoising to give you \"pure\" sensor data. That is awesome in good lighting on the 1x lens, but"
+      }, {
+        "text": " in a dark indoor court on the 0.5x lens, it exposes all the raw, ugly digital sensor noise.\n\n### 3."
+      }, {
+        "text": " The \"Floodlights in Frame\" Exposure Trap\nLook at the two bright floodlights and three tube lights shining directly into the lens"
+      }, {
+        "text": ".\n* If your exposure was on Auto (or if you exposed to keep the lights from clipping), the camera saw those 5 blinding"
+      }, {
+        "text": " lights and **dropped the exposure/ISO down** to protect them.\n* As a result, the actual court, the blue"
+      }, {
+        "text": " wall, and the two players (especially on the left and right edges) fell into the **bottom 15% of the Log"
+      }, {
+        "text": " curve** (the \"toe\").\n* In Log video, the bottom 15% of the waveform is where all"
+      }, {
+        "text": " the digital noise lives. When your CST converted it to Rec.709, it stretched those dark shadows upward, magnifying"
+      }, {
+        "text": " the grain.\n\n### 4. High Shutter Speed (Sports Motion vs. Light)\nBecause you were filming fast"
+      }, {
+        "text": "-moving badminton, your shutter speed was likely quite fast (either automatically due to the bright lights, or manually set to 1/1"
+      }, {
+        "text": "20 or 1/250 to freeze the shuttlecock). A faster shutter cuts the light hitting the sensor in"
+      }, {
+        "text": " half *again*, forcing the ISO even higher.\n\n---\n\n### How to Salvage *This Exact Clip* right"
+      }, {
+        "text": " now in Resolve:\n\nYou can clean this up significantly without losing your awesome grade:\n\n1. **Put Temporal Noise Reduction on"
+      }, {
+        "text": " Node 01 (Before the CST!):**\n   * If you have **DaVinci Resolve Studio**, create a node"
+      }, {
+        "text": " *before* your `CST IN` node (so it operates on the raw Apple Log data).\n   * Go to **Motion Effects**"
+      }, {
+        "text": " (bottom left) -\u003e **Temporal NR**.\n   * Set **Frames:** `3` or `4`, **Motion Est"
+      }, {
+        "text": ". Type:** `Better`, and **Luma / Chroma Threshold:** `8.0` to `12."
+      }, {
+        "text": "0`. \n   * Because your camera is locked off on a tripod, Temporal NR will look at the non-moving background"
+      }, {
+        "text": " (the wall, roof, and floor) across multiple frames and **completely erase 90% of the grain** while"
+      }, {
+        "text": " keeping the players sharp!\n2. **Compress the Noisy Blacks:**\n   * In your grade, the shadows"
+      }, {
+        "text": " on the left and right edges are lifted slightly, which lets the noisy gray floor show through. Use your **Shadow wheel"
+      }, {
+        "text": " (HDR tab)** or the bottom-left of your **Custom Curve** to gently tuck the darkest 5% of the shadows down closer"
+      }, {
+        "text": " to true black. Noise you can\u0027t see can\u0027t hurt you.\n3. **Kill Chroma (Color) Noise for"
+      }, {
+        "text": " Free:**\n   * Even if you are on the **Free version of Resolve**, add a node, switch its Color Space to **LAB** (right"
+      }, {
+        "text": "-click node -\u003e Color Space -\u003e LAB), and go to the **Blur** tab. Unlink the RGB chains and set **Radius"
+      }, {
+        "text": "** for Channel 1 (Luma) to `0.50` (no blur), and Channels 2 \u0026 3 (A \u0026"
+      }, {
+        "text": " B color channels) to `0.65`. This blurs away ugly colored blotches in the grain while keeping the image "
+      }, {
+        "text": "100% sharp.\n\n---\n\n### How to Shoot It Next Time so It Looks Like ARRI Alexa Out"
+      }, {
+        "text": " of Camera:\n\n1. **Strictly use the 1x (24mm) Lens in Low Light:** Walk the"
+      }, {
+        "text": " tripod back 6 feet if you need a wider shot, rather than switching to the 0.5x lens. The quality"
+      }, {
+        "text": " jump from 0.5x to 1x in Apple Log is night and day.\n2. **Lock"
+      }, {
+        "text": " Your Shutter to 180-Degree Rule (1/48 or 1/50s):** Use the free"
+      }, {
+        "text": " **Blackmagic Camera App** instead of the native iPhone camera app. Lock shutter at `1/50"
+      }, {
+        "text": "` (for 24/25fps) or `1/60` (for 30fps).\n"
+      }, {
+        "text": "3. **Lock ISO near Native (800 – 1250 ISO):** Apple Log\u0027s cleanest dynamic range sits around ISO 800 to 1250. Never let the ISO climb past 1600–"
+      }, {
+        "text": "2000 on an iPhone.\n4. **Expose to the Right (ETTR) — Let the Bul"
+      }, {
+        "text": "bs Clip!** In a room like this, don\u0027t worry about the center of the LED floodlights clipping to white"
+      }, {
+        "text": ". Expose for the **players\u0027 skin tones**, even if the core of the light bulb blows out. You will fix the light"
+      }, {
+        "text": " bulbs in Resolve using Halation and your White-Point Ceiling Curve!"
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0ThL0CpVmMYGeYSN6RkpIK/8t99PeewCazWs/TD5/+X6Fod9SGghx8KBiA0Ho4nYFOlTalRgEohhtpb9Fz4sTIZLvElV/zRm0Ed4FUNcethK//6A=="
+      }],
+      "createTime": "2026-10-21T02:18:47.867Z"
+    }, {
+      "text": "D: I don\u0027t have Studio so I\u0027m considerably fucked \n",
+      "role": "user",
+      "tokenCount": 47,
+      "createTime": "2026-10-21T02:21:00.944Z"
+    }, {
+      "text": "Hold up—you are **not** fucked! In fact, because of **one specific thing** you did right when you shot this (locking your phone down on a tripod), you can cheat your way to Studio-level noise reduction in the **Free version of DaVinci Resolve** using a clever VFX trick.\n\nOn top of that, there are 3 other completely free Resolve tricks to clean up that exact clip right now. Here is your Free Resolve rescue plan:\n\n---\n\n### Trick 1: The \"Locked-Tripod Clean Plate\" Hack (Eliminates 85% of the Noise for Free)\nLook at your shot: **the top 50% of the frame (the roof trusses, the floodlights, the upper blue wall) never has a single player walk in front of it.** Yet that’s where the grain is most distracting!\n\nBecause the camera doesn\u0027t move, you can average multiple frames together to cancel out the random noise mathematically (which is all Temporal NR does anyway):\n\n1. On your **Edit Page**, hold `Option` (Mac) or `Alt` (Windows) and drag your video clip **up** to Video Track 2, then again to Video Track 3, and Video Track 4 (so you have 4 identical copies stacked on top of each other).\n2. On Track 2, nudge the clip **1 frame to the right** (`.` key). On Track 3, nudge it **2 frames**. On Track 4, nudge it **3 frames**.\n3. Lower the **Opacity** of Track 4 to `25%`, Track 3 to `33%`, and Track 2 to `50%`. (Now all 4 frames are blended equally!).\n4. Go to the **Color Page** on those upper tracks (or compound them into one clip on Track 2) and draw a **Window/Mask** around the top half of the court (the ceiling, lights, and upper wall—everywhere the players don\u0027t touch) with a soft feather.\n5. **The Result:** The random grain in the ceiling, lights, and upper walls will **instantly vanish into silky smooth perfection**, while the players on Track 1 stay in real-time without ghosting!\n\n---\n\n### Trick 2: The Free \"YCbCr Chroma-Blur\" Node (Kills the Ugly Color Fizz)\nDigital sensor noise is made of two things: **Luma noise** (black-and-white grain, which actually looks kind of like 35mm film) and **Chroma noise** (ugly red, green, and purple dancing pixels that scream \"cheap phone\").\n\nYou can kill 100% of the Chroma noise in Free Resolve in 10 seconds:\n1. Create a new node right **after** your `CST IN` node.\n2. Right-click the node ➔ **Color Space** ➔ select **YCbCr** (or **LAB**).\n   * *In YCbCr, Channel 1 (Y) is pure sharpness/black-and-white detail. Channels 2 \u0026 3 (Cb \u0026 Cr) are pure color.*\n3. Go to the **Blur** tab at the bottom middle.\n4. Click the little **\"Link\" icon** at the top of the Radius bars so the 3 channels are **unlinked**.\n5. Leave **Channel 1 (Y)** at `0.50` (untouched), and drag **Channel 2 \u0026 Channel 3** up to around `0.85` or `1.00`.\n6. **The Result:** All the gross rainbow/purple/green digital blotches in the dark corners and blue wall melt away into smooth color, while the net, court lines, and players lose **zero** sharpness!\n\n---\n\n### Trick 3: Starve the Shadow Noise (Luma Vs. Sat Curve)\nWhy do the dark left and right edges of your court look noisy? Because there is saturation sitting in the darkest 15% of the image. Real film has almost zero color saturation in deep shadows.\n1. Add a node before your `CST OUT`.\n2. Open the **Curves** panel and click the **`Lum Vs Sat`** curve (the 5th icon).\n3. Click the **Black dot** at the bottom-left selector (this automatically places a point at the far left of the line, which represents your shadows, and a second point in the midtones).\n4. Drag the far-left point **all the way down to the bottom**.\n5. **The Result:** Any noisy pixels hiding in the dark corners of the gym floor or the guy\u0027s dark clothes on the right get sucked of their color and turn into clean, neutral cinema blacks.\n\n---\n\n### Trick 4: Negative \"Midtone Detail\" in the Shadows\nIn Free Resolve, the **Midtone Detail** slider (under the Color Wheels) works as a micro-contrast controller.\n1. Create a node.\n2. Go to the **Qualifier (3D/HSL)** tab, click only the **L (Luminance)** bar, and set the High value down to `35` with a wide High Softness (so you are only selecting the dark shadows of the court).\n3. Go to your **Primaries Bar** and pull **Midtone Detail** down to `-25` or `-35`.\n4. **The Result:** It gently softens the gritty texture *only* in the underexposed shadow areas, while keeping the well-lit center of the court tack-sharp.\n\n*(Bonus: If you ever want actual AI temporal denoising outside of Resolve for free, the open-source tool **HandBrake** or **FFmpeg / AviSynth** has a filter called `NLMeans` or `hqdn3d`—you can run your raw clip through HandBrake on \"ProRes\" or near-lossless quality with the NLMeans filter set to \"Light/Ultralight\" before bringing it into Resolve, and it acts just like Resolve Studio\u0027s denoiser!)*",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 1292,
+      "parts": [{
+        "text": "Hold up"
+      }, {
+        "text": "—you are **not** fucked! In fact, because of **one specific thing** you"
+      }, {
+        "text": " did right when you shot this (locking your phone down on a tripod), you can cheat your way to Studio-level noise reduction in"
+      }, {
+        "text": " the **Free version of DaVinci Resolve** using a clever VFX trick.\n\nOn top of that, there are 3 other completely free Resolve"
+      }, {
+        "text": " tricks to clean up that exact clip right now. Here is your Free Resolve rescue plan:\n\n---\n\n### Trick 1: The \"Locked-Trip"
+      }, {
+        "text": "od Clean Plate\" Hack (Eliminates 85% of the Noise for Free)\nLook at your shot: **the top"
+      }, {
+        "text": " 50% of the frame (the roof trusses, the floodlights, the upper blue wall) never has a single player walk"
+      }, {
+        "text": " in front of it.** Yet that’s where the grain is most distracting!\n\nBecause the camera doesn\u0027t move, you can average"
+      }, {
+        "text": " multiple frames together to cancel out the random noise mathematically (which is all Temporal NR does anyway):\n\n1. On your **Edit Page**, hold"
+      }, {
+        "text": " `Option` (Mac) or `Alt` (Windows) and drag your video clip **up** to Video Track 2,"
+      }, {
+        "text": " then again to Video Track 3, and Video Track 4 (so you have 4 identical copies stacked on top of each other).\n"
+      }, {
+        "text": "2. On Track 2, nudge the clip **1 frame to the right** (`.` key). On Track 3, nudge it **2"
+      }, {
+        "text": " frames**. On Track 4, nudge it **3 frames**.\n3. Lower the **Opacity** of Track 4"
+      }, {
+        "text": " to `25%`, Track 3 to `33%`, and Track 2 to `50%"
+      }, {
+        "text": "`. (Now all 4 frames are blended equally!).\n4. Go to the **Color Page** on those upper tracks"
+      }, {
+        "text": " (or compound them into one clip on Track 2) and draw a **Window/Mask** around the top half of the court"
+      }, {
+        "text": " (the ceiling, lights, and upper wall—everywhere the players don\u0027t touch) with a soft feather."
+      }, {
+        "text": "\n5. **The Result:** The random grain in the ceiling, lights, and upper walls will **instantly vanish into"
+      }, {
+        "text": " silky smooth perfection**, while the players on Track 1 stay in real-time without ghosting!\n\n---\n\n### Trick"
+      }, {
+        "text": " 2: The Free \"YCbCr Chroma-Blur\" Node (Kills the Ugly Color Fizz)\nDigital sensor noise is"
+      }, {
+        "text": " made of two things: **Luma noise** (black-and-white grain, which actually looks kind of like "
+      }, {
+        "text": "35mm film) and **Chroma noise** (ugly red, green, and purple dancing pixels that scream \"cheap"
+      }, {
+        "text": " phone\").\n\nYou can kill 100% of the Chroma noise in Free Resolve in 10 seconds:\n1. Create a"
+      }, {
+        "text": " new node right **after** your `CST IN` node.\n2. Right-click the node ➔ **Color Space** ➔ select"
+      }, {
+        "text": " **YCbCr** (or **LAB**).\n   * *In YCbCr, Channel 1 (Y) is pure"
+      }, {
+        "text": " sharpness/black-and-white detail. Channels 2 \u0026 3 (Cb \u0026 Cr) are pure color.*"
+      }, {
+        "text": "\n3. Go to the **Blur** tab at the bottom middle.\n4. Click the little **\"Link\" icon** at the top"
+      }, {
+        "text": " of the Radius bars so the 3 channels are **unlinked**.\n5. Leave **Channel 1 (Y)**"
+      }, {
+        "text": " at `0.50` (untouched), and drag **Channel 2 \u0026 Channel 3** up to around `0.85"
+      }, {
+        "text": "` or `1.00`.\n6. **The Result:** All the gross rainbow/purple/green digital blotches in the dark"
+      }, {
+        "text": " corners and blue wall melt away into smooth color, while the net, court lines, and players lose **zero** sharpness!\n\n---\n\n###"
+      }, {
+        "text": " Trick 3: Starve the Shadow Noise (Luma Vs. Sat Curve)\nWhy do the dark left and right edges of your court"
+      }, {
+        "text": " look noisy? Because there is saturation sitting in the darkest 15% of the image. Real film has almost zero color saturation"
+      }, {
+        "text": " in deep shadows.\n1. Add a node before your `CST OUT`.\n2. Open the **Curves** panel and click the"
+      }, {
+        "text": " **`Lum Vs Sat`** curve (the 5th icon).\n3. Click the **Black dot** at the bottom-left selector"
+      }, {
+        "text": " (this automatically places a point at the far left of the line, which represents your shadows, and a second point in the midtones).\n4"
+      }, {
+        "text": ". Drag the far-left point **all the way down to the bottom**.\n5. **The Result:** Any"
+      }, {
+        "text": " noisy pixels hiding in the dark corners of the gym floor or the guy\u0027s dark clothes on the right get sucked of"
+      }, {
+        "text": " their color and turn into clean, neutral cinema blacks.\n\n---\n\n### Trick 4: Negative \"Midtone Detail\" in"
+      }, {
+        "text": " the Shadows\nIn Free Resolve, the **Midtone Detail** slider (under the Color Wheels) works as a micro-contrast controller"
+      }, {
+        "text": ".\n1. Create a node.\n2. Go to the **Qualifier (3D/HSL)** tab,"
+      }, {
+        "text": " click only the **L (Luminance)** bar, and set the High value down to `35` with a wide"
+      }, {
+        "text": " High Softness (so you are only selecting the dark shadows of the court).\n3. Go to your **Primaries Bar"
+      }, {
+        "text": "** and pull **Midtone Detail** down to `-25` or `-35`.\n4. **The Result:** It"
+      }, {
+        "text": " gently softens the gritty texture *only* in the underexposed shadow areas, while keeping the well-lit center of the court tack"
+      }, {
+        "text": "-sharp.\n\n*(Bonus: If you ever want actual AI temporal denoising outside of Resolve for free, the open-source tool **HandBrake**"
+      }, {
+        "text": " or **FFmpeg / AviSynth** has a filter called `NLMeans` or `hqdn3d`—you can run your raw"
+      }, {
+        "text": " clip through HandBrake on \"ProRes\" or near-lossless quality with the NLMeans filter set to \"Light"
+      }, {
+        "text": "/Ultralight\" before bringing it into Resolve, and it acts just like Resolve Studio\u0027s denoiser!)*"
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TCZRvosZR2ixfWkk1FewjuuikbjIEwAsWYaG8s0W79Gr8Em6yuFz3NSctq/Emf2UWlOW9DjidQvPeIHDAH/5/w1idBP56maxjmF5RJIjN6iGrOg=="
+      }],
+      "createTime": "2026-10-21T02:21:00.944Z"
+    }, {
+      "driveImage": {
+        "id": "1AwG42Xn3BYqrVOk793J4XJyS0G6GuQfq"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-21T02:25:29.134Z"
+    }, {
+      "text": "CST values for this HDR video from camera; not logo",
+      "role": "user",
+      "createTime": "2026-10-21T02:25:29.134Z"
+    }, {
+      "text": "Since this clip (`IMG_4566.MOV`) was shot in the native iPhone Camera app (`IMG_xxxx` naming, 6-channel Spatial Audio, 10-bit ProRes 422 HQ) with **HDR (Dolby Vision / HLG)** turned on instead of Apple Log, Apple records it in the **Rec.2020 HLG (Hybrid Log-Gamma)** color space.\n\nWhen you bring iPhone HDR into a standard DaVinci Resolve project without converting it properly, it usually looks washed out, weird, or radioactive. \n\nTo put this into the exact same **DaVinci Wide Gamut** \"CST Sandwich\" workflow as your Log footage—and make sure those HDR highlights roll off like a cinema movie instead of clipping—use these exact CST values:\n\n---\n\n### Node 01 (First Node): CST IN (iPhone HDR ➔ DaVinci Wide Gamut)\n\n* **Input Color Space:** `Rec.2020`\n* **Input Gamma:** `Rec.2100 HLG`\n* **Output Color Space:** `DaVinci Wide Gamut`\n* **Output Gamma:** `DaVinci Intermediate`\n* **Tone Mapping Method:** `None` *(Leave Tone Mapping unchecked on the first node so you don\u0027t crush your HDR highlights before you grade them!)*\n* **Gamut Mapping Method:** `None`\n\n*(Quick Pro-Tip: Look at the image when you apply this. If the midtones suddenly look way too dark or way too bright, go down to the **\"Advanced\"** section inside this CST node, check **\"Override Input Scene-Referred\"** or adjust **Input Max Nits**—because HLG is relative, Resolve sometimes expects a 1000-nit reference. Usually, leaving Tone Mapping on \"None\" here and handling the roll-off in your CST OUT works best).*\n\n---\n\n### Node 08 (Last Node): CST OUT (DaVinci Wide Gamut ➔ Cinema / OTT SDR)\n\nBecause your source is an **HDR** clip (which contains brightness values up to 1000 nits) and you are converting it down to **SDR** (100 nits for Cinema/OTT), **Tone Mapping on this final node is mandatory**—otherwise your highlights will blow out!\n\n* **Input Color Space:** `DaVinci Wide Gamut`\n* **Input Gamma:** `DaVinci Intermediate`\n* **Output Color Space:** `Rec.709` *(or `P3-D65` for theatrical)*\n* **Output Gamma:** `Gamma 2.4` *(Standard for OTT/Movies)*\n* **Tone Mapping Method:** `DaVinci` (or `Luminance Mapping`)\n  * Check **`Use Custom Max Input`** and set **`Max Input (nits)`** to **`1000`** *(Wait and watch the image as you slide this between `400` and `1500`—you will literally see the bright lights and highlights smoothly compress down into the frame!)*\n* **Gamut Mapping Method:** `Saturation Compression`\n\n---\n\n### 1 Crucial Warning About Native iPhone HDR (vs. Log):\nBecause this was shot in **HDR (HLG)** and **not Log**, Apple’s camera software has **already baked in contrast, saturation, and aggressive digital sharpening** (Smart HDR tone-mapping). \n\nWhen you grade between Node 01 and Node 08 on this clip:\n1. **Don\u0027t add more contrast!** In fact, on your Exposure/Contrast node (Node 02), you will probably want to lower **Contrast** slightly (around `0.90` to `0.95`) and raise **Shadows** a tiny bit to undo Apple\u0027s heavy-handed HDR look.\n2. **Pull back Midtone Detail:** Because native iPhone HDR sharpens edges aggressively (which screams \"phone video\"), go to a middle node and set **Midtone Detail** to `-15` or `-20` to soften that crunchy digital sharpening into a smoother cinema lens feel.\n3. **Still use your \"White-Point Ceiling Curve\" at the very end!** Even after tone-mapping HDR to Rec.709, pulling the top-right point of your Custom Curve down from `100%` to `88%` on a final node after `CST OUT` will immediately kill that flashy \"HDR commercial\" glare and give you that muted, theatrical white point.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 958,
+      "parts": [{
+        "text": "Since"
+      }, {
+        "text": " this clip (`IMG_4566.MOV`) was shot in the native iPhone Camera app ("
+      }, {
+        "text": "`IMG_xxxx` naming, 6-channel Spatial Audio, 10-bit ProRes 422 HQ) with **HDR ("
+      }, {
+        "text": "Dolby Vision / HLG)** turned on instead of Apple Log, Apple records it in the **Rec.2020 H"
+      }, {
+        "text": "LG (Hybrid Log-Gamma)** color space.\n\nWhen you bring iPhone HDR into a standard DaVinci Resolve project without converting"
+      }, {
+        "text": " it properly, it usually looks washed out, weird, or radioactive. \n\nTo put this into the exact same **Da"
+      }, {
+        "text": "Vinci Wide Gamut** \"CST Sandwich\" workflow as your Log footage—and make sure those HDR highlights roll off like"
+      }, {
+        "text": " a cinema movie instead of clipping—use these exact CST values:\n\n---\n\n### Node 01 (First Node): CST IN ("
+      }, {
+        "text": "iPhone HDR ➔ DaVinci Wide Gamut)\n\n* **Input Color Space:** `Rec.2020"
+      }, {
+        "text": "`\n* **Input Gamma:** `Rec.2100 HLG`\n* **Output Color Space:** `DaVinci Wide Gamut"
+      }, {
+        "text": "`\n* **Output Gamma:** `DaVinci Intermediate`\n* **Tone Mapping Method:** `None` *(Leave Tone Mapping unchecked"
+      }, {
+        "text": " on the first node so you don\u0027t crush your HDR highlights before you grade them!)*\n* **Gamut Mapping Method:** "
+      }, {
+        "text": "`None`\n\n*(Quick Pro-Tip: Look at the image when you apply this. If the midtones suddenly look way"
+      }, {
+        "text": " too dark or way too bright, go down to the **\"Advanced\"** section inside this CST node, check **\"Override Input Scene"
+      }, {
+        "text": "-Referred\"** or adjust **Input Max Nits**—because HLG is relative, Resolve sometimes expects a 1000-"
+      }, {
+        "text": "nit reference. Usually, leaving Tone Mapping on \"None\" here and handling the roll-off in your CST OUT works"
+      }, {
+        "text": " best).*\n\n---\n\n### Node 08 (Last Node): CST OUT (DaVinci Wide Gamut ➔ Cinema /"
+      }, {
+        "text": " OTT SDR)\n\nBecause your source is an **HDR** clip (which contains brightness values up to 1000 n"
+      }, {
+        "text": "its) and you are converting it down to **SDR** (100 nits for Cinema/OTT), **Tone Mapping on"
+      }, {
+        "text": " this final node is mandatory**—otherwise your highlights will blow out!\n\n* **Input Color Space:** `DaVinci Wide Gamut`\n*"
+      }, {
+        "text": " **Input Gamma:** `DaVinci Intermediate`\n* **Output Color Space:** `Rec.709` *("
+      }, {
+        "text": "or `P3-D65` for theatrical)*\n* **Output Gamma:** `Gamma 2.4` *(Standard"
+      }, {
+        "text": " for OTT/Movies)*\n* **Tone Mapping Method:** `DaVinci` (or `Luminance Mapping`)\n  * Check **`Use Custom"
+      }, {
+        "text": " Max Input`** and set **`Max Input (nits)`** to **`1000`** *(Wait and watch"
+      }, {
+        "text": " the image as you slide this between `400` and `1500`—you will literally see"
+      }, {
+        "text": " the bright lights and highlights smoothly compress down into the frame!)*\n* **Gamut Mapping Method:** `Saturation Compression"
+      }, {
+        "text": "`\n\n---\n\n### 1 Crucial Warning About Native iPhone HDR (vs. Log):\nBecause this was shot in **"
+      }, {
+        "text": "HDR (HLG)** and **not Log**, Apple’s camera software has **already baked in contrast, saturation, and aggressive"
+      }, {
+        "text": " digital sharpening** (Smart HDR tone-mapping). \n\nWhen you grade between Node 01 and Node 08"
+      }, {
+        "text": " on this clip:\n1. **Don\u0027t add more contrast!** In fact, on your Exposure/Contrast node ("
+      }, {
+        "text": "Node 02), you will probably want to lower **Contrast** slightly (around `0.90` to `0.9"
+      }, {
+        "text": "5`) and raise **Shadows** a tiny bit to undo Apple\u0027s heavy-handed HDR look.\n2. **Pull back"
+      }, {
+        "text": " Midtone Detail:** Because native iPhone HDR sharpens edges aggressively (which screams \"phone video\"), go to a middle"
+      }, {
+        "text": " node and set **Midtone Detail** to `-15` or `-20` to soften that crunchy digital sharpening"
+      }, {
+        "text": " into a smoother cinema lens feel.\n3. **Still use your \"White-Point Ceiling Curve\" at the very end!** Even after tone"
+      }, {
+        "text": "-mapping HDR to Rec.709, pulling the top-right point of your Custom Curve down from `100%"
+      }, {
+        "text": "` to `88%` on a final node after `CST OUT` will immediately kill that flashy \"HDR commercial\" glare"
+      }, {
+        "text": " and give you that muted, theatrical white point."
+      }, {
+        "text": "",
+        "thoughtSignature": "ElkKVwFpFH0TOid25JO2inh/QgOQccQgCERO7Bgb66Vzh0vUCLA8dGFY0Vql4BxBooPqqFlx5sugVpie+yXGRcb7gbQbHLIF5jlgEPvCsCgxwtaTGOaopU1n6g=="
+      }],
+      "createTime": "2026-10-21T02:25:29.134Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

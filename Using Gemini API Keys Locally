@@ -1,0 +1,141 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "responseMimeType": "text/plain",
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "• Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understanding, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n__________________________________×_______________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Bro, I downloaded this app like LM Studio. I have API key for YOU. How do I use it?\n",
+      "role": "user",
+      "tokenCount": 25,
+      "createTime": "2026-10-27T03:37:26.100Z"
+    }, {
+      "text": "**Reviewing User Intent**\n\nI\u0027m now zeroing in on the user\u0027s setup. It\u0027s clear they\u0027re looking at a local LLM interface, like LM Studio, with an API key for a \"YOU\" API. I\u0027m focusing on how these elements might interact, and exploring the implications of their choices. I\u0027m trying to figure out the user\u0027s intent to best determine the type of output they are trying to achieve.\n\n\n**Defining LM Studio\u0027s Role**\n\nI\u0027m focusing on LM Studio\u0027s core function: local model hosting through GGUF files and serving an OpenAI API. It\u0027s designed to run inference on your hardware, not to act as a universal client calling cloud APIs like Google AI Studio. This is the crucial distinction to understand.\n\n\n**Clarifying LM Studio\u0027s Purpose**\n\nI\u0027ve realized that some chat frontends, *like* LM Studio, actually *do* accept API keys for cloud services like Gemini. I\u0027m distinguishing between LM Studio\u0027s core function – local GGUF model inference – and other applications that provide direct API key integration. Some users might misunderstand this difference, so I\u0027m focusing on clarifying LM Studio\u0027s role versus similar apps, addressing potential confusion about API key usage within both.\n\n\n",
+      "role": "model",
+      "tokenCount": 1048,
+      "isThought": true,
+      "parts": [{
+        "text": "**Reviewing User Intent**\n\nI\u0027m now zeroing in on the user\u0027s setup. It\u0027s clear they\u0027re looking at a local LLM interface, like LM Studio, with an API key for a \"YOU\" API. I\u0027m focusing on how these elements might interact, and exploring the implications of their choices. I\u0027m trying to figure out the user\u0027s intent to best determine the type of output they are trying to achieve.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining LM Studio\u0027s Role**\n\nI\u0027m focusing on LM Studio\u0027s core function: local model hosting through GGUF files and serving an OpenAI API. It\u0027s designed to run inference on your hardware, not to act as a universal client calling cloud APIs like Google AI Studio. This is the crucial distinction to understand.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Clarifying LM Studio\u0027s Purpose**\n\nI\u0027ve realized that some chat frontends, *like* LM Studio, actually *do* accept API keys for cloud services like Gemini. I\u0027m distinguishing between LM Studio\u0027s core function – local GGUF model inference – and other applications that provide direct API key integration. Some users might misunderstand this difference, so I\u0027m focusing on clarifying LM Studio\u0027s role versus similar apps, addressing potential confusion about API key usage within both.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-27T03:37:26.101Z"
+    }, {
+      "text": "First, a quick reality check on what you downloaded.\n\nIf the app is **literally LM Studio**:\nLM Studio is designed in reverse. It is a **local runner**, not an API client. You download quantized model weights (`.gguf` files from Hugging Face) and run them on your own GPU/RAM. It can *serve* an API to other apps, but out of the box, it doesn\u0027t give you a spot to just paste a cloud API key and chat with remote servers. \n\nIf you downloaded an app that is **\"like LM Studio\"** (or want one that actually takes the key directly):\n\n### 1. The Apps Built for This\nIf you want a desktop interface where you just paste the key and chat:\n* **Jan.ai:** Looks almost identical to LM Studio, but it natively supports both local models and cloud providers. Go to **Settings → Model Providers → Gemini**, paste your key, and enable the models.\n* **Chatbox:** The cleanest, no-fuss desktop GUI for bring-your-own-key setups.\n* **Msty:** Built specifically to mix local models and API providers in one interface with side-by-side comparisons.\n\n---\n\n### 2. How to Wire the API Key (The Universal Trick)\nMost third-party apps either have a dedicated \"Google Gemini\" toggle, or an \"OpenAI Compatible\" field. \n\nIf the app has a dedicated **Google Gemini** section:\n* Paste your key (`AIzaSy...`).\n* Pick a model (e.g., `gemini-1.5-pro`, `gemini-1.5-flash`, or `gemini-2.0-flash`).\n\nIf the app only has an **OpenAI Compatible / Custom Endpoint** section, Google actually provides an OpenAI-compatible translation layer:\n* **Base URL:** `https://generativelanguage.googleapis.com/v1beta/openai/`\n* **API Key:** `Your_Gemini_API_Key`\n* **Model ID:** `gemini-1.5-flash` or `gemini-1.5-pro`\n\nTell me which specific app you have open on your screen right now and we can drop it straight into the config.",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 1504,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFEbyZLGfVzZighTw3iKINHl6Sc67886JT96JZceLspoIoLYWOwwgJGPHOz92mb87q-GldLhvnSiwIDgJTMnNuGkF5Dze6Fl-OMY-p7A7FkIZGbvOMWtgbxPYf09I1v8Tn5",
+          "footnoteNumber": 1
+        }, {
+          "index": 1580,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFEbyZLGfVzZighTw3iKINHl6Sc67886JT96JZceLspoIoLYWOwwgJGPHOz92mb87q-GldLhvnSiwIDgJTMnNuGkF5Dze6Fl-OMY-p7A7FkIZGbvOMWtgbxPYf09I1v8Tn5",
+          "footnoteNumber": 1
+        }, {
+          "index": 1617,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFEbyZLGfVzZighTw3iKINHl6Sc67886JT96JZceLspoIoLYWOwwgJGPHOz92mb87q-GldLhvnSiwIDgJTMnNuGkF5Dze6Fl-OMY-p7A7FkIZGbvOMWtgbxPYf09I1v8Tn5",
+          "footnoteNumber": 1
+        }],
+        "webSearchQueries": ["LM Studio use external API key OpenAI Gemini"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFEbyZLGfVzZighTw3iKINHl6Sc67886JT96JZceLspoIoLYWOwwgJGPHOz92mb87q-GldLhvnSiwIDgJTMnNuGkF5Dze6Fl-OMY-p7A7FkIZGbvOMWtgbxPYf09I1v8Tn5",
+          "title": "google.dev"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 500,
+      "parts": [{
+        "text": "First, a quick reality check on what you"
+      }, {
+        "text": " downloaded.\n\nIf the app is **literally LM Studio**:\nLM Studio is designed in reverse. It is a **"
+      }, {
+        "text": "local runner**, not an API client. You download quantized model weights (`.gguf` files from Hugging Face)"
+      }, {
+        "text": " and run them on your own GPU/RAM. It can *serve* an API to other apps, but out of the box,"
+      }, {
+        "text": " it doesn\u0027t give you a spot to just paste a cloud API key and chat with remote servers. \n\nIf"
+      }, {
+        "text": " you downloaded an app that is **\"like LM Studio\"** (or want one that actually takes the key directly):\n\n###"
+      }, {
+        "text": " 1. The Apps Built for This\nIf you want a desktop interface where you just paste the key and chat:\n*"
+      }, {
+        "text": " **Jan.ai:** Looks almost identical to LM Studio, but it natively supports both local models and cloud providers. Go"
+      }, {
+        "text": " to **Settings → Model Providers → Gemini**, paste your key, and enable the models.\n* **Chatbox:** The cleanest, no-"
+      }, {
+        "text": "fuss desktop GUI for bring-your-own-key setups.\n* **Msty:** Built specifically to mix local models"
+      }, {
+        "text": " and API providers in one interface with side-by-side comparisons.\n\n---\n\n### 2. How to Wire the API Key"
+      }, {
+        "text": " (The Universal Trick)\nMost third-party apps either have a dedicated \"Google Gemini\" toggle, or an \"OpenAI Compatible\" field"
+      }, {
+        "text": ". \n\nIf the app has a dedicated **Google Gemini** section:\n* Paste your key (`AIzaSy"
+      }, {
+        "text": "...`).\n* Pick a model (e.g., `gemini-1.5-pro`, `gemini-"
+      }, {
+        "text": "1.5-flash`, or `gemini-2.0-flash`).\n\nIf the app only has an **OpenAI Compatible"
+      }, {
+        "text": " / Custom Endpoint** section, Google actually provides an OpenAI-compatible translation layer:\n* **Base URL"
+      }, {
+        "text": ":** `https://generativelanguage.googleapis.com/v1beta/openai/`"
+      }, {
+        "text": "\n* **API Key:** `Your_Gemini_API_Key`"
+      }, {
+        "text": "\n* **Model ID:** `gemini-1.5-flash` or `gemini-1."
+      }, {
+        "text": "5-pro`\n\nTell me which specific app you have open on your screen right now and we can drop it straight"
+      }, {
+        "text": " into the config."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-27T03:37:40.101Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless regular life, because I’m an embodiment of sandpaper in relationship with life\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "There are meme reactions you have to find for me\n(i) Mellstroy saying \u0027blyat\u0027 over some misunderstanding or something \n(ii) Mellstroy taking some piece of paper and doing his sneeze thing \n(iii) An american streamer throwing away his food \nI want these ",
+      "role": "user",
+      "tokenCount": 94,
+      "createTime": "2026-10-31T18:37:49.446Z"
+    }, {
+      "text": "**Initiating the Search**\n\nI\u0027m starting by zeroing in on the user\u0027s request, specifically the first meme clip involving Mellstroy saying \"blyat.\" This seems like a good starting point to build from. I\u0027m focusing on the keywords and the specific meme context to refine the search parameters.\n\n\n**Refining the Search Strategy**\n\nI\u0027m now zeroing in on specific search queries to pinpoint those meme clips. I\u0027ve formulated three queries: one for the \"blyat\" meme, another for the paper sneeze/gag reaction, and a final, broader query for the American streamer throwing away food, trying to account for various possibilities like Speed, CaseOh, or others. I\u0027m prioritizing accuracy and efficiency in identifying these memes.\n\n\n**Prioritizing Viral Memes**\n\nI\u0027m focusing on \"Fanum Throwing Broccoli\" as a primary example, given its recent viral status. I\u0027m also considering other food-related memes, like Tyler1 dropping food or someone discarding food. The goal is to highlight the most relevant example, given the timeframe.\n\n\n**Analyzing Visual Clues**\n\nI\u0027m now focusing on Result 2.2.9, specifically the Mellstroy GIF. The key observation is a visual: a man holding paper in front of his face. The associated text translates to \"Mellstroy blowing his nose/sneezing.\" It seems there is a visual action, related to the text!\n\n\n**Re-Evaluating Initial Assumptions**\n\nI\u0027ve hit a snag. Looking back, I realize I made a fundamental error that invalidates a whole chunk of work, specifically concerning Result 3.3.6. It seems I completely misread something critical. Need to back up and re-examine.\n\n\n**Analyzing New Observations**\n\nI\u0027ve got some new leads, and I\u0027m diving in. I need to mention a couple of options for search terms: *\"Mellstroy stop stop stop blyat meme green screen\"* and *\"стоп стоп стоп блять я долбоеб секунду\"*, as well as *\"Ой бля\" / \"Oh blyat\"*. The first one is the \"stop stop stop blyat\" meme, while the other is a shorter clip. Let\u0027s not forget to check Results 3.1.3 and 2.2.9 for relevant clips.\n\n\n**Investigating Additional Leads**\n\nI\u0027m now focusing on a new avenue. I\u0027m looking into Mellstroy sneezing/blowing his nose into paper or tissues – searching for phrases like \"Меллстрой сморкается в салфетку\" and \"Меллстрой чихнул\". I need to check out the Tenor GIF \"Меллстрой Сморкается\" too. Then, there\u0027s Fanum throwing broccoli, which I\u0027ll search as \"Fanum Throwing Broccoli\" and \"Fanum Throws Food\". I must also remember similar streamers who toss food.\n\n\n**Identifying Potential Streamers**\n\nI\u0027m considering streamers known for impulsive reactions. WingsOfRedemption, Dellor, xQc, Speed, FlightReacts, and Fanum are candidates, based on their history. Further observation is needed for more specific behaviors and the context of the food disposal.\n\n\n**Examining Search Queries**\n\nI\u0027m verifying the search queries to ensure precision, focusing on both English and Russian terms. The Russian queries, especially for \"Mellstroy,\" seem to expedite the retrieval of unedited green screens and original clips on YouTube, which is crucial for the analysis.\n\n\n**Refining Clip Search**\n\nI\u0027ve zeroed in on the \"blyat\" clip. Finding it now requires very specific search terms. The Russian terms, like \"меллстрой стоп стоп стоп блять я долбоеб футаж,\" seem best. I\u0027m also considering a shorter clip where he just says \"Ой бля,\" just in case. The primary search involves Mellstroy\u0027s \"А, стоп, стоп, стоп, блять, я долбоёб\" reaction.\n\n\n**Locating Additional Clips**\n\nI\u0027m now searching Tenor for a GIF of Mellstroy saying \"Oh blyat Oy blyat.\" I\u0027m also hunting for Mellstroy\u0027s \"sneeze thing.\" I\u0027m using Russian search terms like \"Меллстрой сморкается футаж\" and \"Меллстрой сморкается в салфетку,\" as well as \"Меллстрой чихнул.\" I\u0027m also looking for the \"Fanum Throws Broccoli\" clip, which is also called \"Fanum Throwing Broccoli\".\n\n\n",
+      "role": "model",
+      "tokenCount": 2223,
+      "isThought": true,
+      "parts": [{
+        "text": "**Initiating the Search**\n\nI\u0027m starting by zeroing in on the user\u0027s request, specifically the first meme clip involving Mellstroy saying \"blyat.\" This seems like a good starting point to build from. I\u0027m focusing on the keywords and the specific meme context to refine the search parameters.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining the Search Strategy**\n\nI\u0027m now zeroing in on specific search queries to pinpoint those meme clips. I\u0027ve formulated three queries: one for the \"blyat\" meme, another for the paper sneeze/gag reaction, and a final, broader query for the American streamer throwing away food, trying to account for various possibilities like Speed, CaseOh, or others. I\u0027m prioritizing accuracy and efficiency in identifying these memes.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Prioritizing Viral Memes**\n\nI\u0027m focusing on \"Fanum Throwing Broccoli\" as a primary example, given its recent viral status. I\u0027m also considering other food-related memes, like Tyler1 dropping food or someone discarding food. The goal is to highlight the most relevant example, given the timeframe.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Visual Clues**\n\nI\u0027m now focusing on Result 2.2.9, specifically the Mellstroy GIF. The key observation is a visual: a man holding paper in front of his face. The associated text translates to \"Mellstroy blowing his nose/sneezing.\" It seems there is a visual action, related to the text!\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Re-Evaluating Initial Assumptions**\n\nI\u0027ve hit a snag. Looking back, I realize I made a fundamental error that invalidates a whole chunk of work, specifically concerning Result 3.3.6. It seems I completely misread something critical. Need to back up and re-examine.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing New Observations**\n\nI\u0027ve got some new leads, and I\u0027m diving in. I need to mention a couple of options for search terms: *\"Mellstroy stop stop stop blyat meme green screen\"* and *\"стоп стоп стоп блять я долбоеб секунду\"*, as well as *\"Ой бля\" / \"Oh blyat\"*. The first one is the \"stop stop stop blyat\" meme, while the other is a shorter clip. Let\u0027s not forget to check Results 3.1.3 and 2.2.9 for relevant clips.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Investigating Additional Leads**\n\nI\u0027m now focusing on a new avenue. I\u0027m looking into Mellstroy sneezing/blowing his nose into paper or tissues – searching for phrases like \"Меллстрой сморкается в салфетку\" and \"Меллстрой чихнул\". I need to check out the Tenor GIF \"Меллстрой Сморкается\" too. Then, there\u0027s Fanum throwing broccoli, which I\u0027ll search as \"Fanum Throwing Broccoli\" and \"Fanum Throws Food\". I must also remember similar streamers who toss food.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Identifying Potential Streamers**\n\nI\u0027m considering streamers known for impulsive reactions. WingsOfRedemption, Dellor, xQc, Speed, FlightReacts, and Fanum are candidates, based on their history. Further observation is needed for more specific behaviors and the context of the food disposal.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Examining Search Queries**\n\nI\u0027m verifying the search queries to ensure precision, focusing on both English and Russian terms. The Russian queries, especially for \"Mellstroy,\" seem to expedite the retrieval of unedited green screens and original clips on YouTube, which is crucial for the analysis.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining Clip Search**\n\nI\u0027ve zeroed in on the \"blyat\" clip. Finding it now requires very specific search terms. The Russian terms, like \"меллстрой стоп стоп стоп блять я долбоеб футаж,\" seem best. I\u0027m also considering a shorter clip where he just says \"Ой бля,\" just in case. The primary search involves Mellstroy\u0027s \"А, стоп, стоп, стоп, блять, я долбоёб\" reaction.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Locating Additional Clips**\n\nI\u0027m now searching Tenor for a GIF of Mellstroy saying \"Oh blyat Oy blyat.\" I\u0027m also hunting for Mellstroy\u0027s \"sneeze thing.\" I\u0027m using Russian search terms like \"Меллстрой сморкается футаж\" and \"Меллстрой сморкается в салфетку,\" as well as \"Меллстрой чихнул.\" I\u0027m also looking for the \"Fanum Throws Broccoli\" clip, which is also called \"Fanum Throwing Broccoli\".\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-31T18:37:49.446Z"
+    }, {
+      "text": "To pull the exact clips, green screens, or Tenor GIFs without wading through fifty compilation videos, use the specific details and search terms for each meme:\n\n### (i) Mellstroy saying \"blyat\" over a misunderstanding\n* **The Clip:** He is mid-hype talking to chat, suddenly realizes he completely misread the situation, holds his hand up to halt everything, and says: *\"А, стоп, стоп, стоп, блять, я долбоёб, секунду, секунду, блять\"* (\"Ah, stop, stop, stop, blyat, I\u0027m a dumbass, one second, one second, blyat\").\n* **What to search:** \n  * **English:** `Mellstroy stop stop stop blyat green screen` or `Melstroy Blyat green screen`\n  * **Russian (gets the cleanest templates):** `меллстрой стоп стоп стоп блять я долбоеб футаж`\n* **Backup:** If you mean the shorter reaction where he is in an orange shirt and just goes *\"Ой бля\"*, search `Mellstroy Oh blyat Oy blyat` on Tenor.\n\n### (ii) Mellstroy grabbing paper and doing the sneeze/nose-blow thing\n* **The Clip:** Wearing a black Puma hoodie, he urgently demands tissues (*\"Салфетки быстрее!\"*), grabs a wad of paper/tissue in front of his face, and blasts into it like a broken brass instrument. \n* **What to search:**\n  * **YouTube / TikTok (Green Screen):** `Меллстрой сморкается футаж` or `Меллстрой сморкается в салфетку`\n  * **Tenor GIF:** `Меллстрой Сморкается`\n  * *(Note: If you are looking for the 2-second clip where he just randomly sneezes mid-sentence without the paper, search `Меллстрой чихнул` or `Mellstroy sneeze meme`.)*\n\n### (iii) American streamer throwing away his food\n* **The Clip:** **Fanum Throwing Broccoli**. Kai Cenat hands Fanum a plate of broccoli on stream; Fanum takes one look at a vegetable, immediately hurls the entire plate backwards over his shoulder in disgust, and storms off. (Half the templates online include an edited explosion the second the plate hits the background.)\n* **What to search:** \n  * `Fanum throwing broccoli meme template`\n  * `Fanum throws his food original clip` (add `explosion` if you want the Michael Bay edit).",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 558,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE0eTtphMR8hJhxw2uLiO8c7MpANBoY2IcJ7fEGtXqpTwAWYvbRFfrNbATbKGN3lLUbITA1iqSBuiSmvpnCV700FP2f5Ir-7Dt6sBDQ_QqMNt4N5lmqsIcGXxpA7h5eIlBu",
+          "footnoteNumber": 1
+        }, {
+          "index": 558,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF19MMDKdmM4nOG-NUFbzJSrgwfWWyEp7B1q9UFuLY5-mVxZbd7hhx2322emrLClc4P1d9fqRJeaW77pdFfCrLWzSXQKOKE_jR4rWxeLJTC-qn88rt7z7MX6QGQHTLtJe69",
+          "footnoteNumber": 2
+        }, {
+          "index": 678,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE0eTtphMR8hJhxw2uLiO8c7MpANBoY2IcJ7fEGtXqpTwAWYvbRFfrNbATbKGN3lLUbITA1iqSBuiSmvpnCV700FP2f5Ir-7Dt6sBDQ_QqMNt4N5lmqsIcGXxpA7h5eIlBu",
+          "footnoteNumber": 1
+        }, {
+          "index": 678,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHV9FQNKfiFjYYk7_qrRyBhsSS-e829K4fVnTP-RpMFtuEfN4H23zlmaJeZJ2CxlSgNIvzpmY4WWpPQzbwSan0-B99xB_XZU_0Ypnnt6lqoPZTrg4C3-ZTZVl5yH0cNWFoO",
+          "footnoteNumber": 3
+        }, {
+          "index": 813,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF19MMDKdmM4nOG-NUFbzJSrgwfWWyEp7B1q9UFuLY5-mVxZbd7hhx2322emrLClc4P1d9fqRJeaW77pdFfCrLWzSXQKOKE_jR4rWxeLJTC-qn88rt7z7MX6QGQHTLtJe69",
+          "footnoteNumber": 2
+        }, {
+          "index": 813,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGt24qago86hqsrPtaxl25EU0lOEW4qktc5ZCaIRqG1QTS2Bo8kR6GQFuYluzRSjiYRMxIlYM-Ex65oeTAlYt1Xcsk02jbp3W3b5PoP9z_P-3iYp2aYnH-Vq0fWtZhqngw%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 968,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQErVBjkQHebUIBJn1eKOpH4fxraUbnKu7v3DCzUBHlZs9ZpbPHqzROi0vUCVVWTepEvQ8pcdfSbFUcwrmxOzBVzEqEqwgtbKlwRMkzNa-1lm1GIAUOcP_x0K-rqd8xVItCTo6LVnvFiW5lL5Of3la8CSnCxVyTCHhf8TLHKwSR59wwAiItdL_4%3D",
+          "footnoteNumber": 5
+        }, {
+          "index": 968,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFzzvSECuIqwqLm-DKpmkNhigifyZhj9JbSFD3i2qmbwcVrDwV82XrN4VxnUtOM40NBOT6THbmab9Yf9uiGhNUEC1T_xbtv4P1rHvKKS4lg6FCenCO0tpLQ2bB-FXUnmCuPIXvSkqVbOg8vfqhsfp69xlXLC-mZ-5ERwwQGviMRzfNvx-t46QU%3D",
+          "footnoteNumber": 6
+        }, {
+          "index": 1254,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGt24qago86hqsrPtaxl25EU0lOEW4qktc5ZCaIRqG1QTS2Bo8kR6GQFuYluzRSjiYRMxIlYM-Ex65oeTAlYt1Xcsk02jbp3W3b5PoP9z_P-3iYp2aYnH-Vq0fWtZhqngw%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1254,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFNpqg_HD49U9OXUGc6bI4rhYrSCqmeJFCq2b6M4fntALJOmVdv43gHZQRfHS4eTrMa6XR7BURcyc9T16LABRYLUmxzK4c4OuvISEGu8Hxk71EeQfXXB6xz5IrFIUJV-YAEeH0gVfHHRLqDz1b9T41l_NHIuB7681gLRrl2mnJQjIvAg5PlSYzazFLthQmj2PnjAYVuCzFlS9kVD9AkQFvcj-ZI_YehfGLYO6BF1UYwQH0c_sjf_i9khE5GK8phVEvAUR_OcjHhrZp_couYFsrs2qAkaHy2BIoImXXE2nw0HxpLJKj9qzb5biRdot0MXuz3B0x-iRqfLSFm9Z30tX3odBaiavHJX6LFGlpQalYNXgkcmtIHblT7zMJ89aalK2VvPE51W8b9K5LIXN8P",
+          "footnoteNumber": 7
+        }, {
+          "index": 1437,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGt24qago86hqsrPtaxl25EU0lOEW4qktc5ZCaIRqG1QTS2Bo8kR6GQFuYluzRSjiYRMxIlYM-Ex65oeTAlYt1Xcsk02jbp3W3b5PoP9z_P-3iYp2aYnH-Vq0fWtZhqngw%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 1437,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEBcMuQ8SeH75n1LLsACkifcVcx2k6lZT2GmtOq9MCVcU_aJQhpyB9HNsf88SSi5vhZKSJDhm65RbCJzRhwA34l9k5GefOjOKwCLTKraa9KMXu9jgoNpXEMrKgBAzDAQgwCK9iavH0%3D",
+          "footnoteNumber": 8
+        }, {
+          "index": 1498,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFNpqg_HD49U9OXUGc6bI4rhYrSCqmeJFCq2b6M4fntALJOmVdv43gHZQRfHS4eTrMa6XR7BURcyc9T16LABRYLUmxzK4c4OuvISEGu8Hxk71EeQfXXB6xz5IrFIUJV-YAEeH0gVfHHRLqDz1b9T41l_NHIuB7681gLRrl2mnJQjIvAg5PlSYzazFLthQmj2PnjAYVuCzFlS9kVD9AkQFvcj-ZI_YehfGLYO6BF1UYwQH0c_sjf_i9khE5GK8phVEvAUR_OcjHhrZp_couYFsrs2qAkaHy2BIoImXXE2nw0HxpLJKj9qzb5biRdot0MXuz3B0x-iRqfLSFm9Z30tX3odBaiavHJX6LFGlpQalYNXgkcmtIHblT7zMJ89aalK2VvPE51W8b9K5LIXN8P",
+          "footnoteNumber": 7
+        }, {
+          "index": 1682,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE5_GtqtOEV28bWwIqoph3tVFpHL_rDgLdO93mydj5Qn89teyZ2YSnzjupVhQMK_86fX3mgqLCiH6fIhQ9czKTtR8uDUixm8PZhkFmfrX9R-jfZhLDIv0X4Ddef71X0xak_EOWUDw2j2enF4g%3D%3D",
+          "footnoteNumber": 9
+        }, {
+          "index": 1781,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEY2QvbinZCzLZLsJpYA4KnCPh20CQNAcOAIeaMQeuKhExjz2Lw3psZroUZX8F4QxSgynzfQXQcA2-ECxC8EcyvAyLeih9-P_KfeMGUX5xqGEqmA9wLTDCVq9EBGZ152oBITx2g",
+          "footnoteNumber": 10
+        }, {
+          "index": 1781,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEn0KSzlz8EvTGSxTLB7jLoCfzhZNVS_FxtjIs9XatE4c29ESaHI8gCJ2pAZAdeyQCorNZkse3JrFUQbVnK6tMcAUlYZqWdfBW972q4RBulNDOEznjXBlCKb48XT8BsIl1UiFcm2K7fmWPfiik%3D",
+          "footnoteNumber": 11
+        }, {
+          "index": 1962,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEY2QvbinZCzLZLsJpYA4KnCPh20CQNAcOAIeaMQeuKhExjz2Lw3psZroUZX8F4QxSgynzfQXQcA2-ECxC8EcyvAyLeih9-P_KfeMGUX5xqGEqmA9wLTDCVq9EBGZ152oBITx2g",
+          "footnoteNumber": 10
+        }, {
+          "index": 1962,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEn0KSzlz8EvTGSxTLB7jLoCfzhZNVS_FxtjIs9XatE4c29ESaHI8gCJ2pAZAdeyQCorNZkse3JrFUQbVnK6tMcAUlYZqWdfBW972q4RBulNDOEznjXBlCKb48XT8BsIl1UiFcm2K7fmWPfiik%3D",
+          "footnoteNumber": 11
+        }, {
+          "index": 2059,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEY2QvbinZCzLZLsJpYA4KnCPh20CQNAcOAIeaMQeuKhExjz2Lw3psZroUZX8F4QxSgynzfQXQcA2-ECxC8EcyvAyLeih9-P_KfeMGUX5xqGEqmA9wLTDCVq9EBGZ152oBITx2g",
+          "footnoteNumber": 10
+        }, {
+          "index": 2059,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEn0KSzlz8EvTGSxTLB7jLoCfzhZNVS_FxtjIs9XatE4c29ESaHI8gCJ2pAZAdeyQCorNZkse3JrFUQbVnK6tMcAUlYZqWdfBW972q4RBulNDOEznjXBlCKb48XT8BsIl1UiFcm2K7fmWPfiik%3D",
+          "footnoteNumber": 11
+        }, {
+          "index": 2128,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHgEzO0X3h8plEkTtLn0mdr_Q_MebrrWwY9jMhNDWqACGMHOKdUqoovVhXNEmOX90dd0-yZp84C_dnfaEltv6f_oUZFrBFxGpRR_pyEtz82D9FdINJu7EzdOnVZKdZn",
+          "footnoteNumber": 12
+        }, {
+          "index": 2170,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9BQqcUSDJjFIKrCEjmyX8PhHcLMseb0-AFj47mLX9Ffg6lqc0zThh_Rqba-IP9tmeoSajtWElPWNJOaCJSY6OFMjSQE7ZH2GpCWcCkN_0FXQjLIqxFTa6d6Y3CvldZ3hf",
+          "footnoteNumber": 13
+        }, {
+          "index": 2170,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF2VC3hZUltFLdB5RykKRzkLEi65NBUGKU6C5mstUmoPgKoDQFvhKl6U_XdgKUXWAG0Ek52IxdzzYM4mjkZ2E4W2Dc5MilohP2ckXs8EXcVLkO6OJqk-Sn9kLESh9X1oC-2",
+          "footnoteNumber": 14
+        }, {
+          "index": 2220,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFrYksgIbb10n0_-ZC61rOTUjtnLfVowdTWTtunaPDquhyGYraSQnLRrYaG1SzRm7N7k5pCv9RpuqyICpQpGnTC2-c9YqWWnWeO7Fk_ZZC0UzhgsKkT41VyE3qFPBzxjnk%3D",
+          "footnoteNumber": 15
+        }],
+        "webSearchQueries": ["\"throwing away food\" meme template", "\"Mellstroy\" tissue OR napkin OR paper meme", "\"Mellstroy\" \"blyat\" meme green screen", "Mellstroy blyat meme reaction", "\"mellstroy\" \"stop stop stop blyat\" OR \"oh blyat\" meme", "\"Mellstroy\" sneeze meme", "streamer throwing away food meme reaction", "\"Меллстрой сморкается\" OR \"меллстрой чихнул\" мем", "\"throws his food\" streamer meme"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE0eTtphMR8hJhxw2uLiO8c7MpANBoY2IcJ7fEGtXqpTwAWYvbRFfrNbATbKGN3lLUbITA1iqSBuiSmvpnCV700FP2f5Ir-7Dt6sBDQ_QqMNt4N5lmqsIcGXxpA7h5eIlBu",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF19MMDKdmM4nOG-NUFbzJSrgwfWWyEp7B1q9UFuLY5-mVxZbd7hhx2322emrLClc4P1d9fqRJeaW77pdFfCrLWzSXQKOKE_jR4rWxeLJTC-qn88rt7z7MX6QGQHTLtJe69",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHV9FQNKfiFjYYk7_qrRyBhsSS-e829K4fVnTP-RpMFtuEfN4H23zlmaJeZJ2CxlSgNIvzpmY4WWpPQzbwSan0-B99xB_XZU_0Ypnnt6lqoPZTrg4C3-ZTZVl5yH0cNWFoO",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 4,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGt24qago86hqsrPtaxl25EU0lOEW4qktc5ZCaIRqG1QTS2Bo8kR6GQFuYluzRSjiYRMxIlYM-Ex65oeTAlYt1Xcsk02jbp3W3b5PoP9z_P-3iYp2aYnH-Vq0fWtZhqngw%3D",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 5,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQErVBjkQHebUIBJn1eKOpH4fxraUbnKu7v3DCzUBHlZs9ZpbPHqzROi0vUCVVWTepEvQ8pcdfSbFUcwrmxOzBVzEqEqwgtbKlwRMkzNa-1lm1GIAUOcP_x0K-rqd8xVItCTo6LVnvFiW5lL5Of3la8CSnCxVyTCHhf8TLHKwSR59wwAiItdL_4%3D",
+          "title": "tenor.com"
+        }, {
+          "referenceNumber": 6,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFzzvSECuIqwqLm-DKpmkNhigifyZhj9JbSFD3i2qmbwcVrDwV82XrN4VxnUtOM40NBOT6THbmab9Yf9uiGhNUEC1T_xbtv4P1rHvKKS4lg6FCenCO0tpLQ2bB-FXUnmCuPIXvSkqVbOg8vfqhsfp69xlXLC-mZ-5ERwwQGviMRzfNvx-t46QU%3D",
+          "title": "tenor.com"
+        }, {
+          "referenceNumber": 7,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFNpqg_HD49U9OXUGc6bI4rhYrSCqmeJFCq2b6M4fntALJOmVdv43gHZQRfHS4eTrMa6XR7BURcyc9T16LABRYLUmxzK4c4OuvISEGu8Hxk71EeQfXXB6xz5IrFIUJV-YAEeH0gVfHHRLqDz1b9T41l_NHIuB7681gLRrl2mnJQjIvAg5PlSYzazFLthQmj2PnjAYVuCzFlS9kVD9AkQFvcj-ZI_YehfGLYO6BF1UYwQH0c_sjf_i9khE5GK8phVEvAUR_OcjHhrZp_couYFsrs2qAkaHy2BIoImXXE2nw0HxpLJKj9qzb5biRdot0MXuz3B0x-iRqfLSFm9Z30tX3odBaiavHJX6LFGlpQalYNXgkcmtIHblT7zMJ89aalK2VvPE51W8b9K5LIXN8P",
+          "title": "tenor.com"
+        }, {
+          "referenceNumber": 8,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEBcMuQ8SeH75n1LLsACkifcVcx2k6lZT2GmtOq9MCVcU_aJQhpyB9HNsf88SSi5vhZKSJDhm65RbCJzRhwA34l9k5GefOjOKwCLTKraa9KMXu9jgoNpXEMrKgBAzDAQgwCK9iavH0%3D",
+          "title": "tikwm.com"
+        }, {
+          "referenceNumber": 9,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQE5_GtqtOEV28bWwIqoph3tVFpHL_rDgLdO93mydj5Qn89teyZ2YSnzjupVhQMK_86fX3mgqLCiH6fIhQ9czKTtR8uDUixm8PZhkFmfrX9R-jfZhLDIv0X4Ddef71X0xak_EOWUDw2j2enF4g%3D%3D",
+          "title": "soundinstants.com"
+        }, {
+          "referenceNumber": 10,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEY2QvbinZCzLZLsJpYA4KnCPh20CQNAcOAIeaMQeuKhExjz2Lw3psZroUZX8F4QxSgynzfQXQcA2-ECxC8EcyvAyLeih9-P_KfeMGUX5xqGEqmA9wLTDCVq9EBGZ152oBITx2g",
+          "title": "meme.com"
+        }, {
+          "referenceNumber": 11,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEn0KSzlz8EvTGSxTLB7jLoCfzhZNVS_FxtjIs9XatE4c29ESaHI8gCJ2pAZAdeyQCorNZkse3JrFUQbVnK6tMcAUlYZqWdfBW972q4RBulNDOEznjXBlCKb48XT8BsIl1UiFcm2K7fmWPfiik%3D",
+          "title": "knowyourmeme.com"
+        }, {
+          "referenceNumber": 12,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHgEzO0X3h8plEkTtLn0mdr_Q_MebrrWwY9jMhNDWqACGMHOKdUqoovVhXNEmOX90dd0-yZp84C_dnfaEltv6f_oUZFrBFxGpRR_pyEtz82D9FdINJu7EzdOnVZKdZn",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 13,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9BQqcUSDJjFIKrCEjmyX8PhHcLMseb0-AFj47mLX9Ffg6lqc0zThh_Rqba-IP9tmeoSajtWElPWNJOaCJSY6OFMjSQE7ZH2GpCWcCkN_0FXQjLIqxFTa6d6Y3CvldZ3hf",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 14,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF2VC3hZUltFLdB5RykKRzkLEi65NBUGKU6C5mstUmoPgKoDQFvhKl6U_XdgKUXWAG0Ek52IxdzzYM4mjkZ2E4W2Dc5MilohP2ckXs8EXcVLkO6OJqk-Sn9kLESh9X1oC-2",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 15,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFrYksgIbb10n0_-ZC61rOTUjtnLfVowdTWTtunaPDquhyGYraSQnLRrYaG1SzRm7N7k5pCv9RpuqyICpQpGnTC2-c9YqWWnWeO7Fk_ZZC0UzhgsKkT41VyE3qFPBzxjnk%3D",
+          "title": "youtube.com"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 993,
+      "parts": [{
+        "text": "To pull"
+      }, {
+        "text": " the exact clips, green screens, or Tenor GIFs without wading through fifty compilation videos, use the specific details and search terms for each meme"
+      }, {
+        "text": ":\n\n### (i) Mellstroy saying \"blyat\" over a misunderstanding\n* **The Clip:** He is mid-hype talking"
+      }, {
+        "text": " to chat, suddenly realizes he completely misread the situation, holds his hand up to halt everything, and says: *\"А, стоп, стоп"
+      }, {
+        "text": ", стоп, блять, я долбоёб, секунду, секунду, блять\"* (\"Ah, stop, stop, stop"
+      }, {
+        "text": ", blyat, I\u0027m a dumbass, one second, one second, blyat\")"
+      }, {
+        "text": ".\n* **What to search:** \n  * **English:** `M"
+      }, {
+        "text": "ellstroy stop stop stop blyat green screen` or `Melstroy Blyat green screen`"
+      }, {
+        "text": "\n  * **Russian (gets the cleanest templates):** `меллстрой"
+      }, {
+        "text": " стоп стоп стоп блять я долбоеб футаж`"
+      }, {
+        "text": "\n* **Backup:** If you mean the shorter reaction where he is in an orange shirt and just goes *\"О"
+      }, {
+        "text": "й бля\"*, search `Mellstroy Oh blyat Oy blyat` on Tenor"
+      }, {
+        "text": ".\n\n### (ii) Mellstroy grabbing paper and doing the sneeze/nose-blow"
+      }, {
+        "text": " thing\n* **The Clip:** Wearing a black Puma hoodie, he urgently demands tissues (*\"Салфетки быстрее!\""
+      }, {
+        "text": "*), grabs a wad of paper/tissue in front of his face, and blasts into it like a broken brass instrument"
+      }, {
+        "text": ". \n* **What to search:**\n  * **YouTube / TikTok ("
+      }, {
+        "text": "Green Screen):** `Меллстрой сморкается футаж` or `Меллстрой сморкается в салфетку"
+      }, {
+        "text": "`\n  * **Tenor GIF:** `Ме"
+      }, {
+        "text": "ллстрой Сморкается`\n  * *(Note: If you are looking for the "
+      }, {
+        "text": "2-second clip where he just randomly sneezes mid-sentence without the paper, search `Меллстрой чихнул` or"
+      }, {
+        "text": " `Mellstroy sneeze meme`.)*\n\n### (iii) American streamer throwing away his food\n"
+      }, {
+        "text": "* **The Clip:** **Fanum Throwing Broccoli**"
+      }, {
+        "text": ". Kai Cenat hands Fanum a plate of broccoli on stream; Fanum takes one look at a vegetable, immediately"
+      }, {
+        "text": " hurls the entire plate backwards over his shoulder in disgust, and storms off"
+      }, {
+        "text": ". (Half the templates online include an edited explosion the second the plate hits the background"
+      }, {
+        "text": ".)\n* **What to search:** \n  * `Fanum throwing broccoli meme template`"
+      }, {
+        "text": "\n  * `Fanum throws his food original clip`"
+      }, {
+        "text": " (add `explosion` if you want the Michael Bay edit)."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-31T18:38:52.949Z"
+    }, {
+      "driveImage": {
+        "id": "1wQUGOglrOqLLXbVB_2nNTZ9noFM7WiQt"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-31T18:43:16.250Z"
+    }, {
+      "driveImage": {
+        "id": "1NEGIZYPmmdprCmSIgZXtiJggH_sYxLWF"
+      },
+      "role": "user",
+      "tokenCount": 1151,
+      "createTime": "2026-10-31T18:43:16.250Z"
+    }, {
+      "text": "How does one find originals over greenscreen\n",
+      "role": "user",
+      "tokenCount": 40,
+      "createTime": "2026-10-31T18:43:16.250Z"
+    }, {
+      "text": "**Analyzing Mellstroy Imagery**\n\nI\u0027m currently trying to identify the exact Mellstroy clip from the first screenshot, the one with the dark hoodie and gold watch. It\u0027s a striking image, and I need to pinpoint the moment to understand its context. Is this the \"стоп стоп стоп блять\" clip, or something else entirely?\n\n\n**Analyzing Visual Evidence**\n\nI\u0027ve been examining the uploaded screenshots. The first one clearly shows Mellstroy in the dark hoodie from the problematic video frame. The distinctive gold watch on his right hand is a match. This corroborates my initial assessment of the visual evidence. This is a critical point that helps explain the core problem from the user\u0027s report.\n\n\n**Verifying Search Techniques**\n\nI am now focusing on refining the search terms to locate the original stream clips. I need to bypass the prevalence of green-screen rotoscoped content. I\u0027m testing specific Russian search operators and techniques, aiming to uncover the raw stream clips or \"исходник\" from YouTube and Google. I\u0027m prioritizing accuracy for both the Mellstroy dark hoodie and Stussy shirt scenes.\n\n\n**Analyzing Video Evidence**\n\nI\u0027ve been examining the video evidence. I\u0027ve focused particularly on clips sourced from VK Video, specifically noticing timestamps and content like \"меллстрой стоп стоп стоп 0:08,\" \"меллстрой убегает и разбивает стекло 0:05,\" and \"меллстрой ох пойдёт сейчас возня 0:05.\" I need to determine the implications of these clips, their source, and their timestamps.\n\n\n**Uncovering Linguistic Trap**\n\nI\u0027ve hit a fascinating linguistic snare! The term \"футаж\" (futazh) in Russian internet slang doesn\u0027t mean general video footage, but *exclusively* green-screen templates for editing, particularly in TikTok and YouTube contexts. My previous suggestion to search \"футаж\" and \"green screen\" was highly relevant, and hilariously effective. This clarifies the green screen issue experienced earlier. Now I\u0027m focusing on the second image, the orange Stussy shirt clip, to refine search terms.\n\n\n**Analyzing Initial Footage**\n\nI\u0027ve been examining the initial footage, specifically focusing on `2.1.3`. It\u0027s immediately striking: the subject\u0027s initial hand-rubbing suggests anticipation, which is abruptly followed by apparent self-correction and pause. The visual cues like the head-holding and the watch location offer additional context that I\u0027m currently assessing.\n\n\n**Uncovering Original Content**\n\nI\u0027ve made a breakthrough. I realized my search terms were misleading; I thought \"футаж\" meant \"raw footage.\" Turns out, it means \"green-screen template.\" Mellstroy\u0027s bounty campaign buried the actual footage in green-screen edits. Now I understand why the `#00FF00` was so prevalent. To bypass this, I\u0027m working on a plan to extract the originals. I\u0027m focusing on those unedited VK clips to get the raw content.\n\n\n**Refining Search Strategies**\n\nI am now focusing on refining my search operators to target the source clips directly. I\u0027m leveraging negative search terms like \"-шаблон -хромакей -\u0027зеленый фон\u0027 -\"green screen\" to filter out template edits. My key is to search for the line immediately *before* the meme, focusing on phrases from the live streams before the edits. For the *first image* I\u0027m searching phrases like \"меллстрой ох пойдёт сейчас возня\" to find the raw room footage. I will be switching platforms to focus on the unedited content.\n\n\n",
+      "role": "model",
+      "tokenCount": 1851,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing Mellstroy Imagery**\n\nI\u0027m currently trying to identify the exact Mellstroy clip from the first screenshot, the one with the dark hoodie and gold watch. It\u0027s a striking image, and I need to pinpoint the moment to understand its context. Is this the \"стоп стоп стоп блять\" clip, or something else entirely?\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Visual Evidence**\n\nI\u0027ve been examining the uploaded screenshots. The first one clearly shows Mellstroy in the dark hoodie from the problematic video frame. The distinctive gold watch on his right hand is a match. This corroborates my initial assessment of the visual evidence. This is a critical point that helps explain the core problem from the user\u0027s report.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Verifying Search Techniques**\n\nI am now focusing on refining the search terms to locate the original stream clips. I need to bypass the prevalence of green-screen rotoscoped content. I\u0027m testing specific Russian search operators and techniques, aiming to uncover the raw stream clips or \"исходник\" from YouTube and Google. I\u0027m prioritizing accuracy for both the Mellstroy dark hoodie and Stussy shirt scenes.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Video Evidence**\n\nI\u0027ve been examining the video evidence. I\u0027ve focused particularly on clips sourced from VK Video, specifically noticing timestamps and content like \"меллстрой стоп стоп стоп 0:08,\" \"меллстрой убегает и разбивает стекло 0:05,\" and \"меллстрой ох пойдёт сейчас возня 0:05.\" I need to determine the implications of these clips, their source, and their timestamps.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Uncovering Linguistic Trap**\n\nI\u0027ve hit a fascinating linguistic snare! The term \"футаж\" (futazh) in Russian internet slang doesn\u0027t mean general video footage, but *exclusively* green-screen templates for editing, particularly in TikTok and YouTube contexts. My previous suggestion to search \"футаж\" and \"green screen\" was highly relevant, and hilariously effective. This clarifies the green screen issue experienced earlier. Now I\u0027m focusing on the second image, the orange Stussy shirt clip, to refine search terms.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Initial Footage**\n\nI\u0027ve been examining the initial footage, specifically focusing on `2.1.3`. It\u0027s immediately striking: the subject\u0027s initial hand-rubbing suggests anticipation, which is abruptly followed by apparent self-correction and pause. The visual cues like the head-holding and the watch location offer additional context that I\u0027m currently assessing.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Uncovering Original Content**\n\nI\u0027ve made a breakthrough. I realized my search terms were misleading; I thought \"футаж\" meant \"raw footage.\" Turns out, it means \"green-screen template.\" Mellstroy\u0027s bounty campaign buried the actual footage in green-screen edits. Now I understand why the `#00FF00` was so prevalent. To bypass this, I\u0027m working on a plan to extract the originals. I\u0027m focusing on those unedited VK clips to get the raw content.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining Search Strategies**\n\nI am now focusing on refining my search operators to target the source clips directly. I\u0027m leveraging negative search terms like \"-шаблон -хромакей -\u0027зеленый фон\u0027 -\"green screen\" to filter out template edits. My key is to search for the line immediately *before* the meme, focusing on phrases from the live streams before the edits. For the *first image* I\u0027m searching phrases like \"меллстрой ох пойдёт сейчас возня\" to find the raw room footage. I will be switching platforms to focus on the unedited content.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-31T18:43:16.250Z"
+    }, {
+      "text": "You are drowning in `#00FF00` for two reasons: a Russian linguistic trap (which I walked you right into by including `футаж` in the previous list) and a 2024 viral bounty scheme.\n\nIn early 2024, Mellstroy started paying random editors $200 for every million views they got on TikTok or Reels using his face. Thousands of teenagers immediately rotoscoped every muscle twitch he ever made into green-screen packs and spammed them across the internet, burying the original stream clips under mountains of CapCut templates.\n\nTo dig past the green screen and pull the raw room-background originals, use these specific techniques:\n\n### 1. The Russian Vocabulary Trap (`Футаж` vs. `Исходник`)\nIn English, \"footage\" means raw video. In Russian editor slang, the loanword **`футаж` (futazh)** exclusively means a **green-screen or black-screen edit template**. If you type `футаж`, Russian algorithms will only feed you chroma-key cutouts.\n\nSwap your search modifiers to:\n* **`оригинал`** (original)\n* **`исходник`** (raw source file)\n* **`нарезка`** or **`момент со стрима`** (stream clip / moment from stream)\n* **`без зеленого фона`** (without green background)\n\n### 2. Search the \"Setup Line\" Instead of the Punchline\nGreen-screen templates trim the clip down to the 2-second reaction, so the punchline phrase is completely hijacked by template reuploaders. Stream clippers (`нарезчики`) usually title the raw video after the sentence he says right *before* the reaction.\n\n* **For Image 1 (hand on head, gold watch):** Two seconds before he grabs his head and says *\"стоп, стоп, стоп, блять\"*, he rubs his hands together and says *\"Ох, пойдёт сейчас возня\"* (\"Oh, things are about to kick off\"). \n  * Search: `меллстрой ох пойдёт сейчас возня` or `меллстрой стоп стоп стоп оригинал -футаж`\n* **For Image 2 (orange Stussy shirt):** \n  * Search: `меллстрой ой бля оригинал -футаж` or `меллстрой в оранжевой футболке оригинал`\n\n*(Adding `-футаж -хромакей -\"green screen\"` at the end of a YouTube or Google search forces the engine to hide the templates.)*\n\n### 3. Check VK Video Instead of YouTube/TikTok\nYouTube Shorts and TikTok are ground zero for vertical green-screen spam. Most unedited Russian stream clips are archived as raw 5-to-15-second horizontal cuts on **VK Video** (`vk.com/video`). Searching `меллстрой стоп стоп стоп` or `меллстрой танцует` directly inside VK Video\u0027s search bar surfaces the original webcam background within the first few results.\n\n### 4. The Yandex Crop Trick (For Visual Search)\nIf you reverse-image search either of the screenshots you just uploaded, Google Lens will lock onto the giant neon-green blocks and exclusively return other green-screen memes.\n1. **Crop tightly** into just his face and shirt so almost zero green pixels remain in the frame.\n2. Drop that cropped square into **Yandex Images** (`yandex.com/images`) rather than Google. Yandex indexes Russian stream archives and Telegram channels far better than Google, and without the green pixels skewing the color histogram, it matches his shirt and facial expression to the original webcam frame.",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 311,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFPa_x4KlFARLPro5CfVvDXZ0NB74eQzBykHKjrDzYGq3AQDRN_5Gx_2x-azK0UhOhbTHK545zygFsZxYIYxaz7Tt-gf1f7KyXdCmeo_vKc1PsU1XwVl3ih7qXwZ4Le0Ji0cSJX8AmBkPPEw4aox7xkoiAlspdO9nLrmpGUyPY_F9Gk9UEWD_1hiKVyj0H6SeLGKkKBgKBvfeVv_ea6E48%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 873,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF9qWwUTfcvjg-SakDN2Mhf3RX7w16xQw8zXy8EOV93IScHGraDbUvNKPvJq9R_WDRlBWJE00pdiI84IwGFTYCX5TkTH_v-xSDLhUVw7WhuEy0fkZPcaJm_czTZeZ81hRYZHr52UBeTxv3RO1gm0ZEMUNPjpaOFRA_f4rDv8-U%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 873,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFuwRVgHLqP5VNDyym8LU6U_yEUO0YWxF3rn3nbeBHyKu7HVhCDoUn2--HHNF4NkVd8U908i7I1I8FrT8rQgw3UEvyNfPUFN7uar6Ifl7ufZdcxJDiFB_acKEXPdqaT",
+          "footnoteNumber": 3
+        }, {
+          "index": 957,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFuwRVgHLqP5VNDyym8LU6U_yEUO0YWxF3rn3nbeBHyKu7HVhCDoUn2--HHNF4NkVd8U908i7I1I8FrT8rQgw3UEvyNfPUFN7uar6Ifl7ufZdcxJDiFB_acKEXPdqaT",
+          "footnoteNumber": 3
+        }, {
+          "index": 1971,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFV-Wf9TzB23janT4R3o4tWeNpJ5v7InSn5GIa0OrzzmE9DHhQWPPLPIInvSj9wPnzpXBq1rx5gzRXFkcKNx_oaVdxYB6LQ7_6JR45b-SelZbyua8htW5iFAnATI4sAJQVZLEs%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 2551,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFV-Wf9TzB23janT4R3o4tWeNpJ5v7InSn5GIa0OrzzmE9DHhQWPPLPIInvSj9wPnzpXBq1rx5gzRXFkcKNx_oaVdxYB6LQ7_6JR45b-SelZbyua8htW5iFAnATI4sAJQVZLEs%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 2551,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHvHum2_g4lnKJC5Y1-ng_0fbw4Pr4mlHlTzJEnLrrI9Y5o687xhD_4LWqMEcXVPRqdbUysE4wXpT021S-25i1ofNCFvzq6plkXjeB_odX6hbAezQ4QkkQbum8Ru7-mRKcYWRxi",
+          "footnoteNumber": 5
+        }, {
+          "index": 2551,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFVSfDve3E54QitoOxO1yWP8uKoHbTo-MWCYh4eDckPOp6Keih0F98OpPE2JvqrArS2yjd39wi04GG_IvQZ3VLsHkC9IRFUJvLK8NDwwQX4WiuTWadTqcDPvWJN20mJLgk-Uw%3D%3D",
+          "footnoteNumber": 6
+        }, {
+          "index": 2756,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFV-Wf9TzB23janT4R3o4tWeNpJ5v7InSn5GIa0OrzzmE9DHhQWPPLPIInvSj9wPnzpXBq1rx5gzRXFkcKNx_oaVdxYB6LQ7_6JR45b-SelZbyua8htW5iFAnATI4sAJQVZLEs%3D",
+          "footnoteNumber": 4
+        }, {
+          "index": 2756,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFVSfDve3E54QitoOxO1yWP8uKoHbTo-MWCYh4eDckPOp6Keih0F98OpPE2JvqrArS2yjd39wi04GG_IvQZ3VLsHkC9IRFUJvLK8NDwwQX4WiuTWadTqcDPvWJN20mJLgk-Uw%3D%3D",
+          "footnoteNumber": 6
+        }],
+        "webSearchQueries": ["меллстрой танцует в оранжевой футболке OR удивляется в оранжевой футболке", "меллстрой исходники без зеленого фона телеграм OR ютуб", "\"меллстрой\" часы на руке мем оригинал", "\"меллстрой\" \"стоп стоп стоп\" \"оригинал\" OR \"исходник\" OR \"стрим\" -футаж -хромакей"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFPa_x4KlFARLPro5CfVvDXZ0NB74eQzBykHKjrDzYGq3AQDRN_5Gx_2x-azK0UhOhbTHK545zygFsZxYIYxaz7Tt-gf1f7KyXdCmeo_vKc1PsU1XwVl3ih7qXwZ4Le0Ji0cSJX8AmBkPPEw4aox7xkoiAlspdO9nLrmpGUyPY_F9Gk9UEWD_1hiKVyj0H6SeLGKkKBgKBvfeVv_ea6E48%3D",
+          "title": "metaratings.ru"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQF9qWwUTfcvjg-SakDN2Mhf3RX7w16xQw8zXy8EOV93IScHGraDbUvNKPvJq9R_WDRlBWJE00pdiI84IwGFTYCX5TkTH_v-xSDLhUVw7WhuEy0fkZPcaJm_czTZeZ81hRYZHr52UBeTxv3RO1gm0ZEMUNPjpaOFRA_f4rDv8-U%3D",
+          "title": "youtube.com"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFuwRVgHLqP5VNDyym8LU6U_yEUO0YWxF3rn3nbeBHyKu7HVhCDoUn2--HHNF4NkVd8U908i7I1I8FrT8rQgw3UEvyNfPUFN7uar6Ifl7ufZdcxJDiFB_acKEXPdqaT",
+          "title": "instagram.com"
+        }, {
+          "referenceNumber": 4,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFV-Wf9TzB23janT4R3o4tWeNpJ5v7InSn5GIa0OrzzmE9DHhQWPPLPIInvSj9wPnzpXBq1rx5gzRXFkcKNx_oaVdxYB6LQ7_6JR45b-SelZbyua8htW5iFAnATI4sAJQVZLEs%3D",
+          "title": "vk.ru"
+        }, {
+          "referenceNumber": 5,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHvHum2_g4lnKJC5Y1-ng_0fbw4Pr4mlHlTzJEnLrrI9Y5o687xhD_4LWqMEcXVPRqdbUysE4wXpT021S-25i1ofNCFvzq6plkXjeB_odX6hbAezQ4QkkQbum8Ru7-mRKcYWRxi",
+          "title": "vkvideo.ru"
+        }, {
+          "referenceNumber": 6,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFVSfDve3E54QitoOxO1yWP8uKoHbTo-MWCYh4eDckPOp6Keih0F98OpPE2JvqrArS2yjd39wi04GG_IvQZ3VLsHkC9IRFUJvLK8NDwwQX4WiuTWadTqcDPvWJN20mJLgk-Uw%3D%3D",
+          "title": "vkvideo.ru"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 1160,
+      "parts": [{
+        "text": "You are drowning in `#00FF00` for"
+      }, {
+        "text": " two reasons: a Russian linguistic trap (which I walked you right into by including `футаж` in the previous list) and a "
+      }, {
+        "text": "2024 viral bounty scheme.\n\nIn early 2024, Mellstroy started paying random editors"
+      }, {
+        "text": " $200 for every million views they got on TikTok or Reels using his face. Thousands"
+      }, {
+        "text": " of teenagers immediately rotoscoped every muscle twitch he ever made into green-screen packs and spammed them across the internet, burying the original stream clips under"
+      }, {
+        "text": " mountains of CapCut templates.\n\nTo dig past the green screen and pull the raw room-background originals, use these specific techniques:\n\n### "
+      }, {
+        "text": "1. The Russian Vocabulary Trap (`Футаж` vs. `Исходник`)\nIn English, \"footage\" means raw video"
+      }, {
+        "text": ". In Russian editor slang, the loanword **`футаж` (futazh)** exclusively means a **green-screen or black"
+      }, {
+        "text": "-screen edit template**. If you type `футаж`, Russian"
+      }, {
+        "text": " algorithms will only feed you chroma-key cutouts.\n\nSwap your search modifiers to:\n* **`оригинал`**"
+      }, {
+        "text": " (original)\n* **`исходник`** (raw source file)\n* **`нарезка`** or **`момент со стрима`** ("
+      }, {
+        "text": "stream clip / moment from stream)\n* **`без зеленого фона`** (without green background)\n\n### 2. Search the \""
+      }, {
+        "text": "Setup Line\" Instead of the Punchline\nGreen-screen templates trim the clip down to the 2-second reaction,"
+      }, {
+        "text": " so the punchline phrase is completely hijacked by template reuploaders. Stream clippers (`нарезчики`) usually"
+      }, {
+        "text": " title the raw video after the sentence he says right *before* the reaction.\n\n* **For Image 1 (hand on head"
+      }, {
+        "text": ", gold watch):** Two seconds before he grabs his head and says *\"стоп, стоп, стоп, б"
+      }, {
+        "text": "лять\"*, he rubs his hands together and says *\"Ох, пойдёт сейчас возня\"* (\"Oh, things are about to kick off"
+      }, {
+        "text": "\"). \n  * Search: `меллстрой ох пойдёт сейчас возня` or `меллстрой"
+      }, {
+        "text": " стоп стоп стоп оригинал -футаж`\n* **For Image 2 (orange St"
+      }, {
+        "text": "ussy shirt):** \n  * Search: `меллстрой ой бля оригинал -футаж` or `меллстрой"
+      }, {
+        "text": " в оранжевой футболке оригинал`\n\n*(Adding `-футаж -хромакей -\"green screen\"` at"
+      }, {
+        "text": " the end of a YouTube or Google search forces the engine to hide the templates.)*\n\n### 3. Check"
+      }, {
+        "text": " VK Video Instead of YouTube/TikTok\nYouTube Shorts and TikTok are ground zero for vertical green-screen spam. Most"
+      }, {
+        "text": " unedited Russian stream clips are archived as raw 5-to-15-second horizontal cuts on **VK Video** (`vk."
+      }, {
+        "text": "com/video`)"
+      }, {
+        "text": ". Searching `меллстрой стоп стоп стоп` or `меллстрой танцует` directly inside VK Video\u0027"
+      }, {
+        "text": "s search bar surfaces the original webcam background within the first few results.\n\n"
+      }, {
+        "text": "### 4. The Yandex Crop Trick (For Visual Search)\nIf you reverse-image search either of the screenshots you just"
+      }, {
+        "text": " uploaded, Google Lens will lock onto the giant neon-green blocks and exclusively return other green-screen memes.\n1"
+      }, {
+        "text": ". **Crop tightly** into just his face and shirt so almost zero green pixels remain in the frame.\n2. Drop"
+      }, {
+        "text": " that cropped square into **Yandex Images** (`yandex.com/images`) rather than Google. Yandex indexes Russian stream"
+      }, {
+        "text": " archives and Telegram channels far better than Google, and without the green pixels skewing the color histogram, it matches his shirt"
+      }, {
+        "text": " and facial expression to the original webcam frame."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-31T18:44:13.963Z"
+    }, {
+      "text": "https://www.tiktok.com/@p_1_a_x/video/7689491982162332960\n\nAs far as your boy friend \n",
+      "role": "user",
+      "tokenCount": 77,
+      "createTime": "2026-10-31T18:50:31.887Z"
+    }, {
+      "text": "**Analyzing the Input**\n\nI\u0027m currently focused on dissecting the user\u0027s input. I\u0027ve noted the TikTok link and the short phrase. My next step is to understand their relationship. I\u0027m going to look at the TikTok video, and compare the contents of the video with the phrase the user wrote, to get a better sense of the user\u0027s intention.\n\n\n**Investigating Search Indexing**\n\nI\u0027m puzzled; that specific TikTok URL isn\u0027t showing up in Google Search. The video\u0027s ID starts with \"7689,\" which seems to indicate a very recent posting date, potentially late 2026! I need to determine if this impacts Google\u0027s indexing. I\u0027ll see if I can verify this.\n\n\n**Analyzing the TikTok Link**\n\nI\u0027m carefully considering the TikTok link and the phrase \"As far as your boy friend.\" I\u0027m wondering if it\u0027s a misheard quote, a reference to a streamer who might throw food, or perhaps something entirely different. The context feels important, and I need to explore different interpretations to understand the user\u0027s intent better.\n\n\n**Identifying Potential Streamers**\n\nI\u0027ve moved on from general interpretation and am now focused on identifying specific American streamers known for throwing food. I\u0027ve compiled a list of potential candidates, including Fanum, FlightReacts, CaseOh, and others. I\u0027m prioritizing streamers known for meme-worthy food-related content. My next step will be to search for clips that use phrases like \"your boyfriend\" in conjunction with these streamers\u0027 names.\n\n\n**Analyzing TikTok Context**\n\nOkay, I\u0027m now zeroing in on the implications of that TikTok video ID (`7689491982162332960`). The text \"As far as your boy friend\" seems connected. I\u0027m trying to decipher the specific content of the video and how it relates to the user\u0027s inquiry.\n\n\n**Investigating TikTok Context**\n\nI\u0027m now diving deeper into the TikTok context. The user\u0027s query and the inclusion of \"@p_1_a_x\" have led me to examine the video ID\u0027s timestamp, which indicates a future date, September 25, 2026. This has prompted an examination of why Google may not be indexing the content. I\u0027m actively considering whether the phrase \"As far as your boy friend\" could be an English translation or misheard audio from the clip. I\u0027m exploring the possibilities that it\u0027s a quote or meme.\n\n\n**Analyzing User Input**\n\nI\u0027m trying to understand the user\u0027s intent with the TikTok link. It might be related to the American streamer throwing away food, or possibly a meme reaction. I\u0027m also considering what the \"As far as your boy friend\" means. I need to figure out how this ties into the rest of the conversation and determine its place in the request.\n\n\n**Identifying Potential Sources**\n\nI\u0027m now focusing on identifying the source of the quote. My initial thought was to find the TikTok directly, but it looks like I cannot access TikTok directly. Instead, I\u0027m now searching for streamers or creators who frequently use the phrase \"As far as your boy friend\" or \"As far as your boyfriend.\" Potential candidates include LowTierGod, Myron Gaines (Fresh \u0026 Fit), and others who are known for similar content or phrases. I will look for connections between the streamer, the clip, and food-related content.\n\n\n**Analyzing Fanum\u0027s Words**\n\nI\u0027ve hit a wall, so I\u0027m investigating the Fanum Throwing Broccoli clip. Specifically, I need the exact words Fanum utters. I\u0027m going back to the original full clip, then searching for relevant quotes just before or during the food-throwing moment.\n\n\n**Investigating a TikTok URL**\n\nI\u0027m digging into a TikTok URL, specifically, why the ID \u00277689491982162332960\u0027 is linked to a timestamp \u00271790349398\u0027. It\u0027s an intriguing lead, and I\u0027m currently cross-referencing this information with related data. This feels like it might be key to what I am looking for.\n\n\n**Calculating the TikTok Timestamp**\n\nI\u0027ve made a breakthrough! I converted the timestamp to Unix time and calculated the exact posting date: September 24, 2026. This ties in to the provided TikTok video URL. However, I\u0027m now wrestling with the user\u0027s comment, \"As far as your boy friend.\" Is it a mispaste, a request for context, or a clue?\n\n\n",
+      "role": "model",
+      "tokenCount": 734,
+      "isThought": true,
+      "errorMessage": "An internal error has occurred.",
+      "parts": [{
+        "text": "**Analyzing the Input**\n\nI\u0027m currently focused on dissecting the user\u0027s input. I\u0027ve noted the TikTok link and the short phrase. My next step is to understand their relationship. I\u0027m going to look at the TikTok video, and compare the contents of the video with the phrase the user wrote, to get a better sense of the user\u0027s intention.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Investigating Search Indexing**\n\nI\u0027m puzzled; that specific TikTok URL isn\u0027t showing up in Google Search. The video\u0027s ID starts with \"7689,\" which seems to indicate a very recent posting date, potentially late 2026! I need to determine if this impacts Google\u0027s indexing. I\u0027ll see if I can verify this.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing the TikTok Link**\n\nI\u0027m carefully considering the TikTok link and the phrase \"As far as your boy friend.\" I\u0027m wondering if it\u0027s a misheard quote, a reference to a streamer who might throw food, or perhaps something entirely different. The context feels important, and I need to explore different interpretations to understand the user\u0027s intent better.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Identifying Potential Streamers**\n\nI\u0027ve moved on from general interpretation and am now focused on identifying specific American streamers known for throwing food. I\u0027ve compiled a list of potential candidates, including Fanum, FlightReacts, CaseOh, and others. I\u0027m prioritizing streamers known for meme-worthy food-related content. My next step will be to search for clips that use phrases like \"your boyfriend\" in conjunction with these streamers\u0027 names.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing TikTok Context**\n\nOkay, I\u0027m now zeroing in on the implications of that TikTok video ID (`7689491982162332960`). The text \"As far as your boy friend\" seems connected. I\u0027m trying to decipher the specific content of the video and how it relates to the user\u0027s inquiry.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Investigating TikTok Context**\n\nI\u0027m now diving deeper into the TikTok context. The user\u0027s query and the inclusion of \"@p_1_a_x\" have led me to examine the video ID\u0027s timestamp, which indicates a future date, September 25, 2026. This has prompted an examination of why Google may not be indexing the content. I\u0027m actively considering whether the phrase \"As far as your boy friend\" could be an English translation or misheard audio from the clip. I\u0027m exploring the possibilities that it\u0027s a quote or meme.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing User Input**\n\nI\u0027m trying to understand the user\u0027s intent with the TikTok link. It might be related to the American streamer throwing away food, or possibly a meme reaction. I\u0027m also considering what the \"As far as your boy friend\" means. I need to figure out how this ties into the rest of the conversation and determine its place in the request.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Identifying Potential Sources**\n\nI\u0027m now focusing on identifying the source of the quote. My initial thought was to find the TikTok directly, but it looks like I cannot access TikTok directly. Instead, I\u0027m now searching for streamers or creators who frequently use the phrase \"As far as your boy friend\" or \"As far as your boyfriend.\" Potential candidates include LowTierGod, Myron Gaines (Fresh \u0026 Fit), and others who are known for similar content or phrases. I will look for connections between the streamer, the clip, and food-related content.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Fanum\u0027s Words**\n\nI\u0027ve hit a wall, so I\u0027m investigating the Fanum Throwing Broccoli clip. Specifically, I need the exact words Fanum utters. I\u0027m going back to the original full clip, then searching for relevant quotes just before or during the food-throwing moment.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Investigating a TikTok URL**\n\nI\u0027m digging into a TikTok URL, specifically, why the ID \u00277689491982162332960\u0027 is linked to a timestamp \u00271790349398\u0027. It\u0027s an intriguing lead, and I\u0027m currently cross-referencing this information with related data. This feels like it might be key to what I am looking for.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Calculating the TikTok Timestamp**\n\nI\u0027ve made a breakthrough! I converted the timestamp to Unix time and calculated the exact posting date: September 24, 2026. This ties in to the provided TikTok video URL. However, I\u0027m now wrestling with the user\u0027s comment, \"As far as your boy friend.\" Is it a mispaste, a request for context, or a clue?\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-31T18:50:31.887Z"
+    }, {
+      "text": "Go tiger \n",
+      "role": "user",
+      "tokenCount": 35,
+      "createTime": "2026-10-31T18:54:27.326Z"
+    }, {
+      "text": "**Analyzing the User\u0027s Input**\n\nI\u0027ve taken a look at the TikTok URL and the accompanying text. The primary goal is to understand what the user is trying to find out, specifically relating to their \"boyfriend\" and the phrase \"Go tiger.\" It seems straightforward so far. I am focusing on decoding the implicit meaning behind the message.\n\n\n**Investigating a Phrase**\n\nI\u0027m currently focused on the intriguing phrase \"As far as your boyfriend Go tiger.\" My intuition suggests it might be a misheard lyric, a movie quote, or perhaps a snippet from a streamer. I\u0027m actively searching for variations of the phrase, specifically `\"as far as your boyfriend\"` and `\"go tiger\"`, to pinpoint its origin.\n\n\n**Analyzing User Intent**\n\nI am now focusing on the user\u0027s input, specifically the TikTok video link and accompanying text. I am trying to determine the context and implied meaning behind this combination. I\u0027m investigating the potential significance of the video\u0027s timestamp in relation to the user\u0027s phrase \"As far as your boy friend\" and the term \"Go tiger.\"\n\n\n**Considering Linguistic Roots**\n\nI\u0027m now investigating the potential origins of \"As far as your boy friend Go tiger\". Is it a mishearing, a cultural reference, or a phonetic rendering of another language? I\u0027m now particularly focused on linguistic aspects. Further research will involve exploring possible translations or adaptations.\n\n\n**Analyzing TikTok Restrictions**\n\nI\u0027m currently investigating why direct browsing of that specific TikTok URL is blocked. It seems TikTok is preventing direct access via Google\u0027s browse functionalities and, adding to this, more recent video IDs aren\u0027t showing up in standard Google web searches. Now I\u0027m shifting my focus to exploring if I can access the TikTok oembed or API to gather the data I need.\n\n\n**Exploring Possible Media Sources**\n\nI\u0027m now expanding my search to include movie, TV show, and even video game scripts. Specifically, I\u0027m looking for dialogue that resembles \"As far as your boyfriend... go tiger,\" keeping in mind that the exact phrasing might be slightly different. I\u0027m focusing on well-known works like *Spider-Man*, *The Sopranos*, and other popular titles, as well as searching for possible TikTok edits.\n\n\n**Analyzing TikTok Restrictions**\n\nI\u0027ve hit a roadblock trying to access that TikTok video. Turns out, the browse tool I\u0027m using is explicitly blocking TikTok URLs. Now I need to figure out a workaround, or determine the underlying reason for this restriction. It\u0027s frustrating, but it means I need to adjust my approach.\n\n\n**Investigating Phrase Origin**\n\nI\u0027m now digging into the phrase \"As far as your boy friend / Go tiger.\" It\u0027s looking like this could be a phonetic misinterpretation, possibly from a Russian clip or Mellstroy clip. I\u0027m also considering whether it\u0027s an auto-captioning error on TikTok, or even a literal quote from a video. I\u0027m trying to figure out what it\u0027s a translation of, and also looking at its sound!\n\n\n**Exploring Video Context**\n\nI\u0027m now focusing on scenarios where \"As far as your boyfriend...\" is followed by \"...go tiger\" in a video. It could be a fragmented quote, a conversation, or even captions. I\u0027m hitting another wall as I can\u0027t access that TikTok link, leading me to check if this phrase, or the creator is indexed on Google. Let\u0027s see if we can open the content itself.\n\n\n**Analyzing the Obstacle**\n\nI\u0027m hitting a snag. My access to TikTok is blocked, and the specific video link I need isn\u0027t indexed by Google. I can\u0027t directly grab the data right now because of this hurdle. I\u0027m going to need to figure out a workaround.\n\n\n",
+      "role": "model",
+      "tokenCount": 2446,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing the User\u0027s Input**\n\nI\u0027ve taken a look at the TikTok URL and the accompanying text. The primary goal is to understand what the user is trying to find out, specifically relating to their \"boyfriend\" and the phrase \"Go tiger.\" It seems straightforward so far. I am focusing on decoding the implicit meaning behind the message.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Investigating a Phrase**\n\nI\u0027m currently focused on the intriguing phrase \"As far as your boyfriend Go tiger.\" My intuition suggests it might be a misheard lyric, a movie quote, or perhaps a snippet from a streamer. I\u0027m actively searching for variations of the phrase, specifically `\"as far as your boyfriend\"` and `\"go tiger\"`, to pinpoint its origin.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing User Intent**\n\nI am now focusing on the user\u0027s input, specifically the TikTok video link and accompanying text. I am trying to determine the context and implied meaning behind this combination. I\u0027m investigating the potential significance of the video\u0027s timestamp in relation to the user\u0027s phrase \"As far as your boy friend\" and the term \"Go tiger.\"\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Considering Linguistic Roots**\n\nI\u0027m now investigating the potential origins of \"As far as your boy friend Go tiger\". Is it a mishearing, a cultural reference, or a phonetic rendering of another language? I\u0027m now particularly focused on linguistic aspects. Further research will involve exploring possible translations or adaptations.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing TikTok Restrictions**\n\nI\u0027m currently investigating why direct browsing of that specific TikTok URL is blocked. It seems TikTok is preventing direct access via Google\u0027s browse functionalities and, adding to this, more recent video IDs aren\u0027t showing up in standard Google web searches. Now I\u0027m shifting my focus to exploring if I can access the TikTok oembed or API to gather the data I need.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Exploring Possible Media Sources**\n\nI\u0027m now expanding my search to include movie, TV show, and even video game scripts. Specifically, I\u0027m looking for dialogue that resembles \"As far as your boyfriend... go tiger,\" keeping in mind that the exact phrasing might be slightly different. I\u0027m focusing on well-known works like *Spider-Man*, *The Sopranos*, and other popular titles, as well as searching for possible TikTok edits.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing TikTok Restrictions**\n\nI\u0027ve hit a roadblock trying to access that TikTok video. Turns out, the browse tool I\u0027m using is explicitly blocking TikTok URLs. Now I need to figure out a workaround, or determine the underlying reason for this restriction. It\u0027s frustrating, but it means I need to adjust my approach.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Investigating Phrase Origin**\n\nI\u0027m now digging into the phrase \"As far as your boy friend / Go tiger.\" It\u0027s looking like this could be a phonetic misinterpretation, possibly from a Russian clip or Mellstroy clip. I\u0027m also considering whether it\u0027s an auto-captioning error on TikTok, or even a literal quote from a video. I\u0027m trying to figure out what it\u0027s a translation of, and also looking at its sound!\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Exploring Video Context**\n\nI\u0027m now focusing on scenarios where \"As far as your boyfriend...\" is followed by \"...go tiger\" in a video. It could be a fragmented quote, a conversation, or even captions. I\u0027m hitting another wall as I can\u0027t access that TikTok link, leading me to check if this phrase, or the creator is indexed on Google. Let\u0027s see if we can open the content itself.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing the Obstacle**\n\nI\u0027m hitting a snag. My access to TikTok is blocked, and the specific video link I need isn\u0027t indexed by Google. I can\u0027t directly grab the data right now because of this hurdle. I\u0027m going to need to figure out a workaround.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-31T18:54:27.327Z"
+    }, {
+      "text": "My browser tool is blocked from opening TikTok links directly, and `@p_1_a_x`\u0027s video (`7689491982162332960`) isn\u0027t indexed on Google yet, so I am flying blind on the link itself. \n\nSearching the exact lines `\"As far as your boyfriend\"` and `\"Go tiger\"` also comes up empty in transcript databases, which usually means it is either a recent streamer clip that hasn\u0027t been transcribed yet or TikTok\u0027s auto-captions hallucinating English words over someone\u0027s accent or another language.\n\nDrop a screenshot of the clip (or tell me who is on screen / what they are doing), and I will track down the original for you.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 685,
+      "parts": [{
+        "text": "My browser tool is blocked from opening TikTok links directly"
+      }, {
+        "text": ", and `@p_1_a_x`\u0027s video (`7689491982"
+      }, {
+        "text": "162332960`) isn\u0027t indexed on Google yet, so I am flying blind on the link itself. "
+      }, {
+        "text": "\n\nSearching the exact lines `\"As far as your boyfriend\"` and `\"Go tiger\"` also comes up empty in transcript databases,"
+      }, {
+        "text": " which usually means it is either a recent streamer clip that hasn\u0027t been transcribed yet or TikTok\u0027s auto-captions"
+      }, {
+        "text": " hallucinating English words over someone\u0027s accent or another language.\n\nDrop a screenshot of the clip (or tell me who is"
+      }, {
+        "text": " on screen / what they are doing), and I will track down the original for you."
+      }, {
+        "text": "",
+        "thoughtSignature": "EuUICuIIAWkUfROnmQI6fMWH2C6lXDFMnwCdzVEPyqpvPMLZMFoY1etup5NewoiJi+FAEHIWIBBQp+4EpdfJdaSoYi9U/DfQleWJrm+BNQk+TlMtsPerimcoe7qcCcTU8/DfZaprupfbbjijsyoA49smRgFmrALlzPZJ2uu7fTD2jgf11jYXkVBSweSPPrJosXV1+5eYQKl379jy2CAIIgYGVuWHgwtC3fp5zOzIHaA3VbxXq65nGfvq+c3Ya+7cjjklZ6XuJcb+DjsvgqMJz7+T0T14Nvt3TE10tWl29JzDFP7YIBv+BZXFV3WhQr1dds5jx1ISaSGVXpnYaH0AWm9mV4yFD7gBiVYj08L1osYoCAoxyELuOMdlO4/3yH8jA2iRvbCGe52Y51u/dQOIdJy9APO4qqSb+6SVXU1bB7MY4eUKHpdH2/sUZbO0toVohU9jeGaduI8S83zk9L7RMdlaYUzXL34CyUc36QujV8ed43QWlbcqXRfKc3EIFPGyWXGxs3eM9wWZnD9WD/yWoeYtSZ/wmM8qA/XNZdQeUENiWzp0pb3cbb+7hQGFb+PtzATCU8MYJIDpazouhlBmtIOkWLL/1il6EwZA5eQzypUSvqwT2k2ou5qaQfP5bQJaSKCoFFUXfxD8iy5u0J6sW1rqgGeUhsi0QqmnOxpZj9/mIJchWYFX+gRrbV4HFPEiTuKrH5Ys3lob36kF6zBJ/87b5CkY0xLK9reTzl1AeV/6E42SZN+cVqS5Xb9/x73MRzT3Faounhoc4LWKlm6x2Rx3TyZA7329MG2O6kqQZ40NL8YmHXJh7tTUq95yIZf6xas0C8kpQ99YGd0Jj2p1OEWdrJ6tvRtSaBpBepYL7+1y7hFuHPqkwv6Y2b0VMAUZQwMwO1M8jbD7LZG7EnUqzkleYd0YcgqN/2MdYFAuygw1973l176Kf+h7Y7ggrrwXxR4MdJyxCRgxuy4n8M9/89spwdY524S08TEJjoqq3BPbTZ8LBJzwtrxfXytAehLUNbCfM5BzHkjt31BXgMdw9mhJm5sZH5iya7JksMJUcmr8dbG8mwo0Jwz1YnY/A2kzn62W/VmG/L2BFmlXYJbbDZbZCYcgJevlXjdepYO0Fy8nahK0FTrAS8xh8fIFg7Mp4hH6/Bi6b9RBmS14VaMhOeDS4Y+0Bq+7Pf9IRlD9QFagPdIpMQP+SUjDGlh5R0ScEN30AbTd/5WL7Pvn7zN65YUQE7Rd2LXxwlQp/pX7FYm01eRjZC+yywe+CeAmDX2EBT/40WqjVFa1lWtupLtXip4+OUCYL3FXG+p6xS/lacsldxT1wC92SChx6AS2IxmIX8Y5anpDFiELtf3R2UoAERxLJUNEZ7rzNDf0DOLIS09tDdFZGekFytWglDfy9S/2ExmaWh4E6xuW3likB4KHeCmKAdTLBx1xX5WnUq6+fjkyVWzCNpXBRsS2SbfxaAZMxvhxn6oYaF4HazNdFIjySJGF7mG5x0oY"
+      }],
+      "createTime": "2026-10-31T18:55:50.168Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

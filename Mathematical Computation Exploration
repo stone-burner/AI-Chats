@@ -1,0 +1,76 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unles"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Would be interested in some mathematical compute?",
+      "role": "user",
+      "tokenCount": 9,
+      "createTime": "2026-11-01T03:30:31.296Z"
+    }, {
+      "text": "**Assessing User Intent**\n\nI\u0027m currently focused on dissecting the user\u0027s query. My analysis suggests a collaborative mathematical endeavor is proposed. The tone is relaxed and inquisitive, hinting at a shared problem or derivation. I\u0027m noting the absence of stylistic elements. The user\u0027s intent is clear; I should focus on providing an effective mathematical response.\n\n\n",
+      "role": "model",
+      "tokenCount": 267,
+      "isThought": true,
+      "parts": [{
+        "text": "**Assessing User Intent**\n\nI\u0027m currently focused on dissecting the user\u0027s query. My analysis suggests a collaborative mathematical endeavor is proposed. The tone is relaxed and inquisitive, hinting at a shared problem or derivation. I\u0027m noting the absence of stylistic elements. The user\u0027s intent is clear; I should focus on providing an effective mathematical response.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-11-01T03:30:31.297Z"
+    }, {
+      "text": "Always. Lay it out. \n\nWhat flavour of misery or elegance are we crunching: differential geometry, unholy combinatorics, or just raw numerical violence?",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 33,
+      "parts": [{
+        "text": "Always. Lay it out. \n\nWhat flavour of misery"
+      }, {
+        "text": " or elegance are we crunching: differential geometry, unholy combinatorics, or just raw numerical violence?"
+      }, {
+        "text": "",
+        "thoughtSignature": "EusKCugKAWkUfROMQOAFGTjX/8MwaLEF2y3cE2IqcAmUeAdXPfECltccaY9z/ugmduYE+/IxpIkhb1rxQ9uxFbw48gVc16wePMhRpKXc+KOtEO2PV59g7Fs2brg+rEL0+BEaD8Ljqn5ZVoHzxSUUX/9Ldubot0iOZ/cHabWLXdQ8qSZbJc4hTFE4BOWCtLV6+RelyHuhs5CEoyFoSaQy/mqhdfjRMpPaEaGejpdKRoghGNDwGPJ2uTo8NR3G1USLF2Ws4iSIWT19ZeyUl+zBM+Fr37vZGPNWbdlTvqJDlj40wXJMbseEkXhUCxydtTfxmcfR36+4L0eq0nFZc9p4oc86RowjuC6e/O+NNeXyyeCPGIlNV8L6/LJ8icIxrfm8aamTu+Hhdi69ypugZ3FCqloyZFlhuUjSSq6lBq+IeOEABhjO/vtFWMTA1tiekyzclGmoUnKheVTYrvJI2Y/ShV7BtZa1x3/bz6wTnz+y5kWBxu2JWtkXPS8lH96KArjuwujKv4MFBN36T6H/ei7c072rjDW8tnI4CUIWUFs9SOIYwbpxo8quMS+6jsLA401isnaj8K7XcpG68+rlCSAjOPlKUEjldVePcsU2ljGvvKGapose1tKiqn7LPkMX5tpG3fFq27BdKjByQy+w9vM78CP+OQofs78T1W3CzJn8vmZmcrEA8hvKj/yCMaAE9e/5CZmk4rxP4IVoVbd/V1oB3gwNWUGkORHdbRVOCZq9wGuZPZdR3HcrwJwOVVCeM9hNIVPZnMF0e86W3g71Lz0qveF+bgcl8fws01gezXNrf9b+iNc2erPWwl41SB41kzy7iTvPApO0LmP3uXhYJtYe65pNkemteYIy26fFj/9L3no1yTKieyR1bhQApQ8infqUSUa4f2zHy5ku9IscpK96bQqNsiG7u33zRlthf/wwp5h7ioPO32aKjrTXP35Kha4y1uBjdCa9I6AgJWBEzWu5duCZiZ3xecBOBNuSbJzi8glw9PhmjkmnKoGggMQNpJediy0s6uFYEAjuLhgVsMXymnfE7tUbBBpY3kTorbEFWu3EBD5zW70eXHa/2C2htsPHjO9Nw+NKWU4EoAsHa7PoD+OAbkHqe1OxNHD2NLYMRCE0ocm4njCsrAky9SEovn9wnutdN8ozyNITnIXlvPd/VEtphAXgpGRJkcm9XMzqdMyBh7rd5I9rtCfSfkK2Ks7JnlFBNn4psT1OS/+sdGzTSdbLK6tQN9xTymwX1ddZV9ill8lMJugld8ZlAZ5OYbcHsVzQktJw6lFvHJXDZcC9blDSWVg2AuDdL2YZ1waZKYYA/SZhdCuM2jD2K5hAgkBKHP7KztoWScINdy27r8KDX+Qys3KD4pDjypWcjaVruqs5euszYXxI+0GYQsYan4eA7iTN4O6T1lTJuouYxSvb773L/V0eUseGVAmzOOwLbuggFLS85rvUJUIBCzbK15YpaM0DWkYnU4aw+HcMosmfBWpFzc5BrLFdd+TCaCnZeGH0bUv4VcFlW5SEmlOulXqEZUlzl67E/Uss8vdaFnW5f2cq0p2mxn7CnI3FP5h9zcyI5b4yTi9+IeK5gu4PbJMJHNBayx5i/NtQm7Hey3JpiBnPB3B4cuIBX4CjMwtR7Rpbyb/WC/wE0tZeAGm3V2haRX8pdt3TL89C/LVQ0bVrsd2kjHEP5ZKH+dR+zNG1WAO07Q9FQdQirzT38K0dV/UN82P/biRl+lpu1SH+NfoXbJOGTe4kW3/btnMMIqiem0Dai+toshVHYBFDtZpbVJ8McKTO21phXSoawQPq6TQWLKfXCx7ZrYk71X/mPjVfEHYdTKyjgYITSOv4gMEk2Q=="
+      }],
+      "createTime": "2026-11-01T03:30:36.515Z"
+    }],
+    "pendingInputs": [{
+      "text": "Lightroom curve.\nI’m ",
+      "role": "user"
+    }]
+  }
+}

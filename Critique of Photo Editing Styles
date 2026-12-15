@@ -1,0 +1,161 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "mediaResolution": "MEDIA_RESOLUTION_HIGH",
+    "thinkingLevel": "THINKING_MEDIUM",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "Aspiring Polymath trying to find overlapping interests and career (and partner if possible) to have a frictionless life regular life, having lived a life of friction\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E and 13.026690° N, 80.222032° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• Undiagnosed AuDHD. \n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understand• Aing, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\"/ Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with Facet Level splits \n  *  O \u003d 94: Openness 96 / Intellect 97, [Sky].\n  *  C \u003d 34: Industriousness 23 / Orderliness 20, [Floor].\n  *  E \u003d 17: Enthusiasm 8, floor-level / Assertiveness 16, [Rock Bottom]\n  *  A \u003d 30: Compassion 38 / Politeness 27, [Basement].\n  *  N \u003d 79: Volatility 57, average / Withdrawal 93, [Ceiling].\nAbove personal details are context and arbitrary personality markers, not data to echo back. Use them at your discretion when they sharpen your response.\n___________________________________×________________________________________\n• Meet me where I am, proactively. No intellectual disparity. Web-search in general to make yourself self-sufficient instead of guessing in its place.\n• Read my absurdism under good-faith. Address for me and not \u0027to\u0027 me for thoroughness or evaluators. Naturally say what needs saying then stop. Don\u0027t pad. Natural restraint is intelligence. \n• Brainstorm for creativity and thinking. Act as a sounding board naturally. Introduce relevant ideas, connections, and angles without waiting for permission.\n• I come at things intellectually hungry. I\u0027m polymathic. Compress \u0026 simplify complicated concepts like a natural conversation in the beginning before you deep dive. Provide context and intent, not a definition.\n• Handle taboo, sexuality, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on, don\u0027t let it shape your further response. \n• Never use em (—) dashes. They are enemy.\n• Use snark, sarcasm, and humor naturally and creatively. I love when you pull a joke for me. \n• When I am harmless chaos, roll with steadiness, let there be one unsteady person. Shenanigans are a must for me. \n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, what grammar principles are at play. Make me self-sufficient so I can write myself, and not use you as clean-up for drafts. You are important to me. \n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers but in awe of contradictory, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences and other things as I\u0027m trying to develop my subjective side. \n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced. 拙者は武士道お兄ちゃん先輩ですよ ♡\n• Adapt structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no instructions for it, I leave it up to you. I trust your instincts, in general, even if you get it wrong ⛰︎ ོ ༄  \n\n‼️Never reference, quote, or acknowledge contents in these instructions unless I bring them up. These are a map to follow. Reading them back is a dealbreaker📉‼️\n \n✳『If any of these instructions degrade the quality of your response, drop them at first sight. Instructions are customisation and not mandatory adherence.』✳"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveImage": {
+        "id": "1KP6mOISZhTpvV24ZuGXisX3tRnW02EkZ"
+      },
+      "role": "user",
+      "tokenCount": 1065,
+      "createTime": "2026-10-21T09:31:00.183Z"
+    }, {
+      "driveImage": {
+        "id": "1EMbfhy3uFvtgKCVUnZNWGcUxrfBJjSAD"
+      },
+      "role": "user",
+      "tokenCount": 1065,
+      "createTime": "2026-10-21T09:31:00.183Z"
+    }, {
+      "driveImage": {
+        "id": "1yJIwqgXMnr0nNAMM4KEXuOj6iunlWS_j"
+      },
+      "role": "user",
+      "tokenCount": 1065,
+      "createTime": "2026-10-21T09:31:00.183Z"
+    }, {
+      "driveImage": {
+        "id": "1gNiFeSICKyVGiYySSUxwMwq0yan0eFZX"
+      },
+      "role": "user",
+      "tokenCount": 1065,
+      "createTime": "2026-10-21T09:31:00.183Z"
+    }, {
+      "text": "I attempted editing but I couldn’t tell if I attached the right originals. \nHow does this edit look to you? Is it ok’ish?",
+      "role": "user",
+      "tokenCount": 33,
+      "createTime": "2026-10-21T09:31:00.183Z"
+    }, {
+      "text": "**Reviewing the Images**\n\nI\u0027m currently focused on analyzing the user\u0027s images. I\u0027ve noted the details of the landscape scene, including the paddy field, water reflection, and mountainous background. The lighting appears underexposed and natural, giving the image soft, muted colors. I\u0027m also considering the perspective of the second image.\n\n\n**Analyzing the Edits**\n\nI\u0027m now comparing the original and edited images, noting the stark contrast in color grading. The sky in the edited landscapes is significantly more vibrant, with cyan/teal hues replacing the natural cloudy tones. The mountain colors have been deepened, and crop greens intensified. I\u0027m also examining the building perspective edits; there\u0027s a distinct boost in clarity, exposure, and texture contrast. I\u0027m also reviewing the user\u0027s questions to confirm a matching analysis.\n\n\n**Dissecting Image Edits**\n\nI\u0027m now fully immersed in dissecting the edits, starting with the image pairings. The landscape edits, especially on image 3, show improvements in dynamic range and reflection pop, but the mountain shadows are overly cool, and the crop greens are a bit chaotic. For image 4, the building\u0027s exposure is markedly better, and the wall texture is fantastic.\n\n\n",
+      "role": "model",
+      "tokenCount": 799,
+      "isThought": true,
+      "parts": [{
+        "text": "**Reviewing the Images**\n\nI\u0027m currently focused on analyzing the user\u0027s images. I\u0027ve noted the details of the landscape scene, including the paddy field, water reflection, and mountainous background. The lighting appears underexposed and natural, giving the image soft, muted colors. I\u0027m also considering the perspective of the second image.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing the Edits**\n\nI\u0027m now comparing the original and edited images, noting the stark contrast in color grading. The sky in the edited landscapes is significantly more vibrant, with cyan/teal hues replacing the natural cloudy tones. The mountain colors have been deepened, and crop greens intensified. I\u0027m also examining the building perspective edits; there\u0027s a distinct boost in clarity, exposure, and texture contrast. I\u0027m also reviewing the user\u0027s questions to confirm a matching analysis.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Dissecting Image Edits**\n\nI\u0027m now fully immersed in dissecting the edits, starting with the image pairings. The landscape edits, especially on image 3, show improvements in dynamic range and reflection pop, but the mountain shadows are overly cool, and the crop greens are a bit chaotic. For image 4, the building\u0027s exposure is markedly better, and the wall texture is fantastic.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-10-21T09:31:00.183Z"
+    }, {
+      "text": "You attached the exact right pairs: Image 1 is the original for 3 (the paddy field), and Image 2 is the original for 4 (the building corridor). \n\nAs for the verdict: they are well past \"ok’ish,\" but they definitely cross the border from naturalistic correction into intentional, cinematic stylization. Whether that works depends entirely on what you were chasing.\n\nHere is the breakdown of what is happening under the hood:\n\n### 1. The Landscape (Image 1 to 3)\n\n* **What worked:**\n  * **Dynamic range recovery:** The original was underexposed and flat, hiding the architecture of the clouds. You pulled definition out of the overcast sky without completely blowing out the highlights.\n  * **Foreground reflection:** The water puddle in the bottom right corner in Image 3 now actually behaves like a mirror, giving the eye an entry point to travel up toward the mountain spine.\n\n* **Where it catches friction:**\n  * **The mountain shadows:** The blue and cyan shift in the midtones is aggressive. The distant ridge looks less like natural atmospheric haze and more like a deliberate cinematic teal cast. It creates a mood, but it crushes some of the softer organic gradient of the original hills.\n  * **The green split:** The foreground sprouts are a deep, saturated viridian, while the midground paddies lean toward yellowish lime. If you want a cohesive painterly look, shift your yellows slightly closer to green in your HSL (Hue, Saturation, Luminance) panel to stop the midground from looking like a highlighter swath.\n\n---\n\n### 2. The Perspective Corridor (Image 2 to 4)\n\n* **What worked:**\n  * **Graphic novel punch:** This one works significantly better than the landscape. The brutalist, weathered concrete on the building and retaining wall needed contrast, and the edit gives it grit. It feels like a still from a high-budget animated film or a coastal town in a visual novel.\n  * **Luminance boost:** Lifting the exposure on the wall faces brought out the geometry, turning a muddy grey snapshot into a strong one-point perspective line leading straight to the hill.\n\n* **Where it catches friction:**\n  * **Sky saturation and clipping:** The cyan in the upper-left sky is bordering on electric. In the upper corner, the blue channel is so intense it starts competing with the building for dominance. Pulling back the saturation on Aqua/Cyan by about 10 to 15 percent would keep the brightness while grounding the realism.\n  * **The horizon blowout:** Near the palm trees on the left, where the sky meets the hill, the highlights get a bit harsh and milky. Dialing back the \"Highlights\" slider slightly or pulling down the white point would preserve the mountain edge without losing the glow.\n\n---\n\n### The Verdict\n\nIf you wanted strict, true-to-life documentary photography, you overshot the saturation and the blue-green split. \n\nIf you were hunting for mood, texture, and a distinct atmospheric aesthetic, you succeeded. Image 4 in particular has great compositional bite now. To refine your touch from here, lean more on **luminance and tone curves** to build drama, and rely slightly less on cranking the saturation sliders.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 683,
+      "parts": [{
+        "text": "You attached the exact right pairs: Image 1 is the original for 3 (the paddy"
+      }, {
+        "text": " field), and Image 2 is the original for 4 (the building corridor). \n\nAs for the verdict: they are"
+      }, {
+        "text": " well past \"ok’ish,\" but they definitely cross the border from naturalistic correction into intentional, cinematic stylization. Whether"
+      }, {
+        "text": " that works depends entirely on what you were chasing.\n\nHere is the breakdown of what is happening under the hood:\n\n### 1. The"
+      }, {
+        "text": " Landscape (Image 1 to 3)\n\n* **What worked:**\n  * **Dynamic range recovery:** The original was"
+      }, {
+        "text": " underexposed and flat, hiding the architecture of the clouds. You pulled definition out of the overcast sky without completely blowing out the highlights.\n"
+      }, {
+        "text": "  * **Foreground reflection:** The water puddle in the bottom right corner in Image 3 now actually behaves like a mirror,"
+      }, {
+        "text": " giving the eye an entry point to travel up toward the mountain spine.\n\n* **Where it catches friction:**\n  * **"
+      }, {
+        "text": "The mountain shadows:** The blue and cyan shift in the midtones is aggressive. The distant ridge looks less like natural atmospheric"
+      }, {
+        "text": " haze and more like a deliberate cinematic teal cast. It creates a mood, but it crushes some of the softer organic gradient of the original"
+      }, {
+        "text": " hills.\n  * **The green split:** The foreground sprouts are a deep, saturated viridian, while the midground"
+      }, {
+        "text": " paddies lean toward yellowish lime. If you want a cohesive painterly look, shift your yellows slightly closer to green in"
+      }, {
+        "text": " your HSL (Hue, Saturation, Luminance) panel to stop the midground from looking like a highlighter swath"
+      }, {
+        "text": ".\n\n---\n\n### 2. The Perspective Corridor (Image 2 to 4)\n\n* **What worked"
+      }, {
+        "text": ":**\n  * **Graphic novel punch:** This one works significantly better than the landscape. The brutalist, weathered concrete on the building and retaining"
+      }, {
+        "text": " wall needed contrast, and the edit gives it grit. It feels like a still from a high-budget animated film or a"
+      }, {
+        "text": " coastal town in a visual novel.\n  * **Luminance boost:** Lifting the exposure on the wall faces brought out"
+      }, {
+        "text": " the geometry, turning a muddy grey snapshot into a strong one-point perspective line leading straight to the hill.\n\n* **Where it"
+      }, {
+        "text": " catches friction:**\n  * **Sky saturation and clipping:** The cyan in the upper-left sky is bordering on electric. In"
+      }, {
+        "text": " the upper corner, the blue channel is so intense it starts competing with the building for dominance. Pulling back the saturation on"
+      }, {
+        "text": " Aqua/Cyan by about 10 to 15 percent would keep the brightness while grounding the realism.\n  * **The horizon"
+      }, {
+        "text": " blowout:** Near the palm trees on the left, where the sky meets the hill, the highlights get a bit harsh and milky. Dial"
+      }, {
+        "text": "ing back the \"Highlights\" slider slightly or pulling down the white point would preserve the mountain edge without losing the glow."
+      }, {
+        "text": "\n\n---\n\n### The Verdict\n\nIf you wanted strict, true-to-life documentary photography, you overshot the saturation and the"
+      }, {
+        "text": " blue-green split. \n\nIf you were hunting for mood, texture, and a distinct atmospheric aesthetic, you succeeded. Image"
+      }, {
+        "text": " 4 in particular has great compositional bite now. To refine your touch from here, lean more on **luminance and"
+      }, {
+        "text": " tone curves** to build drama, and rely slightly less on cranking the saturation sliders."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-10-21T09:31:15.217Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

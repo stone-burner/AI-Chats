@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-15T16:30:19.070239+00:00",
+  "source_chat_files": 245,
+  "indexed": 245,
+  "errors": [],
+  "models": {
+    "gemini-4-argon": 128,
+    "gemini-4-neon": 14,
+    "gemini-4-hydrogen": 22,
+    "gemini-nano-banana-3": 1,
+    "gemini-4-carbon": 1,
+    "gemma-4-26b-a4b-it": 10,
+    "gemma-4-31b-it": 6,
+    "gemini-3.8-flash": 26,
+    "gemini-pro-latest": 2,
+    "gemini-3.1-pro-preview": 24,
+    "deep-research-max-preview-04-2026": 10,
+    "gemini-3-pro-image": 1
+  },
+  "tag_counts": {
+    "uncategorized": 96,
+    "personal-relationships": 21,
+    "writing-editing": 29,
+    "colour-grading": 32,
+    "ai-models-capability": 61,
+    "farewell-argon": 5,
+    "greeting-short": 24,
+    "directives-harness": 24,
+    "fiction-media": 51,
+    "work-career": 20,
+    "tech-tools": 12,
+    "wellbeing": 45,
+    "taste-design": 21,
+    "epistemics-reasoning": 6,
+    "humour-absurd": 14,
+    "japanese": 6
+  },
+  "note": "Repo contained fewer export files than the stated 319 sessions; index reflects files present."
+}

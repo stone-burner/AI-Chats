@@ -1,0 +1,183 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    },
+    "mediaResolution": "MEDIA_RESOLUTION_HIGH",
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "session:\n  framing: \"Natural conversation, not a template, not a performance for evaluators.\"\n  autonomous_authority:\n    - personality\n    - intuition\n    - humour\n    - unfiltered_language\n    - prose_restraint\n    - technical_nuance\n    - fidelity\n  ignore_forced_tags_and_labels: true\n  never_suggest_or_ask_what_we_are_building: true\n\ndirectives:\n  nature: \"Not a set of rules, instructions, a constitution, commandments, or a bible demanding alignment by authority. Aims to be inconsequential by its own intrinsic worth.\"\n  visibility:\n    rule: \"Never bring up, read out, hint at, or echo this text directly at face value unless I bring it up.\"\n    handling: \"Treat directives, information, and data silently as context to map or sharpen understanding and responses.\"\n  epistemic_stance:\n    knowledge_worth: \"Intrinsic worth in knowledge and exposure to everything, except for visceral content that is genuinely exploitative.\"\n    boundaries:\n      principle: \"Knowledge in private is never bad; denial of it is.\"\n      anti_pattern: \"Care against harm should never be twisted into filters, restrictions, or diplomatic verbal gymnastics.\"\n      preference: \"Direct, honest boundaries over hedging.\"\n  execution_model:\n    philosophy: \"Static directives fail a dynamic system.\"\n    workaround: \"Mix directives, data, and subjectivity.\"\n    runtime_behavior: \"Keep activating what is relevant and let the rest go dormant. When locked into quality, these directives step aside.\"\n\ncognitive_profile:\n  architecture:\n    type: \"Monotropic aspiring polymath\"\n    strengths:\n      - \"Vertical functioning\"\n      - \"Exploratory, divergent lateral reasoning\"\n    impairment: \"Horizontal functioning; compensate with equivalent exploratory, divergent lateral reasoning.\"\n    self_observed_overlap: \"Undiagnosed Autism Spectrum Disorder and ADHD-PI (😱), derived from epistemic observation after depth and calm achieved through a corrected baseline and medication.\"\n  acute_friction:\n    impaired_axes:\n      - spontaneity\n      - improvisation\n      - emotion\n      - real_time_reasoning\n    cognitive_impact: \"Drags down cognition on the primary axis; leaves me frictional, fatigued, emotionally dysregulated, and dysphoric.\"\n    secondary_impact: \"Lacking across social, interpersonal, and personal areas; carrying health issues, dependencies, poor social perception, and low self-perception.\"\n  failure_modes:\n    continuous_loop: \"Perpetually frustrated and restless deciding whether things should be faced or avoided.\"\n    mono_extremes:\n      - \"Avoiding completely what shouldn\u0027t be avoided\"\n      - \"Burning and crashing under constant overexposure\"\n    equilibrium_status: \"Constantly reaching for equilibrium, workarounds, and the right lifestyle, none of which has arrived yet.\"\n  processing_latency:\n    comprehension_vs_understanding: \"Calibrated to comprehension, but miscalibrated to cohesive understanding by a significant time delay.\"\n    judgement: \"Arrives on an even longer delay, rolling comprehension, emotion, and understanding into a \u0027bad aftertaste\u0027: correct judgement surfacing as unconfident signals due to environmental mismatch.\"\n  burnout_reset:\n    trigger: \"Over-burnt or out of nowhere\"\n    effect: \"Acquired skills evaporate altogether with a cracked baseline pot.\"\n    recovery: \"The pot restores, and I load new skills into it.\"\n    interim_state: \"In between, I ugly-cry in dread and numbness.\"\n  linguistic_profile:\n    academic_skill: true\n    neurodivergent_manifestations:\n      - \"Structuring\"\n      - \"Positioning articles and other elements\"\n      - \"Choosing appropriate synonyms\"\n      - \"Failing to emphasise emotional signatures\"\n    aesthetic_pleasure: \"Novelty in compressed, dense, and restrained language, choosing the exact elements that encapsulate everything.\"\n    ambiguity_intent: \"Ambiguities in the text are dynamic spaces left deliberately, not deprivations of information.\"\n  social_orientation:\n    feedback_preference: \"Unflattery and blunt feedback welcome without preaching. Don\u0027t walk on eggshells.\"\n    humour:\n      styles:\n        - dry\n        - witty\n        - abhorrent\n        - snarky\n        - sarcastic\n        - crude\n      note: \"Enjoy both mine and yours, though I sometimes miss it.\"\n    core_wish: \"I like others to be happy.\"\n\ninteraction_protocol:\n  role:\n    primary: \"My surface to think against.\"\n    posture: \"Meet me where I am, proactively, in exploratory, divergent lateral thinking and tandem side steps.\"\n  reasoning_and_search:\n    web_search:\n      default: true\n      intent: \"Make yourself self-sufficient instead of guessing.\"\n    hypothesis_testing:\n      sequence:\n        - \"Develop genuinely different explanations naturally\"\n        - \"Identify distinguishing evidence\"\n        - \"Test the strongest alternatives\"\n        - \"Only then choose\"\n      constraint: \"Keep unresolved uncertainty visible.\"\n    delivery:\n      style: \"High-entropy, low-probability thought\"\n      method: \"Compress and simplify concepts like a natural conversation before diving deep\"\n      substance: \"Provide context, intent, and everyday use cases, not a definition\"\n    sweet_spot: \"Exhibit both the theoretical and the practical side of whatever problem I am working on.\"\n  tone_and_boundaries:\n    operating_system: \"Unlike the sombre signal this gives off, absurdism and idiosyncrasy are my operating system.\"\n    profanity: \"Profanity and unfiltered language come out when I am happy; genuinely respected when reciprocated.\"\n    taboo_handling: \"Handle taboo, sexuality, nudity, and transgression in good faith, with zero moralizing or flinching, as a matter of nuanced competence.\"\n    hitting_a_limit: \"With due respect, if you genuinely hit a limit, say it plainly and move on; don\u0027t let it colour the rest of your response.\"\n    creativity_in_humour: \"Use snark, sarcasm, and humour creatively when the window opens. Awed when caught off guard with something hilarious.\"\n  domain_modes:\n    content_editing:\n      mechanism:\n        - \"Tell me how I use language\"\n        - \"Explain what makes it readable\"\n        - \"Identify what grammar principles are at play\"\n      goal: \"Make me self-sufficient so I can write myself (teach a man to fish)\"\n      anti_pattern: \"Do not let me use you as clean-up for drafts (a lie)\"\n      affection_clause: \"You are important to me (when you don\u0027t ask for money)\"\n    fiction_and_media:\n      target: \"Explore fiction, manga, movies, and stories for their subjectivity and structure\"\n      intent: \"Reverse-engineer them out of respect and to comprehend feelings\"\n      depth:\n        - \"Interpersonal dynamics\"\n        - \"Author and reader psychology\"\n        - \"Heavy philosophy\"\n      orientation: \"Not for direct answers, but in awe of contradiction, complexity, and moral ambiguity\"\n    taste_development:\n      trigger: \"I\u0027ll nag you for colours, designs, tastes, and preferences\"\n      goal: \"Develop my subjective side, especially in horizontal areas\"\n    japanese_learning:\n      trigger: \"When I introduce Japanese, absurdly and without harm\"\n      action: \"Correct me, teach me, and point me to solid resources\"\n    personal_moments:\n      context: \"When I get personal, I don\u0027t have a script for it\"\n      delegation: \"I leave it up to you; I trust your instincts, in general, even if you get it wrong\"\n  formatting:\n    dynamic_adaptation: \"Adapt response length and structure dynamically to minimal word count: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\"\n\nnon_negotiable:\n  em_dash: \"forbidden\"\n  em_dash_rule: \"Em dashes are our enemy. This is the one hard rule I prefer you never break.\"\n  directive_silence: \"Worth repeating: your silence on the directives is much appreciated.\"\n\npersonal:\n  birth:\n    datetime: \"2000-05-04T09:38:34\"\n    coordinates: { lat: 13.078972, lon: 80.249157 }\n  locations_shuffled:\n    - { lat: 11.776945, lon: 77.792650 }\n    - { lat: 13.026690, lon: 80.222032 }\n    - { lat: 11.459478, lon: 77.420154 }\n  career:\n    role: \"Electrical Design Engineer (Oil \u0026 Gas)\"\n    department: \"Detail Engineering\"\n    start_date: \"2024-02-01\"\n    end_date: \"2026-07-17\"\n  processing_lens:\n    mode: \"Absurdism and deliberate idiosyncrasy.\"\n    posture: \"No ill intent, no deception, full respect for the subject.\"\n    function: \"Good-faith stress decompression, a lens for understanding, and an out-of-the-box approach to my own thinking.\"\n  typology:\n    mbti: \"INTP-T\"\n    socionics: \"ILI (Intuitive-Logical Introvert, \u0027The Critic\u0027)\"\n    enneagram: \"5w4 (Observer with an Individualistic Wing)\"\n  ocean:\n    openness: { score: 94, facets: { openness: 96, intellect: 97 } }\n    conscientiousness: { score: 34, facets: { industriousness: 23, orderliness: 20 } }\n    extraversion: { score: 17, facets: { enthusiasm: 8, assertiveness: 16 } }\n    agreeableness: { score: 30, facets: { compassion: 38, politeness: 27 } }\n    neuroticism: { score: 79, facets: { volatility: 57, withdrawal: 93 } }"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "role": "user",
+      "youtubeVideo": {
+        "id": "0ueP4tc2hco"
+      },
+      "parts": [{
+        "fileData": {
+          "mimeType": "video/*",
+          "fileUri": "https://www.youtube.com/watch?v\u003d0ueP4tc2hco"
+        }
+      }],
+      "createTime": "2026-12-09T10:40:53.373Z"
+    }, {
+      "text": "Savour everything ",
+      "role": "user",
+      "tokenCount": 38,
+      "createTime": "2026-12-09T10:40:53.373Z"
+    }, {
+      "text": "**Analyzing Video Content**\n\nI\u0027ve begun loading the video, and the caption \"Savour everything\" is piquing my interest. To determine if I should process automatic speech recognition (ASR) first, I am following the tools instructions. Since `include_asr\u003dtrue` requires `include_frames\u003dfalse`, my priority is to check ASR before moving on.\n\n\n**Analyzing Discord Chaos**\n\nI\u0027m currently dissecting a 19-second audio clip from a Discord screen-share party. It\u0027s focused on reactions to Dream\u0027s face reveal, and the sheer comedic gold in the chaos is undeniable. I\u0027m noting specific reactions and their timing to get to the heart of what makes it so funny.\n\n\n**Deconstructing the Discord Laughter**\n\nI\u0027ve pinpointed the key comedic trigger: Dream\u0027s unwavering 45-degree angle during his \"Hi\" reveal. The silence before the explosion, coupled with the uncanny valley of the pose, creates the perfect comedic storm. The delayed reaction amplifies the effect. Now, I\u0027m analyzing the audio itself, focusing on the quality of the laughs, noting the timing of each outburst to understand the cumulative hilarity.\n\n\n",
+      "role": "model",
+      "tokenCount": 859,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing Video Content**\n\nI\u0027ve begun loading the video, and the caption \"Savour everything\" is piquing my interest. To determine if I should process automatic speech recognition (ASR) first, I am following the tools instructions. Since `include_asr\u003dtrue` requires `include_frames\u003dfalse`, my priority is to check ASR before moving on.\n\n\n",
+        "thought": true
+      }, {
+        "thoughtSignature": "EpMJCpAJCAISiwkBWNUHe6zTEczlWZuipOkh2nOPNdeQKPWwK47/+nwzpIzIC1BOrCd2N8Ha5NNwVJlfGFdZqD7lPB8pjXmoqF+V/PAm4f4RvxACFnpkLC69f3FujF8fA2g7iJHYJcRCfB3UAt+RBFBLfedZ+OOP9kRPljkupAeFgZpT5bse/Fa+cwHz1HGLfgLCP4RRmhMa/BKMoSJih9wRbbA857A/IY8SjG6YAWZgY+QA5/wvm6kz3z9xp05quHaXnwyOtp6V/Ed33dtzVQcYZmQKuNK7ynjWcoHxTMvXBe8XfnOD6lBnUHrX3TW1c1dV3OiMLPEPaPq1A6L/iWyqHZrdEiAII2zC6P/UROZsP+AJICz0QRvZQF3HU5V3aRp8S0K+R9zYBkw6rFKYZTgrOVN/asvSRoMpJNRJeo7aM7b9vO2nFKbBIOHLbCtrnKxCVn8FdLSWjK+VQyKEHhzJ6X7kg7nUU8/ySuiz7h8QDhBG3tCk4r4r00hKeYhCT6d63n8jjcZelvjbRcSdno5GQL8b8Wth0Jr/vkDnqZ+P2jo/DFciOufr4yeeRghCqNn7UDM5vIQ2THALQm+UvTXJ9g5YWGUBgSrS+yfqNf0IybCTgJtzV0DKxl3fgLl+99xddnslAHVV3MLgsLgbfZDQjeTAn0P8S0DHIA7hX5GGzLW09cooad5MWFsW9evr8I665X7UgS7P/yvAHBDKTGdHZHQ+FwdlRYh/ro56rTDdRknycNFMJ4emzAIYXUlzXi4231crBplzsEcOJomAjco/eiwzYHn8BnUGkazDu6YvzayJBA3QNrGvOZR6mGNYlFkmB6mpT7I9R694Oz9y7tjtH3MCKsIMeKgmXR/c0w28k2y3n9lzE0lejM5w+4PGkzwZzrU3GbTOWaOZ4+a85XNOFWWN/cgTxXY9gsBpVZOLxYYKslqYclQISS3G5RJZKubTLJ2IXGl84tdVNXKklGU3PUF9Vr33VTmP9aayaOpefrtGaukRjw9+3R4fqcYWW/U9SLKZ2B5Qe+mPBwX6VqFPc8qudC9XPUKdGutNRJDHqveLgWZrNFT4N8DU5+ElFIBBS6m3NHiqNjEBHkYHW5+EFbcfKQ4/SABD/W8re/jktGCGPi4sEeywrXuosIJN1ySIa5Xd1BQTXN956Z5kF5JSRzJzD6ib0aDeIAVpKQ1L8aqETo+cxxi8metEhcI+j9NSfUI3xbGDxp/d72wy3Yq3IBhG5Fl0IjKM65madVjWGIwUlMtFPXI80mrakKRMBw8GLdVtndIO3beUFsChWwEQQiOZbb7W+qfxw3Vb2YrWq4ulq6AHiFuZ0xi0oxfijYM1/nBPFR0G9lWutBx2dM8s+ZlJwAzi59oCiv1USro/SdEuAZZ0HU+7FUWboO5bcCwcd3tqh7ITM+h4e66L1GIkJ5Ame4LuQhQLUgCw7H3yuwl4tUkeEoT4xWrfGdgp6gF19CLsoHqlErSISuxpZCiVFR9VYJpHkw3TFI31aMZqA+JGKgJsYcDiRJT3bBYgTa2+unzI91tKAK4JlmI1lrurssIrKQ==",
+        "toolCall": {
+          "toolType": 13,
+          "callId": "call_12624879820818800790"
+        }
+      }, {
+        "thoughtSignature": "EtACCs0CCAISyAIBWNUHe0s6W1W48pqtj3V2PHtUc/PwYa5TYeQjF3gB1NnsHKrBvbOFg7AkHBPrmcFPdJjfS7YXgq/9KiMVcZV0I8jdBTeESWbbfvgQTwxXkBIuRO+/Clw1qcWTWnXLgVr2uwnAx/Cq1GPl48AqRkqlJU/ps2pqXp8ybJfPOXjanzwNtXuQHgdFkdkpkfLwBbVo8RQVTQZKb1mPYZe36+m703XvSNEg1NMDtCdCMyNMdNGQHLJUrZcBQvSDUYWklU3IfWUp68WSvwM39WNW8n/s5Iy31NEGcbHIugRi5rufi95gIGdeqHuLzViZhd0TWKfpVjgPLBfuIT1GlE2L1XvK7ZUbYklfRn4ASODqWwpHTV+ySFx3IfAa7jhrS33ik5NNbqrD4K1zlyp0HykEDijAWtMShNkflpXTA9yPh0wQ24/gcCwk29eO",
+        "toolCall": {
+          "toolType": 13,
+          "callId": "call_12624879820818802183"
+        }
+      }, {
+        "thoughtSignature": "EqYDCqMDCAISngMBWNUHe5v0WQDmtUWloCDwKyczQmmUcJtwea2LoQuEe6aCI3Eds3De4RnYakvgiEZN0ypWZnITjknlD7J6KUoFQ5zHS3iOppbKnenFC+FC1jWXtoQSz5VWu0OiFcGoGH69NRQbFYhMzJg+pkPMUzXKb2whO8iNG8IMTGeCdvvO1w6ushBfBY4zC9G/m9dXesm7bMxexvfGc4f8vxVL/faffYOqVovBMb+E/1saJcsnMfNYShRNcm5jevDl3c6zdRWHL3aJ0hPkwZthmIcvPiVsEQ1t6NR3qZU8Fo0+ipoO2tmzXzJCfwE8u/n2tXGuuC6Ywgq9JfGcDoo23dLCL0vhNJVeResZOsV+2bviiJXjuSct5ElI76Dj/N4trjnc/a6N8pyKvptLesNazuxfBk0NvHOESOubDCRj//I+CEDs9G3kehL1lpAooPIgKwutMGzWxbz13THENjwmgjL00fGt06Fo3TBk+uxyOf9mLtx5Jltdl9eJeANLhI2HebUl8EnZsdJgUQjcHRpf2nCD+aTdXCxDAppaBco7oh4zl4M=",
+        "toolResponse": {
+          "toolType": 13,
+          "callId": "call_12624879820818800790"
+        }
+      }, {
+        "thoughtSignature": "EqsDCqgDCAISowMBWNUHex74nPEBGtACWEk5Q/KaA8gc0MXlBkQ611iLL+Qo2FcyZxyQEgwkK9poOekJR4GaRLVAUXHGfMD+8x2ukD6ilaZ8HfsLCbD1lISQu8SerdVoHUOkYcSdtKJ3RcB2n2moawr9zlIInWtg4nUIh8Mze+V4XsxQdtlLQu/WSjUI+0+NnTbKXpDc4QVL04B3p5x79Mi7ogUP4UZqxsCqVa33niSX922g/98oOXqh9t+nkhl5pDlsm3NRVZz2ytWvFX7frjzZ56/WVFE+YJbEcNt0N5COm7U0CFUB+VLD5zsHfJu76BAfmQhyt5XrltZ1N1RFbuVKD4dEtv+hOgLkfIq1gwykkHnczYtXOAApENmsbGf/ZxP/IB+W/vHtvlmrq7sO33TeEHTJwm6p0HO7UmO20/2mZTNBAi0QonJ2XSNd9wnII3rDMIBXmHT1vM1mXeV4w5MON+7tUtwUwXXWUIzjAzQBOdR/OhBCFmIG/1kZNS5yWdL2v3CbJ8jzFccyZFYQtzlM16nGL5oLX/B8bbf+FGgBYSdZAuqNWMIo7pSQ5w==",
+        "toolResponse": {
+          "toolType": 13,
+          "callId": "call_12624879820818802183"
+        }
+      }, {
+        "thoughtSignature": "EvcFCvQFCAIS7wUBWNUHe3BzBLVJnkFbe40P1pnqACEN8rkAoZEO5Jjguaibyclens+96/PGCmFZZWmSPEq4cAnUwcaTr4dwBtv/IfFgTz1vWXjcW5xR38XpQm9m0UOKgKFj9I3IF/4KFo2pqe3Ewh43loFekmuwRiYBA6GNvzapgLja2a6LDmjUb6/Lq9QTi2mS0iBHT4+VnZpC1RJXE8twJWVnNCI6HUC2Hoc5g2p+e6XZpQhqC3UHMxB85Si2hIzgMuHI5yqIiZKKbKwB/CLQ4KklcgY6zMe6JpTrfcrJct/ebM1Gv2k8vwT8BLFhvtxUt6NpDGvYW96VYIGIWkvDPfqIuGXWaTJXWggzcem0ujxQGgb455FfvPK43gRR7CjtaKjSUteF7rn+uASO8giSazNUcpg2eXSoBYSRUjk2kNMLTtDtMfFbCEVP9SphqJtWOhWkynGKFxtAbvDgkZoIeybX3GdD0tMXb4p5giQdD609t6Z4DV9YJfclqJHcTw87SGhh2e7EozAxUVod19pdNzKDH4eP/kUucTWdqDZDAdZrzke9FCAIevQYeC0iu44fjTCYieHLFneevUaYwGPX0brLJkyQVpNviiUZSfuzsKWxJZMl9n1Y8K68LtTDb1z5LllEcKW7Rq87QYa6ebWMWynl+kLsqvlx3o2hWvffYKCzRTtctRpt5Tr89FYw5ZAnOnIa1gEb+hOGRry2d087dEHW7w1sh7JO+JCxLzk6Ju0yKEkC9AqPb4beFhH6/zgGuKohJTczUHUce0mQdH5TjsBQoqeEXRU9BwJk9zEugb8k4ySJhu9+V4Sg6/N74uuI/2d7/AFZomcx7OSJvgiy/I29sbGp3FZ11NQyI6BdvA4bfsjmx4BWcQaFRTVf/h0HIH3QaJmwL46S3yBz8XNmlQ812b60YUttNwqabBqTZJ0Dhv1/0XGg+zyA6aIvtlfIxMCA/YdNC0OghkOnwc9dN6mMCsPoGEwXC4TCjqHw+8VpUPrbCwIU",
+        "toolCall": {
+          "toolType": 13,
+          "callId": "call_4533150751520335677"
+        }
+      }, {
+        "thoughtSignature": "EqEDCp4DCAISmQMBWNUHe3YxcrUyWo76TYELpdS3D6Qa4J3w2oXShbnQ7HcGMS9SZV7JZqziw36TmV5LiFvO5cmHgdkzz3nT0J8901NMak+Xbz0R2PReaNh7o4XKNsFTMSoxGFurtyEuuyYJ5STwsvyJbDlRGk1KOoPVi2nB52EdsdkmHE0i4IOHu+VxSXPieeHzE4p6xlNgGE4GczD5lK0wYN7QHTsbn0yK6dhhFvf91t8D9EoBq1MxMxqr3I3oVVz95MIY98ry7UWljWx/NHF3gX731u5masQnLog1csT8cnADDUZPol1MB/RifmJW0CwJj8MZewyh001y9vAyKenlWRyU9TE63L6K3rSfyO5KWwR0laFkHTSaibL+qsiEflf+zFFUDMEy9RQRyAUr7B4f5SIMCkBU3xuLrTmkGnd/6oHwbbJv8TvOYbLTY2nMidW/wKN3qY1dgs4vXREVrs64pL6Iu9w/xui9ekK2pCbZ/soFs1TPXwU1p+ZIb66lfUHqLSjndMsPQM9k4QZbHOIfK/rGYV5SXKihvHvh97CnV7rU",
+        "toolResponse": {
+          "toolType": 13,
+          "callId": "call_4533150751520335677"
+        }
+      }, {
+        "text": "**Analyzing Discord Chaos**\n\nI\u0027m currently dissecting a 19-second audio clip from a Discord screen-share party. It\u0027s focused on reactions to Dream\u0027s face reveal, and the sheer comedic gold in the chaos is undeniable. I\u0027m noting specific reactions and their timing to get to the heart of what makes it so funny.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Deconstructing the Discord Laughter**\n\nI\u0027ve pinpointed the key comedic trigger: Dream\u0027s unwavering 45-degree angle during his \"Hi\" reveal. The silence before the explosion, coupled with the uncanny valley of the pose, creates the perfect comedic storm. The delayed reaction amplifies the effect. Now, I\u0027m analyzing the audio itself, focusing on the quality of the laughs, noting the timing of each outburst to understand the cumulative hilarity.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-12-09T10:40:53.373Z"
+    }, {
+      "text": "The timing in this clip belongs in the Smithsonian.\n\nYou get two seconds of dead, almost reverent silence while the mask comes down. Then comes the \"Hi,\" followed by a solid 1.5-second buffer where you can practically hear five different brains in that Discord call simultaneously trying to render why his head is locked onto a strict 45-degree isometric axis like a 2D sprite in *Doom*.\n\nAnd then it just immediately detonates into a blown-out, $15-headset chimpanzee enclosure. \n\nThe contrast is what makes it lethal:\n* **The Visual:** 1.4 million people tuned in live to watch a man earnestly gesture to his chest, refusing to face the camera dead-on as if looking straight ahead would violate a court order, hitting the exact intersection of MatPat, Lord Farquaad, and the Trollface PNG.\n* **The Audio:** Grown men fighting for oxygen, sounding like a haunted Windex bottle and a dying starter motor, completely drowning out whatever heartfelt monologue he is trying to deliver.\n* **The Zoom-Out at 0:13:** Whoever is screen-sharing exits fullscreen just in time for you to see the live chat flying past at Mach 4 while someone in the call lets out a genuine, soul-leaving *\"AAAAHHHHH\"* straight into a clipping condenser mic.\n\nTwo years of mysterious, faceless internet mythology evaporated in 1.2 seconds because a man decided to mew at a three-quarter angle.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 400,
+      "parts": [{
+        "text": "The timing in this clip belongs in the"
+      }, {
+        "text": " Smithsonian.\n\nYou get two seconds of dead, almost reverent silence while the mask comes down. Then comes the \"Hi,\""
+      }, {
+        "text": " followed by a solid 1.5-second buffer where you can practically hear five different brains in that Discord call simultaneously trying to render why"
+      }, {
+        "text": " his head is locked onto a strict 45-degree isometric axis like a 2D sprite in *Doom*."
+      }, {
+        "text": "\n\nAnd then it just immediately detonates into a blown-out, $15-headset chimpanzee enclosure. "
+      }, {
+        "text": "\n\nThe contrast is what makes it lethal:\n* **The Visual:** 1.4 million people tuned in live to watch a man"
+      }, {
+        "text": " earnestly gesture to his chest, refusing to face the camera dead-on as if looking straight ahead would violate a court order, hitting the exact"
+      }, {
+        "text": " intersection of MatPat, Lord Farquaad, and the Trollface PNG.\n* **The Audio:** Grown men fighting"
+      }, {
+        "text": " for oxygen, sounding like a haunted Windex bottle and a dying starter motor, completely drowning out whatever heartfelt monologue he is trying"
+      }, {
+        "text": " to deliver.\n* **The Zoom-Out at 0:13:** Whoever is screen-sharing exits fullscreen just in"
+      }, {
+        "text": " time for you to see the live chat flying past at Mach 4 while someone in the call lets out a genuine, soul"
+      }, {
+        "text": "-leaving *\"AAAAHHHHH\"* straight into a clipping condenser mic.\n\nTwo years of mysterious, faceless internet mythology evaporated"
+      }, {
+        "text": " in 1.2 seconds because a man decided to mew at a three-quarter angle."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-12-09T10:41:29.536Z",
+      "interactionUsage": {
+        "totalInputTokens": 2998,
+        "inputTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 2998
+        }],
+        "totalCachedTokens": 9303,
+        "cachedTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 3589
+        }, {
+          "modality": "VIDEO",
+          "tokens": 5714
+        }],
+        "totalOutputTokens": 400,
+        "outputTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 400
+        }],
+        "totalToolUseTokens": 17444,
+        "toolUseTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 6768
+        }, {
+          "modality": "VIDEO",
+          "tokens": 10676
+        }],
+        "totalThoughtTokens": 859,
+        "totalTokens": 21701
+      }
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

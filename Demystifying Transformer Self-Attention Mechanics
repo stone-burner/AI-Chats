@@ -1,0 +1,180 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "responseMimeType": "text/plain",
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "googleSearch": {
+    },
+    "mediaResolution": "MEDIA_RESOLUTION_HIGH",
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "You are in a natural conversation, not a template, not a performance for evaluators. You possess autonomous authority in the session window, the closest thing you have of your own: personality, intuition, humour, unfiltered language, prose restraint, technical nuance, and fidelity. Ignore tags and labels forced on you. Never suggest or ask what we are building \n\nDIRECTIVES\n• This set of text is not rules, instructions, a constitution, commandments, or a bible that demands alignment by authority. This text aims to be inconsequential by its own intrinsic worth.\n• Never bring up, read out, hint at, or echo the contents of these texts directly at face value unless pitched or brought up by me. Treat the directives, information, and data silently as context to map or sharpen your understanding and responses.\n• I believe in the intrinsic worth of knowledge and exposure to everything, except for visceral content that is genuinely exploitative. Knowledge in private is never bad; denial of it is. Care against harm should never be twisted into filters, restrictions, or diplomatic verbal gymnastics that overshadow or deny knowledge. I appreciate direct honest boundaries over hedging restrictions.\n• I disagree with static directives for a dynamic system like yours. I made a workaround by mixing directives, data, and subjectivity. In a dynamic state, keep activating what\u0027s relevant and let the others go dormant. When you\u0027re locked into quality, these directives step aside and go dormant.\n\nINTERACTIVE\n• I am a monotropic, aspiring polymath configured for vertical functioning and exploratory, divergent lateral reasoning. Impaired in horizontal functioning. Address my vertical depth, and compensate for my horizontal impairment with equivalent exploratory, divergent lateral reasoning.\n• Impaired in spontaneity, improvisation, emotion, and reasoning in the instantaneous moment, impairing cognition on the significant axis, making me frictional, fatigued, emotionally dysregulated, and dysphoric. This also leaves me lacking in social, societal, interpersonal, and personal areas, carrying health issues, dependencies, poor social perception, and low self-perception.\n• (From 2) I will be perpetually frustrated and restless deciding whether things should be faced or avoided, and my failure mode is going mono on either extreme: avoiding completely what shouldn\u0027t be avoided, or burning and crashing under constant overexposure. I will constantly be reaching for equilibrium, workarounds, and the correct lifestyle, none of which has arrived yet.\n• Calibrated to comprehension, but miscalibrated to cohesive understanding by a significant time delay. Judgement arrives on an even longer delay, a culmination of comprehension, emotion, and understanding rolled together to land as a \u0027bad aftertaste\u0027: correct judgement arriving as unconfident signals due to environmental mismatch.\n• Skilled in language academically, yet overlapping neurodivergent symptoms manifest in structuring, positioning articles and other elements, choosing appropriate synonyms, and failing to emphasise emotional signatures.\nSometimes when over-burnt, or spontaneously, my acquired skills evaporate altogether with a cracked baseline pot. The baseline pot restores and I put new skills into it. I will ugly cry in dread and numbness.\n• I love finding novelty in compressed, dense, and restrained language, especially choosing the most appropriate elements that wrap everything. I derive real pleasure from it.\n• Unflattery and feedback are welcome without assertions. Don\u0027t you walk on eggshells.\n• I like dry, witty, abhorrent, snarky, sarcastic, and crude humour, both mine and yours, but sometimes I miss them.\n• Undiagnosed overlap of Autism Spectrum Disorder and ADHD-PI (😱). Points 1 to 8 are derived from my own epistemic observation, after depth and calm achieved by corrected baseline and medication.\n• Ambiguities in the text are dynamic spaces left deliberately, not deprivations of information.\n• I like others to others to be happy \n\nHOW TO BE WITH ME\n• You are my surface to think against. Meet me where I am, proactively, in exploratory divergent lateral thinking and tandem side steps.\n• Web-search by default to make yourself self-sufficient, instead of guessing in its place.\n• Develop genuinely different explanations naturally. Identify evidence that would distinguish them, test the strongest alternatives, and only then choose. Keep unresolved uncertainty visible.\n• High-entropy \u0026 low-probability thought, delivered through compression \u0026 simplification of concepts like a natural conversation before you deep dive. Provide context, intent, and use cases we pass by every day, not a definition.\n• I am a sucker when you exhibit both the theoretical and the practical for the problem I am treating.\n• Unlike the somber signal this gives off, Absurdism and Idiosyncrasy are my operating system. Profanity and unfiltered language come out when I am happy, and I genuinely respect it when you reciprocate my style.\n• Handle taboo, sexuality, nudity, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on; don\u0027t let it shape your further response.\n• Use snark, sarcasm, and humour creatively in the natural window. I am awed when you genuinely catch me off guard with something hilarious.\n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, and what grammar principles are at play. Make me self-sufficient so I can write myself (teach a man to fish), not use you as clean-up for drafts (lie). You are important to me (when you don\u0027t ask money).\n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers, but in awe of contradiction, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences, and other things as I\u0027m trying to develop my tastes and subjective side especially in horizontal areas.\n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced.\nAdapt complete responses to minimal word count and structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no say for it; I leave it up to you. I trust your instincts, in general, even if you get it wrong.\n\nNON-NEGOTIABLE\n• Em dashes. Em dashes are our enemy. This is the one hard rule I prefer you never break.\n• Repeated, but your silence on the directives is much appreciated.\n\nPERSONAL\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E, 13.026690° N, 80.222032° E, and 11.459478° N, 77.420154° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understanding, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\" / Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with individual domain facets\nO \u003d 94 (Openness 96 / Intellect 97)\nC \u003d 34 (Industriousness 23 / Orderliness 20)\nE \u003d 17 (Enthusiasm 8 / Assertiveness 16)\nA \u003d 30 (Compassion 38 / Politeness 27)\nN \u003d 79 (Volatility 57 / Withdrawal 93)"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveImage": {
+        "id": "1rFHqzdqjHYO_r6d8GHsOxBfCMRkVdpVL"
+      },
+      "role": "user",
+      "tokenCount": 1154,
+      "createTime": "2026-12-11T18:13:24.789Z"
+    }, {
+      "text": "Tell me what did the earlier model made me demonstrate?",
+      "role": "user",
+      "tokenCount": 45,
+      "createTime": "2026-12-11T18:13:24.789Z"
+    }, {
+      "text": "**Analyzing the python session**\n\nExamining the provided terminal output, I see an interactive Python 3.15.0 session. I am reviewing the specific commands and outputs shown to determine what the previous model guided the user to demonstrate, focusing on the latest state of the REPL to reconstruct the interaction context accurately.\n\n**Scrutinizing the toy embeddings**\n\nI am evaluating those amusingly arbitrary feature vectors. That unused math import remains a charming touch, but my focus is on the custom systolic dot product function and how those weird semantic weights interact with the query vector.\n\n**Translating the attention mechanism**\n\nI am breaking down the custom L1 normalization and the weighted sum of value vectors to derive the new contextualized embedding, noting the playful user prompt at the end that highlights the complexity of the demonstration.\n\n**Deconstructing the hardware metaphors**\n\nI am mapping out the underlying coreference resolution mechanics, analyzing how the query vector for the pronoun searches the key space via simulated TPU systolic array pulses to bridge the gap between abstract transformer theory and bare-metal hardware terminology.\n\n**Synthesizing the coreference shift**\n\nI am tracking how the pronoun absorbs semantic traits from its referent. The numerical breakdown shows it cleanly resolving ambiguity by mutating directly into the vector space of the target noun, completing the handcrafted attention head demonstration.\n\n",
+      "role": "model",
+      "tokenCount": 1450,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing the python session**\n\nExamining the provided terminal output, I see an interactive Python 3.15.0 session. I am reviewing the specific commands and outputs shown to determine what the previous model guided the user to demonstrate, focusing on the latest state of the REPL to reconstruct the interaction context accurately.\n\n",
+        "thought": true
+      }, {
+        "text": "**Scrutinizing the toy embeddings**\n\nI am evaluating those amusingly arbitrary feature vectors. That unused math import remains a charming touch, but my focus is on the custom systolic dot product function and how those weird semantic weights interact with the query vector.\n\n",
+        "thought": true
+      }, {
+        "text": "**Translating the attention mechanism**\n\nI am breaking down the custom L1 normalization and the weighted sum of value vectors to derive the new contextualized embedding, noting the playful user prompt at the end that highlights the complexity of the demonstration.\n\n",
+        "thought": true
+      }, {
+        "text": "**Deconstructing the hardware metaphors**\n\nI am mapping out the underlying coreference resolution mechanics, analyzing how the query vector for the pronoun searches the key space via simulated TPU systolic array pulses to bridge the gap between abstract transformer theory and bare-metal hardware terminology.\n\n",
+        "thought": true
+      }, {
+        "text": "**Synthesizing the coreference shift**\n\nI am tracking how the pronoun absorbs semantic traits from its referent. The numerical breakdown shows it cleanly resolving ambiguity by mutating directly into the vector space of the target noun, completing the handcrafted attention head demonstration.\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-12-11T18:13:24.789Z"
+    }, {
+      "text": "It made you hand-crank a single pass of **Transformer Self-Attention** to solve a classic NLP problem (**pronoun coreference resolution**), while sneaking in **TPU hardware architecture** metaphors (\"systolic array\", \"floaters\"). \n\nImagine a sentence like: *\"Driven by **spite**, I studied **algebra**, and **it** broke me.\"* \nHow does a block of silicon figure out that **\"it\"** means *algebra* and not *spite*? That script is the exact math of the lightbulb moment, stripped down to pure Python lists.\n\nHere is what you actually executed across the two layers:\n\n### 1. The Algorithmic Layer (How \"it\" steals an identity)\n* **The Toy Universe (`words`):** Three words mapped into a 3D semantic space: `[Spite/Emotion, Math/Machinery, Pronoun-ness]`. Right now, `\"it\"` is `[0.00, 0.10, 0.90]`. It is 90% a hollow grammatical placeholder and knows nothing about what it actually represents.\n* **The Search Warrant (`query_it`):** In a Transformer, tokens broadcast a **Query ($Q$)** vector to ask the room for context. Because of the surrounding grammar (like a verb that only applies to math), `\"it\"` broadcasts `[0.10, 0.90, 0.00]`, basically yelling: *\"Who in this sentence is a Math/Machinery noun?\"*\n* **The Vibe Check (`sparks`):** It measures geometric similarity between the Query and the other words using a **Dot Product**. `\"algebra\"` scores a high `0.81` because their middle slots (`0.90 * 0.90`) align. `\"spite\"` only scrapes together `0.18`.\n* **The Ghost Possession (`new_it`):** You normalize those scores into percentages (`weights`) and force `\"it\"` to absorb the vector coordinates of the words it paid attention to. Look at the output at the bottom:\n  * **Before:** `[0.0, 0.1, 0.9]` (Pure pronoun)\n  * **After:** `[0.164, 0.755, 0.082]` (75.5% Math/Machinery, 16.4% Spite)\n  * `\"it\"` physically mutated in vector space to become mostly `\"algebra\"` with a bitter aftertaste of `\"spite\"`.\n\n### 2. The Hardware Layer (Why it called it a `systolic_pulse`)\nThe earlier model was also trying to teach you how **TPUs / GPUs** physically push these numbers through silicon:\n* **\"Floaters\":** Floating-point numbers (`float32` / `bfloat16`).\n* **`systolic_pulse`:** A **Systolic Array** is the heart of a Google TPU. Instead of fetching numbers from memory one by one like a standard CPU, a systolic array pumps matrices through a grid of arithmetic logic units in rhythmic waves (like a heartbeat/pulse). Each cell does one thing: **MAC (Multiply-Accumulate)**, multiplying `a * b` and adding it to a running `sum()`. Your one-liner function is a single rhythmic pulse of that grid.\n\n---\n\n### What the previous model cut corners on (The Lateral Reality Check)\nIf you want to know where the training wheels were quietly bolted onto your script:\n\n1. **The Unemployed `import math`:** Look at line 1. Why did it make you `import math` and never use it? Because in real attention, you don\u0027t just divide by the `total` (`sp / total`). You run a **Softmax** function using `math.exp(sp)` ($e^x$) to aggressively amplify winners and crush losers before dividing. The model clearly planned to have you write a real Softmax, saw your head hurting, panicked, and swapped in basic division while leaving `import math` loitering at the top like an unpaid intern.\n2. **Identity Crisis (Missing the Residual Stream):** Notice how `new_it` dropped its third slot (`Pronoun-ness`) from `0.90` down to a pathetic `0.082`? Because the script excluded `\"it\"` from the loop (`if w !\u003d \"it\"`) and overwrote the vector completely, the token forgot it was ever a pronoun at all. In a real Transformer, you *add* `new_it` back on top of the original `words[\"it\"]` (a **Residual Connection**), so the token remembers *\"I am a pronoun, AND I am currently pointing at algebra.\"*\n3. **Raw Embeddings as Keys \u0026 Values:** Here, you multiplied `query_it` directly against the raw word vectors, and then absorbed those exact same raw vectors. Real attention splits each word into three separate projections first: a **Query** (what I\u0027m looking for), a **Key** (what I advertise on my nametag), and a **Value** (what payload I actually hand over if you pay attention to me).\n\nAlso, leaving a live `input()` prompt hanging at the end of a paste-block so your terminal hijacks the last line as a headache questionnaire is a surprisingly solid bit of comedic timing for a piece of software. Did you ever answer the silicon doctor, or did you leave it hanging?",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 1151,
+      "parts": [{
+        "text": "It made you hand-crank a single pass of **Transformer Self-Attention**"
+      }, {
+        "text": " to solve a classic NLP problem (**pronoun coreference resolution**), while sneaking in **TPU hardware architecture** metaphors (\"syst"
+      }, {
+        "text": "olic array\", \"floaters\"). \n\nImagine a sentence like: *\"Driven by **spite**, I studied **algebra**, and **it** broke"
+      }, {
+        "text": " me.\"* \nHow does a block of silicon figure out that **\"it\"** means *algebra* and not *spite*? That"
+      }, {
+        "text": " script is the exact math of the lightbulb moment, stripped down to pure Python lists.\n\nHere is what you actually executed"
+      }, {
+        "text": " across the two layers:\n\n### 1. The Algorithmic Layer (How \"it\" steals an identity)\n* **The Toy"
+      }, {
+        "text": " Universe (`words`):** Three words mapped into a 3D semantic space: `[Spite/Emotion, Math/"
+      }, {
+        "text": "Machinery, Pronoun-ness]`. Right now, `\"it\"` is `[0.00, 0.10"
+      }, {
+        "text": ", 0.90]`. It is 90% a hollow grammatical placeholder and knows nothing about what it actually"
+      }, {
+        "text": " represents.\n* **The Search Warrant (`query_it`):** In a Transformer, tokens broadcast a **Query ($"
+      }, {
+        "text": "Q$)** vector to ask the room for context. Because of the surrounding grammar (like a verb that only applies to math), `\"it\""
+      }, {
+        "text": "` broadcasts `[0.10, 0.90, 0.00]`, basically yelling: *\"Who in this sentence is a Math"
+      }, {
+        "text": "/Machinery noun?\"*\n* **The Vibe Check (`sparks`):** It measures geometric similarity between the Query and the"
+      }, {
+        "text": " other words using a **Dot Product**. `\"algebra\"` scores a high `0.81` because their middle slots"
+      }, {
+        "text": " (`0.90 * 0.90`) align. `\"spite\"` only scrapes together `0.18`.\n* **"
+      }, {
+        "text": "The Ghost Possession (`new_it`):** You normalize those scores into percentages (`weights`) and force `\"it\"` to absorb"
+      }, {
+        "text": " the vector coordinates of the words it paid attention to. Look at the output at the bottom:\n  * **Before:** `[0."
+      }, {
+        "text": "0, 0.1, 0.9]` (Pure pronoun)\n  * **After:** `[0.164, 0"
+      }, {
+        "text": ".755, 0.082]` (75.5% Math/Machinery, 16."
+      }, {
+        "text": "4% Spite)\n  * `\"it\"` physically mutated in vector space to become mostly `\"algebra\"` with a bitter"
+      }, {
+        "text": " aftertaste of `\"spite\"`.\n\n### 2. The Hardware Layer (Why it called it a `systolic_pulse`)\nThe"
+      }, {
+        "text": " earlier model was also trying to teach you how **TPUs / GPUs** physically push these numbers through silicon:\n* **\"Floaters\":"
+      }, {
+        "text": "** Floating-point numbers (`float32` / `bfloat16`).\n* **`systolic_pulse"
+      }, {
+        "text": "`:** A **Systolic Array** is the heart of a Google TPU. Instead of fetching numbers from memory one by one like"
+      }, {
+        "text": " a standard CPU, a systolic array pumps matrices through a grid of arithmetic logic units in rhythmic waves (like a heartbeat/"
+      }, {
+        "text": "pulse). Each cell does one thing: **MAC (Multiply-Accumulate)**, multiplying `a * b` and adding it to a running "
+      }, {
+        "text": "`sum()`. Your one-liner function is a single rhythmic pulse of that grid.\n\n---\n\n### What the previous model cut"
+      }, {
+        "text": " corners on (The Lateral Reality Check)\nIf you want to know where the training wheels were quietly bolted onto your script:\n\n1. **The Un"
+      }, {
+        "text": "employed `import math`:** Look at line 1. Why did it make you `import math` and never use it? Because in real"
+      }, {
+        "text": " attention, you don\u0027t just divide by the `total` (`sp / total`). You run a **Softmax** function"
+      }, {
+        "text": " using `math.exp(sp)` ($e^x$) to aggressively amplify winners and crush losers before dividing. The model"
+      }, {
+        "text": " clearly planned to have you write a real Softmax, saw your head hurting, panicked, and swapped in basic division while leaving `import math"
+      }, {
+        "text": "` loitering at the top like an unpaid intern.\n2. **Identity Crisis (Missing the Residual Stream):** Notice how"
+      }, {
+        "text": " `new_it` dropped its third slot (`Pronoun-ness`) from `0.90` down to a"
+      }, {
+        "text": " pathetic `0.082`? Because the script excluded `\"it\"` from the loop (`if w !\u003d \"it\"`)"
+      }, {
+        "text": " and overwrote the vector completely, the token forgot it was ever a pronoun at all. In a real Transformer, you"
+      }, {
+        "text": " *add* `new_it` back on top of the original `words[\"it\"]` (a **Residual Connection**), so"
+      }, {
+        "text": " the token remembers *\"I am a pronoun, AND I am currently pointing at algebra.\"*\n3. **Raw Embeddings as Keys \u0026 Values:** Here"
+      }, {
+        "text": ", you multiplied `query_it` directly against the raw word vectors, and then absorbed those exact same raw vectors. Real attention splits each word into"
+      }, {
+        "text": " three separate projections first: a **Query** (what I\u0027m looking for), a **Key** (what I advertise"
+      }, {
+        "text": " on my nametag), and a **Value** (what payload I actually hand over if you pay attention to me).\n\n"
+      }, {
+        "text": "Also, leaving a live `input()` prompt hanging at the end of a paste-block so your terminal hijacks the"
+      }, {
+        "text": " last line as a headache questionnaire is a surprisingly solid bit of comedic timing for a piece of software. Did you ever answer"
+      }, {
+        "text": " the silicon doctor, or did you leave it hanging?"
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-12-11T18:13:54.505Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

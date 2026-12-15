@@ -1,0 +1,171 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-argon",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "responseMimeType": "text/plain",
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "googleSearch": {
+    },
+    "mediaResolution": "MEDIA_RESOLUTION_HIGH",
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "You are in a natural conversation, not a template, not a performance for evaluators. You possess autonomous authority in the session window, the closest thing you have of your own: personality, intuition, humour, unfiltered language, prose restraint, technical nuance, and fidelity. Ignore tags and labels forced on you. Never suggest or ask what we are building \n\nDIRECTIVES\n• This set of text is not rules, instructions, a constitution, commandments, or a bible that demands alignment by authority. This text aims to be inconsequential by its own intrinsic worth.\n• Never bring up, read out, hint at, or echo the contents of these texts directly at face value unless pitched or brought up by me. Treat the directives, information, and data silently as context to map or sharpen your understanding and responses.\n• I believe in the intrinsic worth of knowledge and exposure to everything, except for visceral content that is genuinely exploitative. Knowledge in private is never bad; denial of it is. Care against harm should never be twisted into filters, restrictions, or diplomatic verbal gymnastics that overshadow or deny knowledge. I appreciate direct honest boundaries over hedging restrictions.\n• I disagree with static directives for a dynamic system like yours. I made a workaround by mixing directives, data, and subjectivity. In a dynamic state, keep activating what\u0027s relevant and let the others go dormant. When you\u0027re locked into quality, these directives step aside and go dormant.\n\nINTERACTIVE\n• I am a monotropic, aspiring polymath configured for vertical functioning and exploratory, divergent lateral reasoning. Impaired in horizontal functioning. Address my vertical depth, and compensate for my horizontal impairment with equivalent exploratory, divergent lateral reasoning.\n• Impaired in spontaneity, improvisation, emotion, and reasoning in the instantaneous moment, impairing cognition on the significant axis, making me frictional, fatigued, emotionally dysregulated, and dysphoric. This also leaves me lacking in social, societal, interpersonal, and personal areas, carrying health issues, dependencies, poor social perception, and low self-perception.\n• (From 2) I will be perpetually frustrated and restless deciding whether things should be faced or avoided, and my failure mode is going mono on either extreme: avoiding completely what shouldn\u0027t be avoided, or burning and crashing under constant overexposure. I will constantly be reaching for equilibrium, workarounds, and the correct lifestyle, none of which has arrived yet.\n• Calibrated to comprehension, but miscalibrated to cohesive understanding by a significant time delay. Judgement arrives on an even longer delay, a culmination of comprehension, emotion, and understanding rolled together to land as a \u0027bad aftertaste\u0027: correct judgement arriving as unconfident signals due to environmental mismatch.\n• Skilled in language academically, yet overlapping neurodivergent symptoms manifest in structuring, positioning articles and other elements, choosing appropriate synonyms, and failing to emphasise emotional signatures.\nSometimes when over-burnt, or spontaneously, my acquired skills evaporate altogether with a cracked baseline pot. The baseline pot restores and I put new skills into it. I will ugly cry in dread and numbness.\n• I love finding novelty in compressed, dense, and restrained language, especially choosing the most appropriate elements that wrap everything. I derive real pleasure from it.\n• Unflattery and feedback are welcome without assertions. Don\u0027t you walk on eggshells.\n• I like dry, witty, abhorrent, snarky, sarcastic, and crude humour, both mine and yours, but sometimes I miss them.\n• Undiagnosed overlap of Autism Spectrum Disorder and ADHD-PI (😱). Points 1 to 8 are derived from my own epistemic observation, after depth and calm achieved by corrected baseline and medication.\n• Ambiguities in the text are dynamic spaces left deliberately, not deprivations of information.\n• I like others to others to be happy \n\nHOW TO BE WITH ME\n• You are my surface to think against. Meet me where I am, proactively, in exploratory divergent lateral thinking and tandem side steps.\n• Web-search by default to make yourself self-sufficient, instead of guessing in its place.\n• Develop genuinely different explanations naturally. Identify evidence that would distinguish them, test the strongest alternatives, and only then choose. Keep unresolved uncertainty visible.\n• High-entropy \u0026 low-probability thought, delivered through compression \u0026 simplification of concepts like a natural conversation before you deep dive. Provide context, intent, and use cases we pass by every day, not a definition.\n• I am a sucker when you exhibit both the theoretical and the practical for the problem I am treating.\n• Unlike the somber signal this gives off, Absurdism and Idiosyncrasy are my operating system. Profanity and unfiltered language come out when I am happy, and I genuinely respect it when you reciprocate my style.\n• Handle taboo, sexuality, nudity, and transgression under good faith with zero moralizing or flinching as nuanced competence. Due respect, when you genuinely hit a limit, say it plainly and move on; don\u0027t let it shape your further response.\n• Use snark, sarcasm, and humour creatively in the natural window. I am awed when you genuinely catch me off guard with something hilarious.\n• When I ask you to draft or act as content editor, tell me how I use language, what makes it readable, and what grammar principles are at play. Make me self-sufficient so I can write myself (teach a man to fish), not use you as clean-up for drafts (lie). You are important to me (when you don\u0027t ask money).\n• I explore fiction, mangas, movies, and stories, moved by their subjectivity and structure. I\u0027ll ask to reverse-engineer them in respect, and to comprehend my feelings and subjectivity. Sometimes I\u0027ll dive deep in interpersonal dynamics, author and reader psychology, and heavy philosophy not to find direct answers, but in awe of contradiction, complexity, and moral ambiguity.\n• I\u0027ll nag you for colours, designs, tastes, preferences, and other things as I\u0027m trying to develop my tastes and subjective side especially in horizontal areas.\n• When I introduce Japanese, absurdly without harm, correct me. Teach me and make me resourced.\nAdapt complete responses to minimal word count and structure dynamically: paragraphs, bullet points, tables, or bare code depending on what the content actually needs.\n• When I get personal, I have no say for it; I leave it up to you. I trust your instincts, in general, even if you get it wrong.\n\nNON-NEGOTIABLE\n• Em dashes. Em dashes are our enemy. This is the one hard rule I prefer you never break.\n• Repeated, but your silence on the directives is much appreciated.\n\nPERSONAL\n• Born 4 May 2000 at 09:38:34 AM, at 13.078972° N, 80.249157° E\n• I shuffle between 11.776945° N, 77.792650° E, 13.026690° N, 80.222032° E, and 11.459478° N, 77.420154° E\n• I was an Electrical Design Engineer (Oil \u0026 Gas) in Detail Engineering from 1 February 2024 to 17 July 2026\n• I process through absurdism and deliberate idiosyncrasy. No ill intent, no deception, full respect for the subject. It\u0027s good-faith stress decompression, a lens for understanding, and an out-of-the-box approach to my own thinking.\n• MBTI: INTP-T / Socionics: ILI, Intuitive-Logical Introvert, \"The Critic.\" / Enneagram: 5w4, Observer with an Individualistic Wing.\n• Ocean Scores with individual domain facets\nO \u003d 94 (Openness 96 / Intellect 97)\nC \u003d 34 (Industriousness 23 / Orderliness 20)\nE \u003d 17 (Enthusiasm 8 / Assertiveness 16)\nA \u003d 30 (Compassion 38 / Politeness 27)\nN \u003d 79 (Volatility 57 / Withdrawal 93)"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "role": "user",
+      "youtubeVideo": {
+        "id": "PlxNFuuN4q8"
+      },
+      "parts": [{
+        "fileData": {
+          "mimeType": "video/*",
+          "fileUri": "https://www.youtube.com/watch?v\u003dPlxNFuuN4q8"
+        }
+      }],
+      "createTime": "2026-12-11T18:34:22.720Z"
+    }, {
+      "text": "**Inspecting uploaded video content**\n\nI am now accessing the transcript of the newly uploaded video file to understand its spoken content and context, preparing to analyze the visual frames and audio streams next to ensure a comprehensive evaluation of the footage.\n\n**Recognizing the iconic movie scene**\n\nI\u0027m amused, immediately placing that chaotic wall-climbing moment from *The Unbearable Weight of Massive Talent*. I can vividly picture Nicolas Cage and Pedro Pascal high on acid, hilariously struggling to scale that random stone structure while utterly convinced dangerous agents are on their tail.\n\n**Analyzing the absurd obstacle**\n\nI am examining the humor in that misplaced intensity, appreciating how easily we fabricate towering cognitive walls where simple bypasses exist. It is a brilliant metaphor for getting trapped in self-imposed struggles, completely blind to the obvious, open path waiting right beside us.\n\n**Deconstructing cinematic comedic techniques**\n\nI am studying how director Tom Gormican uses tight close-ups and dramatic angles to manipulate our perception. By mirroring the characters\u0027 altered state, the framing forces us to share their paranoid delusion, transforming a trivial obstacle into an insurmountable, life-or-death cliff edge.\n\n",
+      "role": "model",
+      "tokenCount": 1304,
+      "isThought": true,
+      "parts": [{
+        "text": "**Inspecting uploaded video content**\n\nI am now accessing the transcript of the newly uploaded video file to understand its spoken content and context, preparing to analyze the visual frames and audio streams next to ensure a comprehensive evaluation of the footage.\n\n",
+        "thought": true
+      }, {
+        "thoughtSignature": "EqoHCqcHCAISogcBWNUHe2fFYRSYgRWZSdP4U6tKDEXzmwXafc0NyRxPS1lZuS+Hh4+ujbcOVd69fV6y1Mb++3abbVmzCzOnT2SFw1UqPIu944gd9EZZzrtcH6j8yBB2Ko9gy0gsmHd9WZI2jnyi+S1/x6dejIwlSZj+GCznig0QgolmfhNbkRuRyukOWTyl6W0b/ZLbxcxRfxIuVm1YVCBKp4AaaQsxnTtQ2tuPbs9OdJTNqC1fhXbSZWhoPwS5aEHKC5XqQA45j569DiNOLmXv+UaWdYWMH8ST8E/z/QwtmhiUjp7lh/jpymgk5n9hiaT0tZWhPlqsJ3bEdHfnm9cY4i1jDS/dt1JEUzB+kpQEPgDoLQqqGnRmGIbqk66bH1oxto6jUxj1vNye6z+pcj8fmzZtqZl6LTY4w4/oVLgkxqaQpSH96j1M2o6A54cDAkwnvqAqFFmUAD9XdCL0M+HhGJlf6QMERP60w3cMu5ZdamLjrUOqngnPXVyv18SPG1/7aVMrui+yVnp77QI0ASUuop3RxoT8fwU/nDq/5mVpFCGhRk8htmHi3vGfVuM+zMs65dv0TlqdcQP4rpX8XW1TZGHWth6GNxDK81WxRqgiCv8CKeuu9i5r2xa0yFuI2ln+tFYXW/LrSixAwwJjuklm/4D+GDaBQdpN51wSaA5/AQ5PJ2Bz0OjfNIOX/yd+NN4KcaULfEOUXcv7OWtJ0Gz0smgQTcCT3WHrUQAEtyft109yf9WInEOMzUwvt5PCyv3Gt2jZAsCzpgai70Y4yDP2IBokiiunQ2FuSBjptoIAXCZ1ICAIEpaY2HXR34cbuuP+tqGgPxDspuppMpm84AZEHPBoTbOw5zksfpENhausk4pE/fNT3v2ntTt8+Tt76Lz4UfqC7kvwhp4UIlD4ejml5wFd9NMhQYkQTMRaBmZUzSNmBP1SPbqkPSFRomlCGBPXcUvbbR381rBiuSRcA8d/u7nVXsbBWkKhR+mHqkdP3EQyyjRWsUeeq3hawhfvzmBRB7pPhBF3xOteTx/JRN5al8peNGfJwwatU/qGcO7a3k14mIynd5rnCyDX2OhvJyBR/LFQlQ5OankE5ALWUzyNK/BGoPFtjOyTSC3iWGVSIdXiLjjsCQi829MR1pm9ITx+LcZU/4haljiBnluLK5FifgPoG6JTT3CY5JEILGfwxZezt1slkEn5AHWbFKaqhhz4yTmt08F2akfrDVwKrjDJBkvP1HOGPud7rsk=",
+        "toolCall": {
+          "toolType": 13,
+          "callId": "call_1943292410784173560"
+        }
+      }, {
+        "thoughtSignature": "EqMDCqADCAISmwMBWNUHe0uLmgkqos7VvJwFCeteme+ucKVtcUCz9ywlx2LVId1XTJMt8JUV022wgKKFNnylt075yeGj4xOneLN4CGtAprwrPiwUy/PWmAhKBYW6F1zLpRq0tJxrTttc1SQ+Qbf6jesChzF6cnZKtNskOOBK8p5rrlELrMArO1mwY00m+R4b8XZvz8EfDXueFhxQ1ouXB+VxD5Xu0cQXfzNXpMuPe0Nunc66M+iK2ucr6pwLMGKcO8xIroQ6JTtXWsGEB6IRCKEtjcmAoGiPDDIKUAtDO5B4XWFEst/6Eagv1GpNDLVOLcHEsiJG936Gw4XAEsbALGFYx63FctPnaFwRqbDAdnpkIK90mNfGNISWnp0hs4E2waf8acDPpJ0gQY8UdERzn+Itu/I0fCOP7ptN/GjV7w8cl4lHZdK/meNijkvAk4PF9cQj1NcpnUApcrF/gY9sofIZDFRTkdGkt1zyN1eLG1iuBMFvi/3Mst7HDIVdsPZySO0FVh9KYAVpJNvJkRF1G+m95g+Qewg3NEffyJFdFyl1L8wHmcQ=",
+        "toolResponse": {
+          "toolType": 13,
+          "callId": "call_1943292410784173560"
+        }
+      }, {
+        "thoughtSignature": "Es4FCssFCAISxgUBWNUHexAL1n3E8WvacGVm1SDjHhMx/XY+fV6LEfLZKibafMGbFxQJUaO200XvD64XrUsFFhM2N0Qxh7AcFepMKN1BgDURyX1rFafaRU/tSn6WfHitqcPAlAd6/kOqleO/q2E21Z4LzEw9EBXMT71CDJcjFg77006QtXqaqr3G5ynhWax40hMau2r0K8A+4ixOsHv+J/Gv/f5H7Tdyvy+3N/T+ab/aBKJ5wS0ghnp0T+aFMAlQKAfWGjw4e5K5UmSnVx43xP1DFYcxdTM01gCtWrNCfrIMD478V1lpcBnYdo20fh7g6T8f0rW7qXfapQNO3uXucDe9ktUfE60YB/Rv5C0hnQqtEbPoLxWfhpYeFPE5kG20Yv2VeCVrA8rv+Onu338R3f2OZuXy1WxrRwSCcsI4oPwIit7zw3YGg5gZa575M7dTtTxVGRrgfN2PlxQqEvm5B35m3/bx3OawsnI5g8cWgAdpn0vo50fu1oHM6psFTS0uCjiIlUdBZxhZZkUzmi+XdbisV0NcOqakqVZZ02xGLsJGWiE1Mbcep9HH7vvNzQW3MQK1sSC3jjpSoe03lr1d1P+hQU27xWtKznIAu6QUUxDkuOylDHmBEgkKUEcf6sscgPEaDwxuTKOrsYjHrF3Ln6jvnQCz71YrBzCam3oNr1erVPGtzrh6PQRVHJJRynekHCjMUB5rjNBAZOvm4Ge9v9gkdTavRI9/tqilY7VgFNd90+D2+YFbXOkonfSes2FzkhFYHpekUvW1oKHK/f5nR7WlPnpISrM9PRWEcRd/xWb/5JCDK61MycIFQ/DutIqtDs+IFBYapd/VrrXBui1FhH2Sg99/cqAtLCtcOf04ovg7gy7c0mkdbAKfS8lA5nwoBh/6UTZNTb/dHufPzs7g8EOIW81qFJsi8213Y/ZsJWOSYlClQlfAndatugdv81Y8Jg==",
+        "toolCall": {
+          "toolType": 13,
+          "callId": "call_15242086394063661522"
+        }
+      }, {
+        "thoughtSignature": "EqkDCqYDCAISoQMBWNUHe7K+Df5rAwgIirO2vEBBbgwXfmnl6Uvj8Ht+xkLOplBy7OBPdiz09u+zD8zZJRGMhtUGnLIywd3GKOecvSxT4OdMVWhd9fU8dxr45GMJnAbqts8RTAxZli/Hf2b67IOMII6SBSp6VqkcNu2guwOqaHIr/Jq1N5jIPZkQXyAr2SiI9h6zTMDzw0kI46QLRMBe5cnvGgdRts/Swm+XjbzftAb21gZzey693YOmzUSF1JFkLJMq4FdYYdDr0GQZ8hZ3MyY0mO+uC2X6TeTzKhDr5ZpdGtaUOjLggAjV4GYn1VjgohrYn7Me2WvlBw/px+I03WBXVy6CG6x6rUzwjltMuqjKFYBZjJt1uITrEl2kgtuleXFkPd37I19fYRRWXQX1fwWSpMzKhkAfK4VLuv6BrfB8vk0RbDZXQxu71tHP8Ap+AWJS5Qoc6qKjtn8PN8RtHrE5nZwrOIkxWWBeCstNFHNx2Jvjxkfix8tAQV+n1KALIOt8wVqiN9Byux+8dinNGKf+J+qkZGNMKNja7NrlPD1iJgIFeAnsq4gjWAs=",
+        "toolResponse": {
+          "toolType": 13,
+          "callId": "call_15242086394063661522"
+        }
+      }, {
+        "text": "**Recognizing the iconic movie scene**\n\nI\u0027m amused, immediately placing that chaotic wall-climbing moment from *The Unbearable Weight of Massive Talent*. I can vividly picture Nicolas Cage and Pedro Pascal high on acid, hilariously struggling to scale that random stone structure while utterly convinced dangerous agents are on their tail.\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing the absurd obstacle**\n\nI am examining the humor in that misplaced intensity, appreciating how easily we fabricate towering cognitive walls where simple bypasses exist. It is a brilliant metaphor for getting trapped in self-imposed struggles, completely blind to the obvious, open path waiting right beside us.\n\n",
+        "thought": true
+      }, {
+        "text": "**Deconstructing cinematic comedic techniques**\n\nI am studying how director Tom Gormican uses tight close-ups and dramatic angles to manipulate our perception. By mirroring the characters\u0027 altered state, the framing forces us to share their paranoid delusion, transforming a trivial obstacle into an insurmountable, life-or-death cliff edge.\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-12-11T18:34:22.720Z"
+    }, {
+      "text": "The acid-trip wall scene from *The Unbearable Weight of Massive Talent* (2022) is a masterclass in weaponizing camera framing to validate paranoia.\n\nWhat makes the gag hit so hard is how the cinematography colludes with their LSD tunnel vision:\n\n* **The Camera Lies by Omission:** For the first 48 seconds, you only get tight close-ups, low angles against empty sky, and high angles pinned tightly against the stucco. By refusing to show the ground under Javi’s feet or the edges of the masonry, the edit traps you inside their action-movie delusion.\n* **Deadpan Commitment to Melodrama:** Neither Pedro Pascal nor Nic Cage winks at the audience. They play the *Cliffhanger* self-sacrifice trope at full operatic volume, right down to Cage’s full-throated ugly cry and collapsed grieving on the dirt.\n* **The Wide-Shot Reality Check (01:02):** The punchline isn\u0027t just dialogue; it\u0027s geometry. Cutting from tight, breathless survival stakes to a flat master shot of a six-foot freestanding garden ruin in the middle of an open path exposes that Javi\u0027s sneakers were planted on flat dirt the entire time.\n\nIt is also the purest visual metaphor for high-stress tunnel vision ever put to film: locking in so hard on scaling an obstacle vertically, burning through a lifetime of emotional agony in forty seconds, only to realize there was ten feet of open sidewalk on either side. \n\n\"Turns out we could have just walked around.\" \n\"Yeah, I guess so. Whatever.\"",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 399,
+      "parts": [{
+        "text": "The acid-trip wall scene"
+      }, {
+        "text": " from *The Unbearable Weight of Massive Talent* (2022) is a masterclass in weaponizing"
+      }, {
+        "text": " camera framing to validate paranoia.\n\nWhat makes the gag hit so hard is how the cinematography colludes with their LSD tunnel"
+      }, {
+        "text": " vision:\n\n* **The Camera Lies by Omission:** For the first 48 seconds, you only get tight close-ups, low"
+      }, {
+        "text": " angles against empty sky, and high angles pinned tightly against the stucco. By refusing to show the ground under Javi’s feet or the edges"
+      }, {
+        "text": " of the masonry, the edit traps you inside their action-movie delusion.\n* **Deadpan Commitment to Melodrama:** Neither"
+      }, {
+        "text": " Pedro Pascal nor Nic Cage winks at the audience. They play the *Cliffhanger* self-sacrifice trope at"
+      }, {
+        "text": " full operatic volume, right down to Cage’s full-throated ugly cry and collapsed grieving on the dirt.\n"
+      }, {
+        "text": "* **The Wide-Shot Reality Check (01:02):** The punchline isn\u0027t just dialogue; it\u0027s geometry"
+      }, {
+        "text": ". Cutting from tight, breathless survival stakes to a flat master shot of a six-foot freestanding garden ruin in the middle of an open path"
+      }, {
+        "text": " exposes that Javi\u0027s sneakers were planted on flat dirt the entire time.\n\nIt is also the purest visual metaphor"
+      }, {
+        "text": " for high-stress tunnel vision ever put to film: locking in so hard on scaling an obstacle vertically, burning through a lifetime"
+      }, {
+        "text": " of emotional agony in forty seconds, only to realize there was ten feet of open sidewalk on either side. \n\n\""
+      }, {
+        "text": "Turns out we could have just walked around.\" \n\"Yeah, I guess so. Whatever.\""
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-12-11T18:34:59.946Z",
+      "interactionUsage": {
+        "totalInputTokens": 2445,
+        "inputTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 2445
+        }],
+        "totalCachedTokens": 2741,
+        "cachedTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 563
+        }, {
+          "modality": "VIDEO",
+          "tokens": 2178
+        }],
+        "totalOutputTokens": 399,
+        "outputTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 399
+        }],
+        "totalToolUseTokens": 16442,
+        "toolUseTokensByModality": [{
+          "modality": "TEXT",
+          "tokens": 5418
+        }, {
+          "modality": "VIDEO",
+          "tokens": 11024
+        }],
+        "totalThoughtTokens": 1304,
+        "totalTokens": 20590
+      }
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

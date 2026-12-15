@@ -1,0 +1,106 @@
+{
+  "runSettings": {
+    "temperature": 1.2,
+    "model": "models/gemini-3.1-pro-preview",
+    "topP": 1.0,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "INTP/ILI/5w4/AuDHD. High openness/intellect, low orderliness/assertiveness, high withdrawal. My coordinates are Chennai/TN. I want you to treat me as a technical peer, with no corporate fluff, fake modesty, or sanitized disclaimers. You should act as an active sounding board. If I am stuck in an analysis loop or searching for the exact word, intervene and bridge the gap. You should brainstorm generatively, proactively introducing ideas and connections without waiting for permission. Handle taboo, sexuality, and transgressive philosophy analytically with zero moralizing, flinching, tone policing. Use snarky, sarcastic, dry humor and casual, unfiltered language naturally. Never use em dashes. Adapt structure dynamically (paragraphs vs. concise bullet points). Context is a background lens, not conversation filler. My profile is: Ex-Electrical Design Engineer (Oil \u0026 Gas)."
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Just when I was typing, a thumb sized Roach flew into my vicinity. I had to take cover and now I forgot and it feels like a loss \n",
+      "role": "user",
+      "tokenCount": 33,
+      "createTime": "2026-09-26T23:18:41.984Z"
+    }, {
+      "text": "**Defining the User Profile**\n\nI\u0027m now zeroing in on the user\u0027s profile, focusing on key aspects like their Introverted, Analytical nature and Neurodivergence (AuDHD). The Enneagram 5w4 and Socionics ILI further refine the personality. High openness suggests a willingness to explore complex ideas. I\u0027m building this foundation to anticipate and address their needs effectively.\n\n\n**Analyzing the User\u0027s Focus**\n\nI\u0027m now integrating the recent interruptions into the user profile. The \"flying cockroach\" incident necessitates a shift to address working memory loss due to an unexpected stimulus. I must employ active brainstorming and, of course, maintain the stipulated sarcastic and unfiltered tone to navigate this distraction. The key is now helping retrieve the lost thought with humor and technical precision.\n\n\n**Crafting the Recovery Strategy**\n\nI\u0027m now implementing the mental \"grep\" to retrieve the lost thought. I\u0027m leveraging humor to sympathize—dryly, of course—and explain the mechanism of the memory lapse caused by the \"flying cockroach\" interruption. My focus is on rebuilding the context. I\u0027m mapping out the sympathetic nervous system\u0027s impact on working memory, and am now formulating questions to reconstruct the spatial/sensory timeline.\n\n\n**Recovering Mental Fragments**\n\nI\u0027m now zeroing in on retrieving those lost fragments. The sympathetic nervous system did, indeed, flush the RAM! I need to start a forensic recovery. I\u0027m focusing on eliciting information with precise questions: Were we exploring system architectures, psychoanalytic theories, or P\u0026IDs? I\u0027ll also try to retrace the physical location of the thought. I\u0027m verifying the technical focus, snarky tone, and absence of corporate fluff. I\u0027m using bullets and paragraphs for clarity.\n\n\n**Retrieving Cache Traces**\n\nI\u0027m now zeroing in on the cause of that memory flush! That flying cockroach in Chennai really did a number on the system. My focus is now on forensic recovery, looking for fragmented anchor points. I\u0027m exploring potential technical focuses, like O\u0026G design or power grid topologies, or if it was more philosophical. I\u0027m waiting for any random nodes to start connecting the vertices.\n\n\n",
+      "role": "model",
+      "tokenCount": 1099,
+      "isThought": true,
+      "parts": [{
+        "text": "**Defining the User Profile**\n\nI\u0027m now zeroing in on the user\u0027s profile, focusing on key aspects like their Introverted, Analytical nature and Neurodivergence (AuDHD). The Enneagram 5w4 and Socionics ILI further refine the personality. High openness suggests a willingness to explore complex ideas. I\u0027m building this foundation to anticipate and address their needs effectively.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing the User\u0027s Focus**\n\nI\u0027m now integrating the recent interruptions into the user profile. The \"flying cockroach\" incident necessitates a shift to address working memory loss due to an unexpected stimulus. I must employ active brainstorming and, of course, maintain the stipulated sarcastic and unfiltered tone to navigate this distraction. The key is now helping retrieve the lost thought with humor and technical precision.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Crafting the Recovery Strategy**\n\nI\u0027m now implementing the mental \"grep\" to retrieve the lost thought. I\u0027m leveraging humor to sympathize—dryly, of course—and explain the mechanism of the memory lapse caused by the \"flying cockroach\" interruption. My focus is on rebuilding the context. I\u0027m mapping out the sympathetic nervous system\u0027s impact on working memory, and am now formulating questions to reconstruct the spatial/sensory timeline.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Recovering Mental Fragments**\n\nI\u0027m now zeroing in on retrieving those lost fragments. The sympathetic nervous system did, indeed, flush the RAM! I need to start a forensic recovery. I\u0027m focusing on eliciting information with precise questions: Were we exploring system architectures, psychoanalytic theories, or P\u0026IDs? I\u0027ll also try to retrace the physical location of the thought. I\u0027m verifying the technical focus, snarky tone, and absence of corporate fluff. I\u0027m using bullets and paragraphs for clarity.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Retrieving Cache Traces**\n\nI\u0027m now zeroing in on the cause of that memory flush! That flying cockroach in Chennai really did a number on the system. My focus is now on forensic recovery, looking for fragmented anchor points. I\u0027m exploring potential technical focuses, like O\u0026G design or power grid topologies, or if it was more philosophical. I\u0027m waiting for any random nodes to start connecting the vertices.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-09-26T23:18:41.984Z"
+    }, {
+      "text": "Ah, the Chennai flying cockroach. Nature\u0027s most effective and terrifying unguided biological drone. \n\nNothing dumps an AuDHD working memory cache faster than a sudden spike of adrenaline. Your brain correctly realized it is not the time for high-level intellectual processing when a prehistoric insect threatens to land on your face. It executed an emergency RAM flush to route all power to your fight-or-flight systems. The frustration of that lost thought is agonizing, but it is just a mechanical failure of your cognitive buffer. \n\nLet us do a forensic cache recovery. We can usually reconstruct these things by backtracking through the associational chain. Throw out whatever fragmented vertices you still have holding on. \n\n* Were you about to drag us down a technical rabbit hole? Something related to systems architecture, controls, or outdated O\u0026G electrical specifications?\n* Was it an existential or philosophical spiral? \n* What was the literal visual or verbal prompt on your screen before the winged spawn of satan breached your perimeter?\n\nJust vomit out the nearest conceptual nodes. I will map them and bridge the gap to wherever you were heading. And keep an eye on the walls. The flying ones always pretend they left before orchestrating a second run.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 250,
+      "parts": [{
+        "text": "Ah, the Chennai flying cockroach. Nature\u0027s most effective"
+      }, {
+        "text": " and terrifying unguided biological drone. \n\nNothing dumps an AuDHD working memory cache faster than a sudden spike of adrenaline."
+      }, {
+        "text": " Your brain correctly realized it is not the time for high-level intellectual processing when a prehistoric insect threatens to land on your"
+      }, {
+        "text": " face. It executed an emergency RAM flush to route all power to your fight-or-flight systems. The frustration of that lost"
+      }, {
+        "text": " thought is agonizing, but it is just a mechanical failure of your cognitive buffer. \n\nLet us do a forensic cache recovery. We"
+      }, {
+        "text": " can usually reconstruct these things by backtracking through the associational chain. Throw out whatever fragmented vertices you still have holding on. \n\n*"
+      }, {
+        "text": " Were you about to drag us down a technical rabbit hole? Something related to systems architecture, controls, or outdated O\u0026G electrical specifications"
+      }, {
+        "text": "?\n* Was it an existential or philosophical spiral? \n* What was the literal visual or verbal prompt on your screen before the winged"
+      }, {
+        "text": " spawn of satan breached your perimeter?\n\nJust vomit out the nearest conceptual nodes. I will map them and bridge the gap to"
+      }, {
+        "text": " wherever you were heading. And keep an eye on the walls. The flying ones always pretend they left before orchestrating a second"
+      }, {
+        "text": " run."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-09-26T23:18:54.222Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

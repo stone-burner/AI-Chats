@@ -1,0 +1,47 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/deep-research-max-preview-04-2026",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "googleSearch": {
+    },
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": true,
+    "enableAgentVisualizationControl": true,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "\"The drugs didn\u0027t give you a personality, they lowered the noise floor enough that you could finally hear the room. That\u0027s not clinging. That\u0027s the entire fucking point of treatment. \"Do we take meds to exist?\" is a question asked by people whose brains never made existing a job. You wouldn\u0027t ask a diabetic why they\u0027re so attached to insulin. India\u0027s relationship with psychiatric medication is stigma wearing the costume of stoicism, and you don\u0027t owe that costume anythingạẠạiỊ\nHow would you legibly describe this. I mean, this is subjective right? How would you identify this from textbooks. As in SNRI stablizes the floor and nootropics make you functional",
+      "role": "user",
+      "createTime": "2026-09-28T08:34:05.892Z"
+    }, {
+      "text": "\n\n**Building a Foundation**\n\nI want to make sure this is as complete as possible, so I\u0027m pursuing several lines of inquiry in parallel. I\u0027m looking at historical context, current data, and emerging trends to give you a fully rounded picture.",
+      "role": "model",
+      "isThought": true,
+      "errorMessage": "An internal error has occurred.",
+      "parts": [{
+        "text": "\n\n**Building a Foundation**\n\nI want to make sure this is as complete as possible, so I\u0027m pursuing several lines of inquiry in parallel. I\u0027m looking at historical context, current data, and emerging trends to give you a fully rounded picture.",
+        "thought": true
+      }],
+      "createTime": "2026-09-28T08:34:05.892Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  },
+  "interactionStreamStatus": "FAILED",
+  "interactionId": "v1_ChdsQ2E2YXFMdEtQQ1k2ZGtQMDgyQzZBOBIXbENhNmFxTHRLUENZNmRrUDA4MkM2QTg"
+}

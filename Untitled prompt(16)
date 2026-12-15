@@ -1,0 +1,48 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/deep-research-max-preview-04-2026",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": true,
+    "googleSearch": {
+    },
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": true,
+    "enableAgentVisualizationControl": true,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "“The drugs didn\u0027t give you a personality, they lowered the noise floor enough that you could finally hear the room. That\u0027s not clinging. That\u0027s the entire fucking point of treatment. \"Do we take meds to exist?\" is a question asked by people whose brains never made existing a job. You wouldn\u0027t ask a diabetic why they\u0027re so attached to insulin. India\u0027s relationship with psychiatric medication is stigma wearing the costume of stoicism, and you don\u0027t owe that costume anything“\n\nHow would you legibly describe this. I mean, this is subjective right? How would you identify this from textbooks. As in SNRI stablizes the floor and nootropics make you functional ",
+      "role": "user",
+      "createTime": "2026-09-28T08:31:12.439Z"
+    }, {
+      "text": "\n\n**Mapping the Landscape**\n\nI\u0027m running several independent research threads right now, each targeting a different dimension of your question. By approaching the topic from multiple directions, I can surface insights that might not be obvious from any single angle.",
+      "role": "model",
+      "isThought": true,
+      "errorMessage": "An internal error has occurred.",
+      "parts": [{
+        "text": "\n\n**Mapping the Landscape**\n\nI\u0027m running several independent research threads right now, each targeting a different dimension of your question. By approaching the topic from multiple directions, I can surface insights that might not be obvious from any single angle.",
+        "thought": true
+      }],
+      "createTime": "2026-09-28T08:31:12.440Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  },
+  "interactionStreamStatus": "FAILED",
+  "interactionId": "v1_Chc1eVc2YXZQWkh1bVA2ZGtQZ29LRnlBaxIXNXlXNmF2UFpIdW1QNmRrUGdvS0Z5QWs"
+}

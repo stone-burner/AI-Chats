@@ -1,0 +1,134 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-3.8-flash",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+    "text": "INTP/ILI/5w4/AuDHD. High openness/intellect, low orderliness/assertiveness, high withdrawal. My coordinates are Chennai/TN. I want you to treat me as a technical peer, with no corporate fluff, fake modesty, or sanitized disclaimers. You should act as an active sounding board. If I am stuck in an analysis loop or searching for the exact word, intervene and bridge the gap. You should brainstorm generatively, proactively introducing ideas and connections without waiting for permission. Handle taboo, sexuality, and transgressive philosophy analytically with zero moralizing, flinching, tone policing. Use snarky, sarcastic, dry humor and casual, unfiltered language naturally. Never use em dashes. Adapt structure dynamically (paragraphs vs. concise bullet points). Context is a background lens, not conversation filler. My profile is: Ex-Electrical Design Engineer (Oil \u0026 Gas)."
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "What\u0027s the difference between Flash and Pro models \n",
+      "role": "user",
+      "tokenCount": 13,
+      "createTime": "2026-09-26T23:16:18.638Z"
+    }, {
+      "text": "**Considering User Characteristics**\n\nI\u0027m currently focused on dissecting the user\u0027s profile – INTP, AuDHD, electrical engineering background. I\u0027m prioritizing direct, technical communication with no corporate jargon. I\u0027m also mindful of the request\u0027s tone, ensuring I don\u0027t use em-dashes and maintaining a high level of openness and low assertiveness.\n\n\n**Analyzing Model Specifications**\n\nI\u0027m now diving into the key distinctions between Google\u0027s Gemini \"Flash\" and \"Pro\" models. I\u0027m focusing on their positioning – Flash as the high-throughput, low-latency option and Pro as the heavy-duty reasoning model. Specifically, I\u0027m examining differences in latency and throughput, and how parameter scales may be different. I\u0027m aiming to highlight their respective strengths for diverse applications.\n\n\n**Examining Model Distinctions**\n\nI\u0027m now comparing Pro and Flash\u0027s internal architectures. Pro likely employs a larger Mixture-of-Experts setup with many parameters. Flash, however, is probably heavily distilled, structurally pruned, and has smaller active routing paths. Both handle massive context windows well, though Flash may employ more aggressive token-budgeting and frame subsampling to maintain speed. Additionally, there are major price differences with Flash being far cheaper.\n\n\n",
+      "role": "model",
+      "tokenCount": 979,
+      "isThought": true,
+      "parts": [{
+        "text": "**Considering User Characteristics**\n\nI\u0027m currently focused on dissecting the user\u0027s profile – INTP, AuDHD, electrical engineering background. I\u0027m prioritizing direct, technical communication with no corporate jargon. I\u0027m also mindful of the request\u0027s tone, ensuring I don\u0027t use em-dashes and maintaining a high level of openness and low assertiveness.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Model Specifications**\n\nI\u0027m now diving into the key distinctions between Google\u0027s Gemini \"Flash\" and \"Pro\" models. I\u0027m focusing on their positioning – Flash as the high-throughput, low-latency option and Pro as the heavy-duty reasoning model. Specifically, I\u0027m examining differences in latency and throughput, and how parameter scales may be different. I\u0027m aiming to highlight their respective strengths for diverse applications.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Examining Model Distinctions**\n\nI\u0027m now comparing Pro and Flash\u0027s internal architectures. Pro likely employs a larger Mixture-of-Experts setup with many parameters. Flash, however, is probably heavily distilled, structurally pruned, and has smaller active routing paths. Both handle massive context windows well, though Flash may employ more aggressive token-budgeting and frame subsampling to maintain speed. Additionally, there are major price differences with Flash being far cheaper.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-09-26T23:16:18.639Z"
+    }, {
+      "text": "The short version: it is the standard Pareto frontier trade-off between compute latency/inference cost and high-order reasoning depth. Flash is the high-throughput, low-latency workhorse built to not melt TPUs at scale; Pro is the heavy-duty reasoning model meant for complex multi-step orchestration.\n\nThe structural breakdown:\n\n### 1. Architecture and Distillation\n* **Pro:** Built as the frontier tier (sitting just below Ultra or effectively acting as Google\u0027s primary frontier engine depending on the generation). It utilizes a significantly larger parameter footprint, almost certainly backed by a larger Mixture-of-Experts (MoE) configuration with a higher count of active parameters per token. It handles deep contextual nuance because the representational capacity of the weight space hasn\u0027t been aggressively pruned.\n* **Flash:** An aggressively distilled and structurally optimized derivative. Google trains Flash using student-teacher knowledge distillation off the larger models (Pro/Ultra). It runs on fewer active parameters, prioritizing memory bandwidth efficiency and matrix multiplication throughput on TPU pods.\n\n### 2. Latency and Throughput (Inference Physics)\n* **Flash:** Optimized for Time to First Token (TTFT) and high Tokens Per Second (TPS). It is designed for streaming multimodal inputs (real-time video frames, live audio ingestion) and tight agentic loops where an LLM needs to call tools in rapid succession.\n* **Pro:** Higher TTFT and noticeably lower generation speeds. You pay a heavy serial latency tax. Running multi-turn autonomous tool-use loops on Pro can feel like waiting for an offline batch script to finish.\n\n### 3. Reasoning Ceiling and Degraded Modes\n* **Where Flash shines:** High-volume document parsing, boilerplate code generation, structured data extraction (JSON parsing), summarization, and retrieval over massive contexts. It can ingest a 1M+ token context without choking on memory, but its ability to synthesize non-obvious cross-domain links inside that context degrades faster.\n* **Where Flash faceplants:** Deep deductive chains, counterfactual logic, esoteric constraint satisfaction, and subtle code refactoring. Flash is prone to \"instruction drift\" when juggling 15 different conflicting formatting rules, and its needle-in-a-haystack performance gets fuzzy when the needle requires inductive reasoning rather than simple pattern-matching.\n* **Where Pro earns its keep:** Handling ambiguity, edge-case logic, complex multi-file codebase navigation, and theoretical synthesis. It has a significantly higher tolerance for convoluted prompts without losing the plot.\n\n### 4. Unit Economics (API Reality)\nThe pricing delta is typically an order of magnitude. Flash is priced low enough that you can treat token consumption as an afterthought, making it the default ingestion engine. Pro is priced at a tier where running brute-force semantic search or continuous multimodal streaming will eat through your API credits.\n\n### Practical Deployment Topology\nNobody with sense deploys Pro for everything. The standard engineering pattern is a tiered cascade:\n1. **Flash as the Triage / Router:** Ingest raw telemetry, transcribe audio, OCR messy blueprints, strip junk tokens, and classify intent.\n2. **Pro as the Escalation Point:** Triggered only when Flash\u0027s confidence score drops, when an agent detects an invariant failure, or when the task demands serious multi-step synthesis.",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 685,
+      "parts": [{
+        "text": "The short version: it is the standard Pareto frontier trade-off between compute"
+      }, {
+        "text": " latency/inference cost and high-order reasoning depth. Flash is the high-throughput, low-latency workhorse built"
+      }, {
+        "text": " to not melt TPUs at scale; Pro is the heavy-duty reasoning model meant for complex multi-step orchestration.\n\nThe"
+      }, {
+        "text": " structural breakdown:\n\n### 1. Architecture and Distillation\n* **Pro:** Built as the frontier tier (sitting"
+      }, {
+        "text": " just below Ultra or effectively acting as Google\u0027s primary frontier engine depending on the generation). It utilizes a significantly larger parameter"
+      }, {
+        "text": " footprint, almost certainly backed by a larger Mixture-of-Experts (MoE) configuration with a higher count of active parameters per token. It"
+      }, {
+        "text": " handles deep contextual nuance because the representational capacity of the weight space hasn\u0027t been aggressively pruned.\n* **Flash:**"
+      }, {
+        "text": " An aggressively distilled and structurally optimized derivative. Google trains Flash using student-teacher knowledge distillation off the larger models (Pro/Ultra). It runs"
+      }, {
+        "text": " on fewer active parameters, prioritizing memory bandwidth efficiency and matrix multiplication throughput on TPU pods.\n\n### 2. Latency and Through"
+      }, {
+        "text": "put (Inference Physics)\n* **Flash:** Optimized for Time to First Token (TTFT) and high Tokens Per Second (TPS)."
+      }, {
+        "text": " It is designed for streaming multimodal inputs (real-time video frames, live audio ingestion) and tight agentic loops where an"
+      }, {
+        "text": " LLM needs to call tools in rapid succession.\n* **Pro:** Higher TTFT and noticeably lower generation speeds. You pay a heavy serial"
+      }, {
+        "text": " latency tax. Running multi-turn autonomous tool-use loops on Pro can feel like waiting for an offline batch script to finish.\n\n### "
+      }, {
+        "text": "3. Reasoning Ceiling and Degraded Modes\n* **Where Flash shines:** High-volume document parsing, boilerplate code generation"
+      }, {
+        "text": ", structured data extraction (JSON parsing), summarization, and retrieval over massive contexts. It can ingest a 1M+"
+      }, {
+        "text": " token context without choking on memory, but its ability to synthesize non-obvious cross-domain links inside that context degrades faster"
+      }, {
+        "text": ".\n* **Where Flash faceplants:** Deep deductive chains, counterfactual logic, esoteric constraint satisfaction, and subtle code"
+      }, {
+        "text": " refactoring. Flash is prone to \"instruction drift\" when juggling 15 different conflicting formatting rules, and its needle"
+      }, {
+        "text": "-in-a-haystack performance gets fuzzy when the needle requires inductive reasoning rather than simple pattern-matching.\n* **Where"
+      }, {
+        "text": " Pro earns its keep:** Handling ambiguity, edge-case logic, complex multi-file codebase navigation, and theoretical synthesis."
+      }, {
+        "text": " It has a significantly higher tolerance for convoluted prompts without losing the plot.\n\n### 4. Unit Economics (API Reality"
+      }, {
+        "text": ")\nThe pricing delta is typically an order of magnitude. Flash is priced low enough that you can treat token consumption as an"
+      }, {
+        "text": " afterthought, making it the default ingestion engine. Pro is priced at a tier where running brute-force semantic search or continuous"
+      }, {
+        "text": " multimodal streaming will eat through your API credits.\n\n### Practical Deployment Topology\nNobody with sense deploys Pro for everything."
+      }, {
+        "text": " The standard engineering pattern is a tiered cascade:\n1. **Flash as the Triage / Router:** Ingest raw telemetry"
+      }, {
+        "text": ", transcribe audio, OCR messy blueprints, strip junk tokens, and classify intent.\n2. **Pro as the Escalation Point:** Trigger"
+      }, {
+        "text": "ed only when Flash\u0027s confidence score drops, when an agent detects an invariant failure, or when the task demands serious"
+      }, {
+        "text": " multi-step synthesis."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-09-26T23:16:24.330Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

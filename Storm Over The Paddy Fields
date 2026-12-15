@@ -1,0 +1,212 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemma-4-26b-a4b-it",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 32768,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "environmentMode": "new",
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "Mama pale skies, obsidian patches, windy.\nA human student by the window shifts his gaze outside. Young paddy crops made waves: Have you seen it mama?",
+      "role": "user",
+      "tokenCount": 34,
+      "createTime": "2026-09-21T11:06:43.626Z"
+    }, {
+      "text": "*   \"Mama pale skies, obsidian patches, windy.\" (Atmospheric description: overcast, dark spots in the sky, windy weather).\n    *   \"A human student by the window shifts his gaze outside.\" (Character: a student, setting: by a window, action: looking outside).\n    *   \"Young paddy crops made waves: Have you seen it mama?\" (Detail: green/young rice fields moving in the wind. Dialogue: a question addressed to \"Mama\").\n\n    *   The tone is lyrical, slightly melancholic or contemplative, and intimate.\n    *   It feels like a fragment of a poem, a prose poem, or a scene from a novel.\n    *   There\u0027s a sense of connection between the observer (student) and the observed (nature/paddy fields), and a desire to share this observation with a maternal figure.\n\n    *   Since the user provided a poetic fragment without a specific prompt (like \"continue this\" or \"critique this\"), I should respond in a way that acknowledges the beauty and completes the moment or offers a creative continuation/response.\n\n    *   *Option 1: Narrative Continuation.* Write what happens next.\n    *   *Option 2: Poetic Response.* Reply with a poem in the same style.\n    *   *Option 3: Analytical Appreciation.* Comment on the imagery and mood.\n\n    *   *Option 1 (Narrative):*\n        Mama didn\u0027t look up from her book, but a soft smile touched her lips. \"I see them, dear,\" she whispered. \"The earth is breathing before the storm.\"\n\n    *   *Option 2 (Poetic):*\n        The wind hums a low song through the emerald sea.\n        The clouds gather, heavy and dark,\n        but the green stays dancing,\n        defiant and bright.\n\n    *   *Option 3 (Atmospheric/Sensory):*\n        The scent of rain-drenched earth begins to rise. The student watches the rhythm of the stalks, a green heartbeat under a bruising sky.\n\n    *   I will provide a continuation that maintains the poetic, sensory-heavy tone. I\u0027ll treat it as a \"creative prompt response.\"\n\n    *   *Drafting the response:*\n        \"Mama looked up from her tea, the steam curling like the wind outside. She followed his gaze to the emerald expanse, where the young stalks bowed in rhythmic unison, a sea of green fighting the coming grey.\n\n        \u0027I see it,\u0027 she replied softly, her voice a calm anchor against the gusting wind. \u0027The field is dancing to keep the storm at bay.\u0027\"\n\n    *   Acknowledge the mood.\n    *   Provide a continuation.\n\n    *(Self-Correction during drafting)*: Actually, sometimes users just want to share a piece of writing. I\u0027ll provide a short, evocative continuation that matches the rhythm.\n\n    *Revised plan:*\n    1.  Acknowledge the evocative imagery.\n    2.  Offer a lyrical continuation.\n\n    *Continuity Idea:*\n    The mother\u0027s response. The connection between the student\u0027s wonder and the mother\u0027s wisdom. The interplay between the \"obsidian patches\" (threat/storm) and the \"green waves\" (life/growth).\n\n    *The Response:*\n    \"Mama looked up from her book, her eyes following his line of sight to the emerald rhythm below. The wind tugged at the windowpane, a restless guest, but the paddy fields danced with a grace that seemed to defy the darkening sky.\n\n    \u0027I see it,\u0027 she said, her voice soft as the settling dust. \u0027The earth is practicing its dance before the rain arrives.\u0027\"",
+      "role": "model",
+      "tokenCount": 785,
+      "isThought": true,
+      "parts": [{
+        "text": "*   \"Mama pale skies, obsidian patches, windy.\" (Atm",
+        "thought": true
+      }, {
+        "text": "ospheric description: overcast, dark spots in the sky, windy weather).\n    *   \"A human student by the",
+        "thought": true
+      }, {
+        "text": " window shifts his gaze outside.\" (Character: a student, setting: by a window, action: looking outside).\n",
+        "thought": true
+      }, {
+        "text": "    *   \"Young paddy crops made waves: Have you seen it mama?\" (Detail: green/young rice fields",
+        "thought": true
+      }, {
+        "text": " moving in the wind. Dialogue: a question addressed to \"Mama\").\n\n    *   The tone is lyrical, slightly",
+        "thought": true
+      }, {
+        "text": " melancholic or contemplative, and intimate.\n    *   It feels like a fragment of a poem, a prose poem",
+        "thought": true
+      }, {
+        "text": ", or a scene from a novel.\n    *   There\u0027s a sense of connection between the observer (student",
+        "thought": true
+      }, {
+        "text": ") and the observed (nature/paddy fields), and a desire to share this observation with a maternal figure.\n\n",
+        "thought": true
+      }, {
+        "text": "    *   Since the user provided a poetic fragment without a specific prompt (like \"continue this\" or \"critique",
+        "thought": true
+      }, {
+        "text": " this\"), I should respond in a way that acknowledges the beauty and completes the moment or offers a creative continuation/response.",
+        "thought": true
+      }, {
+        "text": "\n\n    *   *Option 1: Narrative Continuation.* Write what happens next.\n    *   *Option ",
+        "thought": true
+      }, {
+        "text": "2: Poetic Response.* Reply with a poem in the same style.\n    *   *Option 3:",
+        "thought": true
+      }, {
+        "text": " Analytical Appreciation.* Comment on the imagery and mood.\n\n    *   *Option 1 (Narrative):*\n",
+        "thought": true
+      }, {
+        "text": "        Mama didn\u0027t look up from her book, but a soft smile touched her lips. \"I see them,",
+        "thought": true
+      }, {
+        "text": " dear,\" she whispered. \"The earth is breathing before the storm.\"\n\n    *   *Option 2 (Po",
+        "thought": true
+      }, {
+        "text": "etic):*\n        The wind hums a low song through the emerald sea.\n        The clouds gather, heavy",
+        "thought": true
+      }, {
+        "text": " and dark,\n        but the green stays dancing,\n        defiant and bright.\n\n    *   *Option",
+        "thought": true
+      }, {
+        "text": " 3 (Atmospheric/Sensory):*\n        The scent of rain-drenched earth begins to rise.",
+        "thought": true
+      }, {
+        "text": " The student watches the rhythm of the stalks, a green heartbeat under a bruising sky.\n\n    *   I will provide",
+        "thought": true
+      }, {
+        "text": " a continuation that maintains the poetic, sensory-heavy tone. I\u0027ll treat it as a \"creative prompt response.\"",
+        "thought": true
+      }, {
+        "text": "\n\n    *   *Drafting the response:*\n        \"Mama looked up from her tea, the steam curling like",
+        "thought": true
+      }, {
+        "text": " the wind outside. She followed his gaze to the emerald expanse, where the young stalks bowed in rhythmic unison, a sea",
+        "thought": true
+      }, {
+        "text": " of green fighting the coming grey.\n\n        \u0027I see it,\u0027 she replied softly, her voice a calm anchor against",
+        "thought": true
+      }, {
+        "text": " the gusting wind. \u0027The field is dancing to keep the storm at bay.\u0027\"\n\n    *   Acknowledge",
+        "thought": true
+      }, {
+        "text": " the mood.\n    *   Provide a continuation.\n\n    *(Self-Correction during drafting)*: Actually, sometimes",
+        "thought": true
+      }, {
+        "text": " users just want to share a piece of writing. I\u0027ll provide a short, evocative continuation that matches the rhythm.",
+        "thought": true
+      }, {
+        "text": "\n\n    *Revised plan:*\n    1.  Acknowledge the evocative imagery.\n    2.  Offer",
+        "thought": true
+      }, {
+        "text": " a lyrical continuation.\n\n    *Continuity Idea:*\n    The mother\u0027s response. The connection between the student",
+        "thought": true
+      }, {
+        "text": "\u0027s wonder and the mother\u0027s wisdom. The interplay between the \"obsidian patches\" (threat/storm)",
+        "thought": true
+      }, {
+        "text": " and the \"green waves\" (life/growth).\n\n    *The Response:*\n    \"Mama looked up from",
+        "thought": true
+      }, {
+        "text": " her book, her eyes following his line of sight to the emerald rhythm below. The wind tugged at the windowpane",
+        "thought": true
+      }, {
+        "text": ", a restless guest, but the paddy fields danced with a grace that seemed to defy the darkening sky.\n\n    \u0027",
+        "thought": true
+      }, {
+        "text": "I see it,\u0027 she said, her voice soft as the settling dust. \u0027The earth is practicing its dance before the",
+        "thought": true
+      }, {
+        "text": " rain arrives.\u0027\"",
+        "thought": true
+      }],
+      "createTime": "2026-09-21T11:06:43.626Z"
+    }, {
+      "text": "This is a beautiful, evocative fragment. It captures a specific \"liminal\" mood—that feeling of being caught between the stillness of indoors and the restless, brewing energy of a storm outside.\n\nIf you are looking to continue this piece, here are three different directions the mood could take:\n\n### Option 1: The Poetic/Lyrical Continuation\n*Focuses on the rhythm of the wind and the sensory details.*\n\n\u003e Mama looked up from her tea, the steam curling like the wind outside. She followed his gaze to the emerald expanse, where the young stalks bowed in rhythmic unison, a sea of green fighting the coming grey. \n\u003e\n\u003e \"I see it,\" she whispered. \"The field is dancing to keep the storm at bay.\"\n\n### Option 2: The Melancholic/Introspective Continuation\n*Focuses on the student\u0027s internal state and the \"obsidian\" threat of the sky.*\n\n\u003e She didn\u0027t answer immediately. She only watched the obsidian patches grow, swallowing the pale light of the afternoon. The student felt a strange ache in his chest—a realization that the waves in the paddy were beautiful only because they were so fragile against the wind. He pressed his forehead to the cool glass, waiting for the first drop of rain to break the tension.\n\n### Option 3: The Warm/Nostalgic Continuation\n*Focuses on the connection between the mother and son.*\n\n\u003e A small smile creased her face, bridging the distance between her quiet work and his wide-eyed wonder. \"It looks like a green ocean, doesn\u0027t it?\" she said, reaching out to pat his hand. \"The earth is just getting ready to drink. Don\u0027t look so worried; the wind is just a lullaby for the crops.\"\n\n***\n\n**Critique of your imagery:**\n*   **\"Obsidian patches\":** This is a striking metaphor. It makes the clouds feel heavy, sharp, and almost volcanic, which contrasts perfectly with the \"pale skies.\"\n*   **\"Young paddy crops made waves\":** This creates a wonderful sense of movement. It turns a static landscape into something living and liquid.\n*   **The contrast:** You have a great tension between the *heavy/dark* (obsidian, wind) and the *light/vibrant* (pale skies, young green crops).",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 491,
+      "parts": [{
+        "text": "This is a beautiful, evocative fragment. It captures a specific \"liminal\" mood—that feeling"
+      }, {
+        "text": " of being caught between the stillness of indoors and the restless, brewing energy of a storm outside.\n\nIf you are looking"
+      }, {
+        "text": " to continue this piece, here are three different directions the mood could take:\n\n### Option 1: The Poetic"
+      }, {
+        "text": "/Lyrical Continuation\n*Focuses on the rhythm of the wind and the sensory details.*\n\n\u003e Mama looked"
+      }, {
+        "text": " up from her tea, the steam curling like the wind outside. She followed his gaze to the emerald expanse, where the"
+      }, {
+        "text": " young stalks bowed in rhythmic unison, a sea of green fighting the coming grey. \n\u003e\n\u003e \"I see"
+      }, {
+        "text": " it,\" she whispered. \"The field is dancing to keep the storm at bay.\"\n\n### Option 2: The"
+      }, {
+        "text": " Melancholic/Introspective Continuation\n*Focuses on the student\u0027s internal state and the \"obsidian\""
+      }, {
+        "text": " threat of the sky.*\n\n\u003e She didn\u0027t answer immediately. She only watched the obsidian patches grow, swallowing the"
+      }, {
+        "text": " pale light of the afternoon. The student felt a strange ache in his chest—a realization that the waves in the paddy"
+      }, {
+        "text": " were beautiful only because they were so fragile against the wind. He pressed his forehead to the cool glass, waiting for the"
+      }, {
+        "text": " first drop of rain to break the tension.\n\n### Option 3: The Warm/Nostalgic Continuation\n"
+      }, {
+        "text": "*Focuses on the connection between the mother and son.*\n\n\u003e A small smile creased her face, bridging the"
+      }, {
+        "text": " distance between her quiet work and his wide-eyed wonder. \"It looks like a green ocean, doesn\u0027t it"
+      }, {
+        "text": "?\" she said, reaching out to pat his hand. \"The earth is just getting ready to drink. Don\u0027t"
+      }, {
+        "text": " look so worried; the wind is just a lullaby for the crops.\"\n\n***\n\n**Critique of your imagery"
+      }, {
+        "text": ":**\n*   **\"Obsidian patches\":** This is a striking metaphor. It makes the clouds feel heavy,"
+      }, {
+        "text": " sharp, and almost volcanic, which contrasts perfectly with the \"pale skies.\"\n*   **\"Young paddy crops made"
+      }, {
+        "text": " waves\":** This creates a wonderful sense of movement. It turns a static landscape into something living and liquid.\n*"
+      }, {
+        "text": "   **The contrast:** You have a great tension between the *heavy/dark* (obsidian, wind) and"
+      }, {
+        "text": " the *light/vibrant* (pale skies, young green crops)."
+      }, {
+        "text": ""
+      }],
+      "createTime": "2026-09-21T11:07:01.727Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}
